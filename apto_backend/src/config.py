@@ -45,6 +45,12 @@ class Config:
             )
         
         DATABASE_URL = f"postgresql+pg8000://{DB_USER}:{DB_PASS}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+    else:
+        # Auto-normalizar para pg8000 se o usuário colar postgresql:// ou postgres://
+        if DATABASE_URL.startswith('postgres://'):
+            DATABASE_URL = DATABASE_URL.replace('postgres://', 'postgresql+pg8000://', 1)
+        elif DATABASE_URL.startswith('postgresql://') and '+pg8000' not in DATABASE_URL and '+psycopg' not in DATABASE_URL:
+            DATABASE_URL = DATABASE_URL.replace('postgresql://', 'postgresql+pg8000://', 1)
     
     # SQLAlchemy database URI (para Flask-SQLAlchemy)
     SQLALCHEMY_DATABASE_URI = DATABASE_URL
