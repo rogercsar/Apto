@@ -9,7 +9,7 @@ export default function ScoresTab({ stats }) {
     <Card className="border-none shadow-sm">
       <CardHeader className="bg-white border-b border-slate-100">
         <CardTitle className="text-lg flex items-center gap-2">
-          <Target className="w-5 h-5 text-[#5C7362]" />
+          <Target className="w-5 h-5 text-[#1D1347]" />
           Cálculo Base (Dados Brutos)
         </CardTitle>
       </CardHeader>
@@ -35,7 +35,7 @@ export default function ScoresTab({ stats }) {
                   <td className="text-center px-4 py-5 font-medium">{f.ptsNat} de {stats.natural.total}</td>
                   <td className="text-center px-4 py-5">
                     <div className="w-32 bg-slate-100 h-2 rounded-full mx-auto overflow-hidden">
-                      <div className="bg-[#5C7362] h-full" style={{ width: `${f.percNat}%` }} />
+                      <div className="bg-[#1D1347] h-full" style={{ width: `${f.percNat}%` }} />
                     </div>
                   </td>
                 </tr>
@@ -61,7 +61,7 @@ export default function ScoresTab({ stats }) {
                 <span className="font-bold">{f.ptsNat} / {stats.natural.total}</span>
               </div>
               <div className="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden">
-                <div className="bg-[#5C7362] h-full" style={{ width: `${f.percNat}%` }} />
+                <div className="bg-[#1D1347] h-full" style={{ width: `${f.percNat}%` }} />
               </div>
             </div>
           ))}

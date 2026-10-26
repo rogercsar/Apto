@@ -389,7 +389,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                       onClick={() => setActiveSection(s.id)}
                       variant={isCurrent ? 'default' : 'outline'}
                       className={`cursor-pointer shrink-0 rounded-full px-4 py-1.5 text-xs font-bold transition-all ${
-                        isCurrent ? 'bg-[#5C7362] text-white hover:bg-[#4A5D4F] ring-2 ring-[#5C7362]/30' : isCompleted ? 'bg-green-50 text-green-700 border-green-200 hover:border-green-400' : 'text-slate-400 border-slate-200 hover:border-[#5C7362] hover:text-[#5C7362]'
+                        isCurrent ? 'bg-[#1D1347] text-white hover:bg-[#25155A] ring-2 ring-[#1D1347]/30' : isCompleted ? 'bg-green-50 text-green-700 border-green-200 hover:border-green-400' : 'text-slate-400 border-slate-200 hover:border-[#1D1347] hover:text-[#1D1347]'
                       }`}
                     >
                       {isCompleted && <CheckCircle2 className="w-3 h-3 mr-1 inline" />}
@@ -397,7 +397,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                     </Badge>
                     {i < sections.length - 1 && (
                       <div className={`w-6 h-0.5 shrink-0 ${
-                        isCompleted ? 'bg-green-400' : isCurrent ? 'bg-[#5C7362]' : 'bg-slate-200'
+                        isCompleted ? 'bg-green-400' : isCurrent ? 'bg-[#1D1347]' : 'bg-slate-200'
                       }`} />
                     )}
                   </div>
@@ -436,16 +436,16 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                 <div className="space-y-2">
                   <div className="flex justify-between text-xs font-black text-slate-600">
                     <span>PROGRESSO</span>
-                    <span className="text-[#5C7362]">{completionPercentage}%</span>
+                    <span className="text-[#1D1347]">{completionPercentage}%</span>
                   </div>
-                  <Progress value={completionPercentage} className="h-2.5 bg-slate-100 [&>div]:bg-[#5C7362] rounded-full" />
+                  <Progress value={completionPercentage} className="h-2.5 bg-slate-100 [&>div]:bg-[#1D1347] rounded-full" />
                 </div>
 
 
               </CardContent>
             </Card>
 
-            <Card className="rounded-[2rem] border border-white/20 shadow-xl shadow-slate-200/40 bg-[#5C7362] text-white overflow-hidden">
+            <Card className="rounded-[2rem] border border-white/20 shadow-xl shadow-slate-200/40 bg-[#1D1347] text-white overflow-hidden">
               <CardContent className="p-6 space-y-4">
                 <Globe className="w-8 h-8 opacity-50" />
                 <p className="text-sm font-bold leading-relaxed">
@@ -481,12 +481,12 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
             {/* Form Cards */}
             {activeSection === 'sobre' && (<>
             {/* Banner Auto-preenchimento - Compact */}
-            <div className="bg-[#5C7362] text-white rounded-2xl p-4 mb-6 flex items-center justify-between gap-4 shadow-md">
+            <div className="bg-[#1D1347] text-white rounded-2xl p-4 mb-6 flex items-center justify-between gap-4 shadow-md">
               <div className="flex items-center gap-3 flex-1">
-                <Upload className="w-5 h-5 text-[#BF9C88] shrink-0" />
+                <Upload className="w-5 h-5 text-[#B4FD10] shrink-0" />
                 <div className="text-sm font-bold leading-snug">
                   <p>Auto-preencher com PDF</p>
-                  <p className="text-[#BF9C88] text-xs font-medium">Extraímos dados automaticamente</p>
+                  <p className="text-[#B4FD10] text-xs font-medium">Extraímos dados automaticamente</p>
                 </div>
               </div>
               <input type="file" ref={fileInputRef} accept=".pdf" className="hidden" onChange={handlePdfUpload} />
@@ -494,7 +494,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                 onClick={() => fileInputRef.current?.click()} 
                 disabled={loadingPdf}
                 variant="secondary" 
-                className="bg-white text-[#5C7362] hover:bg-slate-50 h-10 rounded-xl px-4 font-bold shrink-0 text-sm"
+                className="bg-white text-[#1D1347] hover:bg-slate-50 h-10 rounded-xl px-4 font-bold shrink-0 text-sm"
               >
                 {loadingPdf ? 'Processando...' : 'PDF'}
               </Button>
@@ -796,7 +796,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                     <p className="text-xs text-slate-500 font-medium mt-1">Suas experiências de trabalho</p>
                   </div>
                   <Button onClick={() => setExperiencias(prev => [...prev, {empresa:'',cargo:'',data_inicio:'',data_fim:'',atual:false,descricao:''}])}
-                    className="bg-[#5C7362] hover:bg-[#4A5D4F] text-white rounded-xl px-5 h-10 w-full sm:w-auto flex items-center justify-center gap-2 font-bold shrink-0 text-sm">
+                    className="bg-[#1D1347] hover:bg-[#25155A] text-white rounded-xl px-5 h-10 w-full sm:w-auto flex items-center justify-center gap-2 font-bold shrink-0 text-sm">
                     <Plus className="w-4 h-4" /> Adicionar
                   </Button>
                 </div>
@@ -859,7 +859,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                               setExperiencias(prev => prev.map((x,i) => i===idx ? {...x, atual: e.target.checked, data_fim: e.target.checked ? '' : x.data_fim} : x));
                               setTimeout(() => handleSalvar(true), 0);
                           }}
-                          className="w-4 h-4 rounded accent-[#5C7362]" />
+                          className="w-4 h-4 rounded accent-[#1D1347]" />
                         <label htmlFor={`atual-${idx}`} className="text-xs font-bold text-slate-700 cursor-pointer">Trabalho aqui atualmente</label>
                       </div>
                       <div className="space-y-2">
@@ -868,7 +868,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                           onChange={e => setExperiencias(prev => prev.map((x,i) => i===idx ? {...x, descricao: e.target.value} : x))}
                           onBlur={() => handleSalvar(true)}
                           placeholder="Responsabilidades e conquistas..."
-                          rows={3} className="w-full px-3 py-2 rounded-lg bg-slate-50/50 border border-slate-200 font-medium text-sm resize-none focus:outline-none focus:ring-1 focus:ring-[#5C7362]/30" />
+                          rows={3} className="w-full px-3 py-2 rounded-lg bg-slate-50/50 border border-slate-200 font-medium text-sm resize-none focus:outline-none focus:ring-1 focus:ring-[#1D1347]/30" />
                       </div>
                     </CardContent>
                   </Card>
@@ -887,7 +887,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                   <Button onClick={() => {
                       setEscolaridade(prev => [...prev, {instituicao:'',curso:'',nivel:'',data_inicio:'',data_fim:''}]);
                     }}
-                    className="bg-[#5C7362] hover:bg-[#4A5D4F] text-white rounded-xl px-5 h-10 w-full sm:w-auto flex items-center justify-center gap-2 font-bold shrink-0 text-sm">
+                    className="bg-[#1D1347] hover:bg-[#25155A] text-white rounded-xl px-5 h-10 w-full sm:w-auto flex items-center justify-center gap-2 font-bold shrink-0 text-sm">
                     <Plus className="w-4 h-4" /> Adicionar
                   </Button>
                 </div>
@@ -1004,7 +1004,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                     <p className="text-xs text-slate-500 font-medium mt-1">Suas habilidades técnicas e comportamentais</p>
                   </div>
                   <Button onClick={() => setCompetencias(prev => [...prev, {nome:'',nivel:'intermediario',tipo:'tecnica'}])}
-                    className="bg-[#5C7362] hover:bg-[#4A5D4F] text-white rounded-xl px-5 h-10 w-full sm:w-auto flex items-center justify-center gap-2 font-bold shrink-0 text-sm">
+                    className="bg-[#1D1347] hover:bg-[#25155A] text-white rounded-xl px-5 h-10 w-full sm:w-auto flex items-center justify-center gap-2 font-bold shrink-0 text-sm">
                     <Plus className="w-4 h-4" /> Adicionar
                   </Button>
                 </div>
@@ -1088,7 +1088,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
           {/* Progress indicator */}
           <div className="mb-3 flex justify-between px-1 text-xs text-slate-500 font-bold">
             <span>{SECTION_ORDER.indexOf(activeSection) + 1} de {SECTION_ORDER.length}</span>
-            <span className="text-[#5C7362]">{completionPercentage}% completo</span>
+            <span className="text-[#1D1347]">{completionPercentage}% completo</span>
           </div>
           {/* Buttons */}
           <div className="flex items-center justify-between gap-2 md:gap-3">
@@ -1104,7 +1104,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
               <Button 
                   onClick={handleAvancar} 
                   disabled={saving}
-                  className="font-bold bg-[#5C7362] hover:bg-[#5C7362]/90 text-white rounded-xl px-4 md:px-6 h-11 md:h-12 text-sm flex-1 md:flex-none group"
+                  className="font-bold bg-[#1D1347] hover:bg-[#1D1347]/90 text-white rounded-xl px-4 md:px-6 h-11 md:h-12 text-sm flex-1 md:flex-none group"
               >
                 <span className="ml-2">Avançar</span>
                 <ArrowRight className="w-4 h-4 ml-1 shrink-0 group-hover:translate-x-0.5 transition-transform" />
@@ -1132,7 +1132,7 @@ export default function CurriculoWizard({ candidato, onUpdate }) {
                   }}
                   disabled={saving || !isPatFilled}
                   className={`font-bold rounded-xl px-4 md:px-6 h-11 md:h-12 text-sm flex-1 md:flex-none ${
-                    !isPatFilled ? 'bg-slate-200 text-slate-400 cursor-not-allowed' : 'bg-[#5C7362] hover:bg-[#5C7362]/90 text-white'
+                    !isPatFilled ? 'bg-slate-200 text-slate-400 cursor-not-allowed' : 'bg-[#1D1347] hover:bg-[#1D1347]/90 text-white'
                   }`}
               >
                 <Save className="w-4 h-4" />

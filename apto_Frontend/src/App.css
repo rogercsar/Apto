@@ -44,70 +44,70 @@
 :root {
   --radius: 0.625rem;
   --background: #FFFFFF;
-  --foreground: #1a1a1a;
+  --foreground: #1D1347;
   --card: #FFFFFF;
-  --card-foreground: #1a1a1a;
+  --card-foreground: #1D1347;
   --popover: #FFFFFF;
-  --popover-foreground: #1a1a1a;
-  --primary: #5C7362;
+  --popover-foreground: #1D1347;
+  --primary: #1D1347;
   --primary-foreground: #FFFFFF;
-  --secondary: #717348;
+  --secondary: #7D4FD5;
   --secondary-foreground: #FFFFFF;
-  --muted: #EBF2EC;
-  --muted-foreground: #717348;
-  --accent: #BF9C88;
-  --accent-foreground: #FFFFFF;
-  --destructive: #D84545;
-  --border: #E0E5E1;
-  --input: #F5F7F6;
-  --ring: #5C7362;
-  --chart-1: #5C7362;
-  --chart-2: #717348;
-  --chart-3: #BF9C88;
-  --chart-4: #A67665;
-  --chart-5: #EBF2EC;
+  --muted: #F5F3FF;
+  --muted-foreground: #6B5B95;
+  --accent: #B4FD10;
+  --accent-foreground: #1D1347;
+  --destructive: #EF4444;
+  --border: #E5E7EB;
+  --input: #F8FAFC;
+  --ring: #7D4FD5;
+  --chart-1: #1D1347;
+  --chart-2: #7D4FD5;
+  --chart-3: #B4FD10;
+  --chart-4: #9333EA;
+  --chart-5: #DDD6FE;
   --sidebar: #FFFFFF;
-  --sidebar-foreground: #1a1a1a;
-  --sidebar-primary: #5C7362;
+  --sidebar-foreground: #1D1347;
+  --sidebar-primary: #1D1347;
   --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #BF9C88;
+  --sidebar-accent: #7D4FD5;
   --sidebar-accent-foreground: #FFFFFF;
-  --sidebar-border: #E0E5E1;
-  --sidebar-ring: #5C7362;
+  --sidebar-border: #E5E7EB;
+  --sidebar-ring: #7D4FD5;
 }
 
 .dark {
-  --background: #1a1a1a;
-  --foreground: #F0F0F0;
-  --card: #2a2a2a;
-  --card-foreground: #F0F0F0;
-  --popover: #2a2a2a;
-  --popover-foreground: #F0F0F0;
-  --primary: #7A9878;
-  --primary-foreground: #1a1a1a;
-  --secondary: #909060;
-  --secondary-foreground: #F0F0F0;
-  --muted: #3a3a3a;
-  --muted-foreground: #999999;
-  --accent: #D4B5A0;
-  --accent-foreground: #1a1a1a;
-  --destructive: #E85C5C;
-  --border: #404040;
-  --input: #303030;
-  --ring: #7A9878;
-  --chart-1: #7A9878;
-  --chart-2: #909060;
-  --chart-3: #D4B5A0;
-  --chart-4: #C08B78;
-  --chart-5: #1D3D2A;
-  --sidebar: #2a2a2a;
-  --sidebar-foreground: #F0F0F0;
-  --sidebar-primary: #7A9878;
-  --sidebar-primary-foreground: #1a1a1a;
-  --sidebar-accent: #D4B5A0;
-  --sidebar-accent-foreground: #1a1a1a;
-  --sidebar-border: #404040;
-  --sidebar-ring: #7A9878;
+  --background: #0F0926;
+  --foreground: #F3F4F6;
+  --card: #181038;
+  --card-foreground: #F3F4F6;
+  --popover: #181038;
+  --popover-foreground: #F3F4F6;
+  --primary: #8B5CF6;
+  --primary-foreground: #FFFFFF;
+  --secondary: #A855F7;
+  --secondary-foreground: #FFFFFF;
+  --muted: #241852;
+  --muted-foreground: #A78BFA;
+  --accent: #B4FD10;
+  --accent-foreground: #0F0926;
+  --destructive: #F87171;
+  --border: #2D1F66;
+  --input: #241852;
+  --ring: #8B5CF6;
+  --chart-1: #8B5CF6;
+  --chart-2: #B4FD10;
+  --chart-3: #C084FC;
+  --chart-4: #38BDF8;
+  --chart-5: #6366F1;
+  --sidebar: #181038;
+  --sidebar-foreground: #F3F4F6;
+  --sidebar-primary: #8B5CF6;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #7D4FD5;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #2D1F66;
+  --sidebar-ring: #8B5CF6;
 }
 
 /* ============================================
@@ -187,9 +187,9 @@
 }
 
 .color-info {
-  background-color: #EBF2EC;
-  border-color: #D8E9DC;
-  color: #3D5C47;
+  background-color: #F5F3FF;
+  border-color: #EDE9FE;
+  color: #130A33;
 }
 
 .color-info-icon {
@@ -199,11 +199,11 @@
 .color-neutral {
   background-color: #F5F7F6;
   border-color: #E0E5E1;
-  color: #5C7362;
+  color: #1D1347;
 }
 
 .color-neutral-icon {
-  color: #5C7362;
+  color: #1D1347;
 }
 
 /* ============================================
@@ -222,7 +222,7 @@
 }
 
 .stat-card:hover {
-  border-color: #5C7362;
+  border-color: #1D1347;
   box-shadow: 0 4px 12px rgba(92, 115, 98, 0.1);
   transform: translateY(-1px);
 }
@@ -236,8 +236,8 @@
   justify-content: center;
   flex-shrink: 0;
   font-size: 1.5rem;
-  background-color: #EBF2EC;
-  color: #5C7362;
+  background-color: #F5F3FF;
+  color: #1D1347;
 }
 
 .stat-card-content {
@@ -246,7 +246,7 @@
 
 .stat-card-label {
   font-size: 0.875rem;
-  color: #717348;
+  color: #7D4FD5;
   margin-bottom: 0.25rem;
   font-weight: 500;
 }
@@ -254,7 +254,7 @@
 .stat-card-value {
   font-size: 2rem;
   font-weight: 700;
-  color: #5C7362;
+  color: #1D1347;
   line-height: 1.2;
 }
 
@@ -270,13 +270,13 @@
   gap: 0.75rem;
   margin-bottom: 1.5rem;
   padding-bottom: 1rem;
-  border-bottom: 2px solid #5C7362;
+  border-bottom: 2px solid #1D1347;
 }
 
 .section-header-title {
   font-size: 1.25rem;
   font-weight: 600;
-  color: #5C7362;
+  color: #1D1347;
 }
 
 .table {
@@ -297,7 +297,7 @@
   padding: 1rem;
   text-align: left;
   font-weight: 600;
-  color: #5C7362;
+  color: #1D1347;
   font-size: 0.875rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -306,7 +306,7 @@
 .table td {
   padding: 1rem;
   border-bottom: 1px solid #F0F2F0;
-  color: #717348;
+  color: #7D4FD5;
   font-size: 0.875rem;
 }
 
@@ -345,8 +345,8 @@
 }
 
 .badge-info {
-  background-color: #D8E9DC;
-  color: #3D5C47;
+  background-color: #EDE9FE;
+  color: #130A33;
 }
 
 .alert {
@@ -403,13 +403,13 @@
 }
 
 .alert-info {
-  background-color: #EBF2EC;
-  border-left-color: #5C7362;
-  color: #3D5C47;
+  background-color: #F5F3FF;
+  border-left-color: #1D1347;
+  color: #130A33;
 }
 
 .alert-info .alert-icon {
-  color: #5C7362;
+  color: #1D1347;
 }
 
 .progress-bar {
@@ -421,7 +421,7 @@
 
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #5C7362, #717348);
+  background: linear-gradient(90deg, #1D1347, #7D4FD5);
   transition: width 0.3s ease;
   border-radius: 9999px;
 }
@@ -432,14 +432,14 @@
 .page-title {
   font-size: 2rem;
   font-weight: 700;
-  color: #5C7362;
+  color: #1D1347;
   line-height: 1.3;
   margin-bottom: 0.5rem;
 }
 
 .page-subtitle {
   font-size: 0.95rem;
-  color: #717348;
+  color: #7D4FD5;
   line-height: 1.6;
   margin-bottom: 1.5rem;
 }
@@ -447,20 +447,20 @@
 .card-title {
   font-size: 1.125rem;
   font-weight: 600;
-  color: #5C7362;
+  color: #1D1347;
   margin-bottom: 1rem;
 }
 
 .card-text {
   font-size: 0.875rem;
-  color: #717348;
+  color: #7D4FD5;
   line-height: 1.6;
 }
 
 .label {
   font-size: 0.875rem;
   font-weight: 500;
-  color: #5C7362;
+  color: #1D1347;
 }
 
 /* ============================================
@@ -486,7 +486,7 @@
 }
 
 .card-spacing:hover {
-  border-color: #5C7362;
+  border-color: #1D1347;
   box-shadow: 0 4px 12px rgba(92, 115, 98, 0.1);
 }
 

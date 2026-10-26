@@ -18,7 +18,7 @@ export const TesteComportamentalDisplay = ({ candidato }) => {
     <Card className="border-slate-200 shadow-lg overflow-hidden">
       <CardHeader className="border-b pb-4 bg-slate-50/50">
         <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-          <BarChart3 className="w-5 h-5 text-[#5C7362]" />
+          <BarChart3 className="w-5 h-5 text-[#1D1347]" />
           Teste Comportamental DISC
         </CardTitle>
       </CardHeader>
@@ -38,12 +38,12 @@ export const TesteComportamentalDisplay = ({ candidato }) => {
             <div className="grid grid-cols-2 gap-4">
               <div className="p-4 bg-slate-50 rounded-2xl border border-slate-100 text-center">
                 <p className="text-[10px] font-black uppercase text-slate-400 tracking-wider mb-1">Expectativa</p>
-                <p className="text-2xl font-black text-[#5C7362]">{teste.parte1.length}</p>
+                <p className="text-2xl font-black text-[#1D1347]">{teste.parte1.length}</p>
                 <p className="text-[10px] font-bold text-slate-500">Adjetivos</p>
               </div>
               <div className="p-4 bg-slate-50 rounded-2xl border border-slate-100 text-center">
                 <p className="text-[10px] font-black uppercase text-slate-400 tracking-wider mb-1">Autoimagem</p>
-                <p className="text-2xl font-black text-[#BF9C88]">{teste.parte2.length}</p>
+                <p className="text-2xl font-black text-[#B4FD10]">{teste.parte2.length}</p>
                 <p className="text-[10px] font-bold text-slate-500">Adjetivos</p>
               </div>
             </div>

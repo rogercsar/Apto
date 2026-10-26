@@ -40,7 +40,7 @@ export function ExperienciasSecao({ candidato, salvando, editando, onEditar, onC
       <Card className="border-slate-200 shadow-lg">
         <CardHeader className="flex flex-row items-center justify-between border-b pb-4">
           <CardTitle>Gerenciar Experiências</CardTitle>
-          <Button type="button" variant="outline" size="sm" onClick={handleAdd} className="gap-2 border-[#5C7362] text-[#5C7362] hover:bg-[#5C7362]/10">
+          <Button type="button" variant="outline" size="sm" onClick={handleAdd} className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10">
             <Plus className="w-4 h-4" /> Add Experiência
           </Button>
         </CardHeader>
@@ -79,7 +79,7 @@ export function ExperienciasSecao({ candidato, salvando, editando, onEditar, onC
                         id={`atual-${index}`} 
                         checked={exp.atual} 
                         onChange={(e) => handleChange(index, 'atual', e.target.checked)} 
-                        className="rounded border-slate-300 text-[#5C7362] focus:ring-[#5C7362]"
+                        className="rounded border-slate-300 text-[#1D1347] focus:ring-[#1D1347]"
                       />
                       <label htmlFor={`atual-${index}`} className="text-xs font-bold text-slate-500 cursor-pointer">Trabalho atualmente aqui</label>
                     </div>
@@ -88,7 +88,7 @@ export function ExperienciasSecao({ candidato, salvando, editando, onEditar, onC
                 <div className="space-y-2 pt-2">
                   <label className="text-sm font-bold text-slate-700">Descrição das Atividades</label>
                   <textarea 
-                    className="w-full min-h-[120px] p-4 border rounded-xl text-sm focus:ring-2 focus:ring-[#5C7362] focus:border-transparent outline-none bg-white transition-all shadow-inner"
+                    className="w-full min-h-[120px] p-4 border rounded-xl text-sm focus:ring-2 focus:ring-[#1D1347] focus:border-transparent outline-none bg-white transition-all shadow-inner"
                     value={exp.descricao}
                     onChange={(e) => handleChange(index, 'descricao', e.target.value)}
                     placeholder="Descreva suas principais responsabilidades, tecnologias utilizadas e conquistas..."
@@ -101,13 +101,13 @@ export function ExperienciasSecao({ candidato, salvando, editando, onEditar, onC
               <div className="text-center py-12 bg-slate-50 rounded-3xl border-2 border-dashed border-slate-200">
                 <Briefcase className="w-12 h-12 text-slate-300 mx-auto mb-4" />
                 <p className="text-slate-400 font-medium">Nenhuma experiência profissional informada.</p>
-                <Button type="button" variant="link" onClick={handleAdd} className="text-[#5C7362] font-bold">Adicionar agora</Button>
+                <Button type="button" variant="link" onClick={handleAdd} className="text-[#1D1347] font-bold">Adicionar agora</Button>
               </div>
             )}
 
             <div className="flex justify-end gap-3 pt-6 border-t mt-8">
               <Button type="button" variant="outline" onClick={onCancelar} disabled={salvando} className="rounded-xl h-11 px-6">Cancelar</Button>
-              <Button type="submit" disabled={salvando} className="bg-[#5C7362] hover:bg-[#4A5D4F] rounded-xl h-11 px-8 font-bold">
+              <Button type="submit" disabled={salvando} className="bg-[#1D1347] hover:bg-[#25155A] rounded-xl h-11 px-8 font-bold">
                 {salvando ? 'Salvando...' : 'Confirmar Alterações'}
               </Button>
             </div>
@@ -121,13 +121,13 @@ export function ExperienciasSecao({ candidato, salvando, editando, onEditar, onC
     <Card className="border-slate-200 shadow-sm transition-all hover:shadow-md">
       <CardHeader className="flex flex-row items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full bg-[#5C7362]/10 flex items-center justify-center">
-            <Briefcase className="w-5 h-5 text-[#5C7362]" />
+          <div className="w-10 h-10 rounded-full bg-[#1D1347]/10 flex items-center justify-center">
+            <Briefcase className="w-5 h-5 text-[#1D1347]" />
           </div>
           <CardTitle>Experiência Profissional</CardTitle>
         </div>
         {showEditButton && (
-          <Button variant="outline" size="sm" onClick={onEditar} className="gap-2 border-[#5C7362] text-[#5C7362] hover:bg-[#5C7362]/10 rounded-lg">
+          <Button variant="outline" size="sm" onClick={onEditar} className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10 rounded-lg">
             <Edit className="w-4 h-4" /> Editar
           </Button>
         )}
@@ -139,7 +139,7 @@ export function ExperienciasSecao({ candidato, salvando, editando, onEditar, onC
           <div className="space-y-8 py-2">
             {experiencias.map((exp, index) => (
               <div key={index} className="relative pl-10 before:content-[''] before:absolute before:left-[19px] before:top-2 before:bottom-0 before:w-[2px] before:bg-slate-100 last:before:hidden">
-                <div className="absolute left-0 top-0 w-10 h-10 rounded-full bg-white border-2 border-slate-100 flex items-center justify-center z-10 shadow-sm group-hover:border-[#5C7362] transition-colors">
+                <div className="absolute left-0 top-0 w-10 h-10 rounded-full bg-white border-2 border-slate-100 flex items-center justify-center z-10 shadow-sm group-hover:border-[#1D1347] transition-colors">
                   <Building2 className="w-4 h-4 text-slate-400" />
                 </div>
                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-2">
@@ -148,7 +148,7 @@ export function ExperienciasSecao({ candidato, salvando, editando, onEditar, onC
                     {exp.data_inicio ? (typeof exp.data_inicio === 'string' ? exp.data_inicio.split('-')[0] : new Date(exp.data_inicio).getFullYear()) : ''} – {exp.atual ? 'Presente' : (exp.data_fim ? (typeof exp.data_fim === 'string' ? exp.data_fim.split('-')[0] : new Date(exp.data_fim).getFullYear()) : '')}
                   </Badge>
                 </div>
-                <p className="text-[#5C7362] font-black text-sm flex items-center gap-2 mb-4">
+                <p className="text-[#1D1347] font-black text-sm flex items-center gap-2 mb-4">
                   {exp.empresa}
                 </p>
                 {exp.descricao && (

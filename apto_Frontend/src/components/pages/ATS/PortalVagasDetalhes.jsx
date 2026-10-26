@@ -41,7 +41,7 @@ const Navbar = ({ job }) => {
     };
 
     return (
-        <nav className="bg-[#5C7362] border-b border-[#5C7362] sticky top-0 z-50 h-16 md:h-20 flex items-center">
+        <nav className="bg-[#1D1347] border-b border-[#1D1347] sticky top-0 z-50 h-16 md:h-20 flex items-center">
             <div className="max-w-7xl w-full mx-auto px-4 flex justify-between items-center">
                 <div className="flex items-center gap-8">
                     <Link to="/" className="flex items-center gap-2">
@@ -55,9 +55,9 @@ const Navbar = ({ job }) => {
                     </Link>
 
                     <ul className="hidden md:flex items-center gap-6 font-semibold text-white/85">
-                        <li><Link to="/vagas" className="text-white border-b border-white/40 pb-0.5 hover:text-[#F4E8E1] transition">Todas as Vagas</Link></li>
-                        <li><Link to="/para-empresas" className="hover:text-[#F4E8E1] transition">Para Empresas</Link></li>
-                        <li><a href="#" className="hover:text-[#F4E8E1] transition">Blog</a></li>
+                        <li><Link to="/vagas" className="text-white border-b border-white/40 pb-0.5 hover:text-[#F5F3FF] transition">Todas as Vagas</Link></li>
+                        <li><Link to="/para-empresas" className="hover:text-[#F5F3FF] transition">Para Empresas</Link></li>
+                        <li><a href="#" className="hover:text-[#F5F3FF] transition">Blog</a></li>
                     </ul>
                 </div>
 
@@ -66,7 +66,7 @@ const Navbar = ({ job }) => {
                     {isLogged ? (
                         <Button
                             onClick={() => navigate('/portal-candidato')}
-                            className="bg-white text-[#375047] hover:bg-white/90 font-bold px-6 rounded-xl animate-in fade-in zoom-in duration-300 flex items-center gap-2"
+                            className="bg-white text-[#1D1347] hover:bg-white/90 font-bold px-6 rounded-xl animate-in fade-in zoom-in duration-300 flex items-center gap-2"
                         >
                             <UserCircle className="w-5 h-5" />
                             Acessar Perfil
@@ -74,7 +74,7 @@ const Navbar = ({ job }) => {
                     ) : (
                         <>
                             <Button variant="ghost" onClick={handleLoginRedirect} className="font-bold text-white hover:bg-white/10 hover:text-white">Entrar</Button>
-                            <Button onClick={handleRegistroRedirect} className="bg-[#BF9C88] hover:bg-[#B48E79] text-[#2D2622] font-bold px-6 rounded-xl">Cadastre-se</Button>
+                            <Button onClick={handleRegistroRedirect} className="bg-[#B4FD10] hover:bg-[#B48E79] text-[#2D2622] font-bold px-6 rounded-xl">Cadastre-se</Button>
                         </>
                     )}
                 </div>
@@ -440,11 +440,11 @@ const PortalVagasDetalhes = () => {
         return (
             <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center">
                 <div className="flex flex-col items-center gap-6 animate-pulse">
-                    <div className="w-16 h-16 bg-[#5C7362]/10 rounded-3xl flex items-center justify-center">
-                        <Loader2 className="w-8 h-8 text-[#5C7362] animate-spin" />
+                    <div className="w-16 h-16 bg-[#1D1347]/10 rounded-3xl flex items-center justify-center">
+                        <Loader2 className="w-8 h-8 text-[#1D1347] animate-spin" />
                     </div>
                     <div className="text-center space-y-2">
-                        <p className="text-[#5C7362] font-black uppercase tracking-[0.3em] text-[10px]">Apto Analytics</p>
+                        <p className="text-[#1D1347] font-black uppercase tracking-[0.3em] text-[10px]">Apto Analytics</p>
                         <p className="text-slate-400 font-bold text-sm">Carregando detalhes exclusivos da vaga...</p>
                     </div>
                 </div>
@@ -469,7 +469,7 @@ const PortalVagasDetalhes = () => {
                         </p>
                         <Button
                             onClick={() => navigate('/vagas')}
-                            className="bg-[#5C7362] hover:bg-[#4A5D4F] text-white font-bold h-12 px-8 rounded-xl shadow-md transition-all"
+                            className="bg-[#1D1347] hover:bg-[#25155A] text-white font-bold h-12 px-8 rounded-xl shadow-md transition-all"
                         >
                             Ver todas as vagas abertas
                         </Button>
@@ -478,7 +478,7 @@ const PortalVagasDetalhes = () => {
                     {outrasVagas.length > 0 && (
                         <div>
                             <h2 className="text-xl font-black text-slate-800 mb-6 flex items-center gap-2">
-                                <Briefcase className="text-[#5C7362]" size={22} />
+                                <Briefcase className="text-[#1D1347]" size={22} />
                                 Oportunidades disponíveis para você
                             </h2>
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -486,14 +486,14 @@ const PortalVagasDetalhes = () => {
                                     <Link
                                         key={v.id}
                                         to={`/vagas/${v.id}`}
-                                        className="bg-white p-6 rounded-2xl border border-slate-200 hover:border-[#5C7362]/40 hover:shadow-lg transition-all group flex flex-col justify-between"
+                                        className="bg-white p-6 rounded-2xl border border-slate-200 hover:border-[#1D1347]/40 hover:shadow-lg transition-all group flex flex-col justify-between"
                                     >
                                         <div>
-                                            <span className="text-xs font-bold text-[#5C7362] uppercase tracking-wider">{v.area || 'Geral'}</span>
-                                            <h3 className="font-bold text-lg text-slate-800 mt-1 group-hover:text-[#5C7362] transition-colors">{v.title}</h3>
+                                            <span className="text-xs font-bold text-[#1D1347] uppercase tracking-wider">{v.area || 'Geral'}</span>
+                                            <h3 className="font-bold text-lg text-slate-800 mt-1 group-hover:text-[#1D1347] transition-colors">{v.title}</h3>
                                             <p className="text-slate-500 text-sm mt-1">{v.company || 'Apto'} • {v.location || 'Cuiabá - MT'}</p>
                                         </div>
-                                        <div className="flex items-center justify-between mt-6 pt-4 border-t border-slate-100 text-sm font-bold text-[#5C7362]">
+                                        <div className="flex items-center justify-between mt-6 pt-4 border-t border-slate-100 text-sm font-bold text-[#1D1347]">
                                             <span>Conferir vaga</span>
                                             <ChevronRight size={16} className="group-hover:translate-x-1 transition-transform" />
                                         </div>
@@ -511,7 +511,7 @@ const PortalVagasDetalhes = () => {
         <Card className="border-slate-200 shadow-sm hover:shadow-md transition-all overflow-hidden">
             <div className="p-8">
                 <h3 className="text-lg font-black text-slate-800 mb-6 flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-xl bg-[#5C7362]/10 flex items-center justify-center text-[#5C7362]">
+                    <div className="w-10 h-10 rounded-xl bg-[#1D1347]/10 flex items-center justify-center text-[#1D1347]">
                         <Icon size={20} />
                     </div>
                     {title}
@@ -541,15 +541,15 @@ const PortalVagasDetalhes = () => {
             )}
 
             {/* Premium Header / Hero Area */}
-            <div className="bg-gradient-to-br from-[#5C7362] via-[#4A5D4F] to-[#5C7362] text-white relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32">
-                <div className="absolute top-0 right-0 w-96 h-96 bg-[#5C7362]/20 rounded-full blur-3xl -mr-32 -mt-32 pointer-events-none opacity-50"></div>
+            <div className="bg-gradient-to-br from-[#1D1347] via-[#25155A] to-[#1D1347] text-white relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32">
+                <div className="absolute top-0 right-0 w-96 h-96 bg-[#1D1347]/20 rounded-full blur-3xl -mr-32 -mt-32 pointer-events-none opacity-50"></div>
 
                 <div className="max-w-7xl mx-auto px-4 relative z-10">
                     <div className="flex flex-col md:flex-row items-center md:items-end justify-between gap-8">
                         <div className="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10 text-center md:text-left">
                             <div className="space-y-4">
                                 <div className="flex flex-wrap justify-center md:justify-start gap-2">
-                                    <Badge className="bg-[#5C7362]/20 text-[#86efac] border-none font-black px-3 py-1 uppercase tracking-wider text-[10px] backdrop-blur-md">{job.area}</Badge>
+                                    <Badge className="bg-[#1D1347]/20 text-[#86efac] border-none font-black px-3 py-1 uppercase tracking-wider text-[10px] backdrop-blur-md">{job.area}</Badge>
                                     {job.mode && <Badge variant="outline" className="border-white/20 text-white/70 font-bold px-3 py-1 uppercase tracking-wider text-[10px]">{job.mode}</Badge>}
                                 </div>
 
@@ -557,18 +557,18 @@ const PortalVagasDetalhes = () => {
                                     {job.title}
                                 </h1>
                                 {job.codigo && (
-                                    <p className="text-lg md:text-xl font-black text-[#BF9C88] uppercase tracking-wider">
+                                    <p className="text-lg md:text-xl font-black text-[#B4FD10] uppercase tracking-wider">
                                         Código: {job.codigo}
                                     </p>
                                 )}
 
                                 <div className="flex flex-wrap justify-center md:justify-start items-center gap-x-6 gap-y-3 text-white/60 font-medium text-sm">
                                     <span className="flex items-center gap-2">
-                                        <Building2 size={16} className="text-[#5C7362]" />
+                                        <Building2 size={16} className="text-[#1D1347]" />
                                         {job.razao_social || job.company || recruiterProfile?.company || 'Empresa Confidencial'}
                                     </span>
                                     <span className="flex items-center gap-2">
-                                        <MapPin size={16} className="text-[#5C7362]" />
+                                        <MapPin size={16} className="text-[#1D1347]" />
                                         {job.location}
                                     </span>
                                     <span className="flex items-center gap-2">
@@ -604,7 +604,7 @@ const PortalVagasDetalhes = () => {
                                             handleCandidatar();
                                         }}
                                         disabled={isApplying}
-                                        className="h-14 px-8 bg-[#5C7362] hover:bg-[#4A5D4F] text-white font-black rounded-2xl shadow-xl shadow-[#5C7362]/20 hover:shadow-[#5C7362]/40 hover:-translate-y-1 transition-all flex items-center gap-3 text-lg"
+                                        className="h-14 px-8 bg-[#1D1347] hover:bg-[#25155A] text-white font-black rounded-2xl shadow-xl shadow-[#1D1347]/20 hover:shadow-[#1D1347]/40 hover:-translate-y-1 transition-all flex items-center gap-3 text-lg"
                                     >
                                         {isApplying ? <Loader2 className="animate-spin" size={24} /> : (
                                             <>
@@ -629,7 +629,7 @@ const PortalVagasDetalhes = () => {
                                                 }
                                                 navigate('/portal-candidato/curriculo');
                                             }}
-                                            className="w-full bg-[#5C7362] hover:bg-[#4A5D4F] text-white text-xs font-bold h-9 rounded-xl flex items-center justify-center gap-2 mt-1"
+                                            className="w-full bg-[#1D1347] hover:bg-[#25155A] text-white text-xs font-bold h-9 rounded-xl flex items-center justify-center gap-2 mt-1"
                                         >
                                             Completar Perfil Agora
                                             <ArrowRight size={14} />
@@ -650,12 +650,12 @@ const PortalVagasDetalhes = () => {
                         {/* Summary Stats Grid */}
                         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                             {[
-                                { icon: Briefcase, label: "Modelo", value: job.mode, color: "text-[#5C7362] bg-[#5C7362]/5" },
-                                { icon: Plus, label: "Regime", value: job.type, color: "text-[#BF9C88] bg-[#BF9C88]/10" },
+                                { icon: Briefcase, label: "Modelo", value: job.mode, color: "text-[#1D1347] bg-[#1D1347]/5" },
+                                { icon: Plus, label: "Regime", value: job.type, color: "text-[#B4FD10] bg-[#B4FD10]/10" },
                                 { icon: ShieldCheck, label: "Setor", value: job.area, color: "text-sky-600 bg-sky-50" },
                                 { icon: GraduationCap, label: "Escolaridade", value: job.education || 'Não informada', color: "text-purple-600 bg-purple-50" },
                                 { icon: Clock, label: "Experiência", value: job.experience ? `${job.experience} meses` : 'Não informada', color: "text-amber-600 bg-amber-50" },
-                                { icon: DollarSign, label: "Salário", value: formatSalary(job.salaryMin, job.salaryMax), color: "text-[#5C7362] bg-[#5C7362]/5" }
+                                { icon: DollarSign, label: "Salário", value: formatSalary(job.salaryMin, job.salaryMax), color: "text-[#1D1347] bg-[#1D1347]/5" }
                             ].map((stat, i) => (
                                 <Card key={i} className="border border-slate-200 shadow-sm flex items-center gap-4 p-5 hover:shadow-md transition-shadow bg-white">
                                     <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 ${stat.color}`}>
@@ -712,7 +712,7 @@ const PortalVagasDetalhes = () => {
                                             </h3>
                                             <div className="flex flex-wrap gap-3">
                                                 {job.softSkills.map((s, i) => (
-                                                    <div key={i} className="flex items-center gap-2 bg-[#5C7362]/5 text-[#5C7362] px-5 py-2.5 rounded-2xl text-sm font-bold border border-[#5C7362]/10 transition-colors hover:bg-[#5C7362]/10">
+                                                    <div key={i} className="flex items-center gap-2 bg-[#1D1347]/5 text-[#1D1347] px-5 py-2.5 rounded-2xl text-sm font-bold border border-[#1D1347]/10 transition-colors hover:bg-[#1D1347]/10">
                                                         <CheckCircle2 size={16} /> {s}
                                                     </div>
                                                 ))}
@@ -753,7 +753,7 @@ const PortalVagasDetalhes = () => {
                                     <div className="relative pl-8 space-y-8 before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-slate-100">
                                         {job.etapas.map((etapa, idx) => (
                                             <div key={etapa.id || idx} className="relative">
-                                                <div className="absolute -left-[29px] top-1 w-6 h-6 rounded-full bg-white border-2 border-[#5C7362] flex items-center justify-center text-[#5C7362] z-10 shadow-sm">
+                                                <div className="absolute -left-[29px] top-1 w-6 h-6 rounded-full bg-white border-2 border-[#1D1347] flex items-center justify-center text-[#1D1347] z-10 shadow-sm">
                                                     <Check size={12} strokeWidth={4} />
                                                 </div>
                                                 <div className="space-y-1">
@@ -791,7 +791,7 @@ const PortalVagasDetalhes = () => {
                                     )}
                                 </div>
                                 <h3 className="text-xl font-black text-slate-800">{job?.company || recruiterProfile?.company || 'Empresa Confidencial'}</h3>
-                                {recruiterProfile?.industry && <p className="text-[#5C7362] font-black text-[10px] tracking-widest uppercase mt-2 opacity-80">{recruiterProfile.industry}</p>}
+                                {recruiterProfile?.industry && <p className="text-[#1D1347] font-black text-[10px] tracking-widest uppercase mt-2 opacity-80">{recruiterProfile.industry}</p>}
                             </div>
 
                             {applyError && (
@@ -808,7 +808,7 @@ const PortalVagasDetalhes = () => {
                                                 }
                                                 navigate('/portal-candidato/curriculo');
                                             }}
-                                            className="w-full bg-[#5C7362] hover:bg-[#4A5D4F] text-white text-xs font-bold h-9 rounded-xl flex items-center justify-center gap-2 mt-1"
+                                            className="w-full bg-[#1D1347] hover:bg-[#25155A] text-white text-xs font-bold h-9 rounded-xl flex items-center justify-center gap-2 mt-1"
                                         >
                                             Completar Perfil Agora
                                             <ArrowRight size={14} />
@@ -832,7 +832,7 @@ const PortalVagasDetalhes = () => {
                                             <Linkedin size={20} />
                                         </a>
                                     )}
-                                    <div className="w-11 h-11 flex items-center justify-center bg-white text-slate-400 rounded-2xl hover:bg-slate-100 hover:text-[#5C7362] transition-all border border-slate-100 hover:border-slate-200 cursor-pointer">
+                                    <div className="w-11 h-11 flex items-center justify-center bg-white text-slate-400 rounded-2xl hover:bg-slate-100 hover:text-[#1D1347] transition-all border border-slate-100 hover:border-slate-200 cursor-pointer">
                                         <Share2 size={20} />
                                     </div>
                                 </div>
@@ -847,12 +847,12 @@ const PortalVagasDetalhes = () => {
                         <div className="flex items-center justify-between mb-8">
                             <div>
                                 <h2 className="text-2xl font-black text-slate-800 flex items-center gap-2">
-                                    <Briefcase className="text-[#5C7362]" />
+                                    <Briefcase className="text-[#1D1347]" />
                                     Outras vagas de emprego em destaque
                                 </h2>
                                 <p className="text-slate-500 text-sm mt-1">Explore mais oportunidades em Cuiabá, MT e outras regiões do Brasil.</p>
                             </div>
-                            <Link to="/vagas" className="hidden sm:flex items-center gap-1 font-bold text-sm text-[#5C7362] hover:underline">
+                            <Link to="/vagas" className="hidden sm:flex items-center gap-1 font-bold text-sm text-[#1D1347] hover:underline">
                                 Ver todas as vagas <ChevronRight size={16} />
                             </Link>
                         </div>
@@ -861,14 +861,14 @@ const PortalVagasDetalhes = () => {
                                 <Link
                                     key={v.id}
                                     to={`/vagas/${v.id}`}
-                                    className="bg-white p-5 rounded-2xl border border-slate-200 hover:border-[#5C7362]/40 hover:shadow-lg transition-all group flex flex-col justify-between"
+                                    className="bg-white p-5 rounded-2xl border border-slate-200 hover:border-[#1D1347]/40 hover:shadow-lg transition-all group flex flex-col justify-between"
                                 >
                                     <div>
-                                        <span className="text-[11px] font-bold text-[#5C7362] uppercase tracking-wider">{v.area || 'Oportunidade'}</span>
-                                        <h3 className="font-bold text-base text-slate-800 mt-1 line-clamp-2 group-hover:text-[#5C7362] transition-colors">{v.title}</h3>
+                                        <span className="text-[11px] font-bold text-[#1D1347] uppercase tracking-wider">{v.area || 'Oportunidade'}</span>
+                                        <h3 className="font-bold text-base text-slate-800 mt-1 line-clamp-2 group-hover:text-[#1D1347] transition-colors">{v.title}</h3>
                                         <p className="text-slate-500 text-xs mt-1">{v.location || 'Cuiabá - MT'}</p>
                                     </div>
-                                    <div className="flex items-center justify-between mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-[#5C7362]">
+                                    <div className="flex items-center justify-between mt-4 pt-3 border-t border-slate-100 text-xs font-bold text-[#1D1347]">
                                         <span>Acessar vaga</span>
                                         <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
                                     </div>
@@ -880,7 +880,7 @@ const PortalVagasDetalhes = () => {
             </main>
 
             {/* Footer */}
-            <footer className="bg-[#5C7362] pt-20 pb-10 text-white/70 mt-20">
+            <footer className="bg-[#1D1347] pt-20 pb-10 text-white/70 mt-20">
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
                         <div className="space-y-6">
@@ -896,7 +896,7 @@ const PortalVagasDetalhes = () => {
                             <p className="text-sm leading-relaxed">
                                 Plataforma especializada em Recrutamento, Seleção e Gestão de Pessoas em todo o Brasil.
                             </p>
-                            <p className="text-xs text-[#BF9C88] font-bold">
+                            <p className="text-xs text-[#B4FD10] font-bold">
                                 Apto • Recrutamento & Seleção
                             </p>
                         </div>
@@ -904,36 +904,36 @@ const PortalVagasDetalhes = () => {
                         <div>
                             <h4 className="text-white font-bold mb-6">Candidatos</h4>
                             <ul className="space-y-4 text-sm">
-                                <li><Link to="/vagas" className="hover:text-[#BF9C88] transition">Vagas Disponíveis</Link></li>
-                                <li><Link to="/portal-candidato/login" className="hover:text-[#BF9C88] transition">Minhas Candidaturas</Link></li>
-                                <li><Link to="/portal-candidato/registro" className="hover:text-[#BF9C88] transition">Cadastrar Currículo</Link></li>
-                                <li><Link to="/" className="hover:text-[#BF9C88] transition">Sobre a Apto</Link></li>
+                                <li><Link to="/vagas" className="hover:text-[#B4FD10] transition">Vagas Disponíveis</Link></li>
+                                <li><Link to="/portal-candidato/login" className="hover:text-[#B4FD10] transition">Minhas Candidaturas</Link></li>
+                                <li><Link to="/portal-candidato/registro" className="hover:text-[#B4FD10] transition">Cadastrar Currículo</Link></li>
+                                <li><Link to="/" className="hover:text-[#B4FD10] transition">Sobre a Apto</Link></li>
                             </ul>
                         </div>
 
                         <div>
                             <h4 className="text-white font-bold mb-6">Para Empresas</h4>
                             <ul className="space-y-4 text-sm">
-                                <li><Link to="/para-empresas" className="hover:text-[#F4E8E1] transition text-white">Serviços de R&S</Link></li>
-                                <li><Link to="/para-empresas#contato" className="hover:text-[#BF9C88] transition">Divulgar Vagas</Link></li>
-                                <li><Link to="/para-empresas#contato" className="hover:text-[#BF9C88] transition">Fale com Especialistas</Link></li>
+                                <li><Link to="/para-empresas" className="hover:text-[#F5F3FF] transition text-white">Serviços de R&S</Link></li>
+                                <li><Link to="/para-empresas#contato" className="hover:text-[#B4FD10] transition">Divulgar Vagas</Link></li>
+                                <li><Link to="/para-empresas#contato" className="hover:text-[#B4FD10] transition">Fale com Especialistas</Link></li>
                             </ul>
                         </div>
 
                         <div>
                             <h4 className="text-white font-bold mb-6">Apto</h4>
                             <ul className="space-y-4 text-sm">
-                                <li><Link to="/para-empresas" className="hover:text-[#BF9C88] transition">Sobre Nós</Link></li>
-                                <li><Link to="/vagas" className="hover:text-[#BF9C88] transition">Mural de Oportunidades</Link></li>
+                                <li><Link to="/para-empresas" className="hover:text-[#B4FD10] transition">Sobre Nós</Link></li>
+                                <li><Link to="/vagas" className="hover:text-[#B4FD10] transition">Mural de Oportunidades</Link></li>
                             </ul>
                         </div>
                     </div>
 
                     <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-xs font-medium">
                         <div className="flex gap-8">
-                            <span className="text-[#BF9C88]">Apto</span>
-                            <Link to="/termos-de-uso" className="hover:text-[#BF9C88] transition">Termos de Uso</Link>
-                            <Link to="/aviso-privacidade" className="hover:text-[#BF9C88] transition">Aviso de Privacidade (LGPD)</Link>
+                            <span className="text-[#B4FD10]">Apto</span>
+                            <Link to="/termos-de-uso" className="hover:text-[#B4FD10] transition">Termos de Uso</Link>
+                            <Link to="/aviso-privacidade" className="hover:text-[#B4FD10] transition">Aviso de Privacidade (LGPD)</Link>
                         </div>
                         <p>© 2026 Apto. Todos os direitos reservados.</p>
                     </div>

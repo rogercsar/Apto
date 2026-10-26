@@ -10,7 +10,7 @@ export default function ApuracaoTab({ stats }) {
     <Card className="border-none shadow-sm overflow-hidden">
       <CardHeader className="bg-white border-b border-slate-100">
         <CardTitle className="text-lg flex items-center gap-2">
-          <TrendingUp className="w-5 h-5 text-[#5C7362]" />
+          <TrendingUp className="w-5 h-5 text-[#1D1347]" />
           Visão Analítica e Indicadores de Esforço
         </CardTitle>
       </CardHeader>

@@ -42,15 +42,15 @@ export function SimplifiedCandidaturaCard({ candidatura, onView }) {
 
   return (
     <div 
-      className="group bg-white rounded-xl p-4 border border-slate-200 shadow-sm hover:border-[#5C7362]/40 hover:shadow-md transition-all cursor-pointer flex items-center justify-between"
+      className="group bg-white rounded-xl p-4 border border-slate-200 shadow-sm hover:border-[#1D1347]/40 hover:shadow-md transition-all cursor-pointer flex items-center justify-between"
       onClick={() => onView(candidatura)}
     >
       <div className="flex items-center gap-4 min-w-0">
-        <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-[#5C7362] shrink-0 group-hover:bg-[#5C7362] group-hover:text-white transition-all">
+        <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-[#1D1347] shrink-0 group-hover:bg-[#1D1347] group-hover:text-white transition-all">
           <Briefcase className="w-6 h-6" />
         </div>
         <div className="min-w-0">
-          <h4 className="font-bold text-slate-800 truncate leading-tight group-hover:text-[#5C7362] transition-colors">{getVagaTitulo()}</h4>
+          <h4 className="font-bold text-slate-800 truncate leading-tight group-hover:text-[#1D1347] transition-colors">{getVagaTitulo()}</h4>
           <div className="flex items-center gap-2">
             <p className="text-xs text-slate-400 font-medium truncate uppercase tracking-wider">{getEmpresaNome()}</p>
             {candidatura.salario_ofertado && (
@@ -67,7 +67,7 @@ export function SimplifiedCandidaturaCard({ candidatura, onView }) {
         <Badge className={`text-[10px] font-black uppercase tracking-widest px-2.5 py-1 ${STATUS_COLORS[statusKey] || 'bg-slate-100 text-slate-700'}`}>
           {STATUS_LABELS[statusKey] || (isVagaClosed ? 'Vaga Encerrada' : candidatura?.status || 'Status')}
         </Badge>
-        <ArrowRight className="w-4 h-4 text-slate-300 group-hover:text-[#5C7362] group-hover:translate-x-1 transition-all" />
+        <ArrowRight className="w-4 h-4 text-slate-300 group-hover:text-[#1D1347] group-hover:translate-x-1 transition-all" />
       </div>
     </div>
   )

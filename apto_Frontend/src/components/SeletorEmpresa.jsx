@@ -57,7 +57,7 @@ export default function SeletorEmpresa() {
           {podeTrocarEmpresa ? (
             <Search className="w-4 h-4 text-gray-600" />
           ) : (
-            <Building2 className="w-4 h-4 text-[#5C7362]" />
+            <Building2 className="w-4 h-4 text-[#1D1347]" />
           )}
           <span className="text-sm text-gray-700 font-medium truncate max-w-xs flex items-center gap-1.5">
             {empresaSelecionada?.nome || 'Minha Empresa'}

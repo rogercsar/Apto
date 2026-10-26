@@ -85,7 +85,7 @@ const PortalVagasApply = () => {
     return (
         <div className="min-h-screen bg-slate-50 font-sans py-12 px-4">
             <div className="max-w-2xl mx-auto">
-                <Link to={`/vagas/${job.id}`} className="inline-flex items-center gap-2 text-slate-500 hover:text-[#5C7362] mb-8 transition font-medium group">
+                <Link to={`/vagas/${job.id}`} className="inline-flex items-center gap-2 text-slate-500 hover:text-[#1D1347] mb-8 transition font-medium group">
                     <ArrowLeft size={20} className="group-hover:-translate-x-1 transition-transform" /> Voltar para Detalhes da Vaga
                 </Link>
 
@@ -94,7 +94,7 @@ const PortalVagasApply = () => {
                         <Building2 size={32} />
                     </div>
 
-                    <p className="font-semibold text-[#5C7362] mb-2">Você está se candidatando para</p>
+                    <p className="font-semibold text-[#1D1347] mb-2">Você está se candidatando para</p>
                     <h1 className="text-3xl font-bold text-slate-900 mb-2">{job.title}</h1>
                     <div className="flex items-center justify-center gap-2 text-slate-500 mb-8">
                         <MapPin size={16} />
@@ -113,7 +113,7 @@ const PortalVagasApply = () => {
                                 <Button
                                     onClick={handleApply}
                                     disabled={isApplying}
-                                    className="w-full py-6 text-lg bg-gradient-to-r from-[#5C7362] to-[#3D5C47] hover:from-[#6B8470] hover:to-[#4A6B54] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
+                                    className="w-full py-6 text-lg bg-gradient-to-r from-[#1D1347] to-[#130A33] hover:from-[#2B1B6D] hover:to-[#4A6B54] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
                                 >
                                     {isApplying ? <Loader2 className="animate-spin" size={20} /> : <CheckCircle size={20} />}
                                     {isApplying ? 'Processando...' : 'Confirmar Candidatura'}
@@ -126,7 +126,7 @@ const PortalVagasApply = () => {
                                 <div className="flex flex-col gap-4">
                                     <Button
                                         onClick={() => handleAuthRedirect('login')}
-                                        className="w-full py-6 text-lg bg-gradient-to-r from-[#5C7362] to-[#3D5C47] hover:from-[#6B8470] hover:to-[#4A6B54] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
+                                        className="w-full py-6 text-lg bg-gradient-to-r from-[#1D1347] to-[#130A33] hover:from-[#2B1B6D] hover:to-[#4A6B54] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
                                     >
                                         <LogIn size={20} />
                                         Entrar para Candidatar-se
@@ -134,7 +134,7 @@ const PortalVagasApply = () => {
                                     <Button
                                         onClick={() => handleAuthRedirect('register')}
                                         variant="outline"
-                                        className="w-full py-6 text-lg gap-2 border-[#5C7362] text-[#5C7362] hover:bg-[#5C7362]/10 font-bold rounded-lg"
+                                        className="w-full py-6 text-lg gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10 font-bold rounded-lg"
                                     >
                                         <UserPlus size={20} />
                                         Criar Conta e Candidatar-se

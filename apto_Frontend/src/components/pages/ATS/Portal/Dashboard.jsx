@@ -139,7 +139,7 @@ function Dashboard({ candidato, stats = {}, candidaturas = [], recomendadas = []
       )}
 
       {/* Seção de Boas-vindas */}
-      <div className="bg-gradient-to-r from-[#5C7362] to-[#4A5D4F] rounded-3xl p-10 text-white">
+      <div className="bg-gradient-to-r from-[#1D1347] to-[#25155A] rounded-3xl p-10 text-white">
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-4xl font-black mb-2">Bem-vindo(a) de volta, {firstName}!</h1>
@@ -187,7 +187,7 @@ function Dashboard({ candidato, stats = {}, candidaturas = [], recomendadas = []
               <CardTitle>Suas Últimas Candidaturas</CardTitle>
               <Button
                 variant="link"
-                className="text-[#5C7362] font-bold gap-2"
+                className="text-[#1D1347] font-bold gap-2"
                 onClick={() => navigate('/portal-candidato/candidaturas')}
               >
                 Ver Todas <ArrowRight className="w-4 h-4" />
@@ -200,7 +200,7 @@ function Dashboard({ candidato, stats = {}, candidaturas = [], recomendadas = []
                   <p className="text-slate-400 font-medium">Nenhuma candidatura encontrada.</p>
                   <Button
                     variant="link"
-                    className="text-[#5C7362] font-bold mt-3"
+                    className="text-[#1D1347] font-bold mt-3"
                     onClick={() => navigate('/vagas')}
                   >
                     Explorar vagas disponíveis
@@ -233,7 +233,7 @@ function Dashboard({ candidato, stats = {}, candidaturas = [], recomendadas = []
                   {activityItems.map((activity, idx) => (
                     <div key={activity.id} className="flex gap-6">
                       <div className="flex flex-col items-center">
-                        <div className="w-4 h-4 rounded-full bg-[#5C7362]" />
+                        <div className="w-4 h-4 rounded-full bg-[#1D1347]" />
                         {idx < activityItems.length - 1 && (
                           <div className="w-1 h-12 bg-slate-100 my-2" />
                         )}
@@ -270,21 +270,21 @@ function Dashboard({ candidato, stats = {}, candidaturas = [], recomendadas = []
             <CardContent className="pt-6 space-y-4">
               <Button
                 variant="outline"
-                className="w-full justify-start border-[#5C7362] text-[#5C7362] hover:bg-[#5C7362] hover:text-white transition-colors rounded-xl h-11 font-bold"
+                className="w-full justify-start border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347] hover:text-white transition-colors rounded-xl h-11 font-bold"
                 onClick={() => navigate('/portal-candidato/perfil')}
               >
                 Completar Perfil
               </Button>
               <Button
                 variant="outline"
-                className="w-full justify-start border-[#5C7362] text-[#5C7362] hover:bg-[#5C7362] hover:text-white transition-colors rounded-xl h-11 font-bold"
+                className="w-full justify-start border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347] hover:text-white transition-colors rounded-xl h-11 font-bold"
                 onClick={() => navigate('/vagas')}
               >
                 Explorar Vagas
               </Button>
               <Button
                 variant="outline"
-                className="w-full justify-start border-slate-300 text-slate-700 hover:border-[#5C7362] hover:bg-[#5C7362] hover:text-white transition-colors rounded-xl h-11 font-bold"
+                className="w-full justify-start border-slate-300 text-slate-700 hover:border-[#1D1347] hover:bg-[#1D1347] hover:text-white transition-colors rounded-xl h-11 font-bold"
                 onClick={() => navigate('/portal-candidato/configuracoes')}
               >
                 Configurações
@@ -301,7 +301,7 @@ function Dashboard({ candidato, stats = {}, candidaturas = [], recomendadas = []
             <CardTitle>Oportunidades Recomendadas para Você</CardTitle>
             <Button
               variant="link"
-              className="text-[#5C7362] font-bold gap-2"
+              className="text-[#1D1347] font-bold gap-2"
               onClick={() => navigate('/vagas')}
             >
               Ver Mais <ArrowRight className="w-4 h-4" />

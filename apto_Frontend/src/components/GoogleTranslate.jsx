@@ -112,7 +112,7 @@ export default function GoogleTranslate({ className = '' }) {
             className="gap-2 px-3 h-9 rounded-full border border-slate-200 bg-white/90 hover:bg-slate-100 shadow-sm text-xs font-bold text-slate-700 transition-all cursor-pointer"
             title="Alterar idioma / Cambiar idioma"
           >
-            <Globe className="w-3.5 h-3.5 text-[#5C7362]" />
+            <Globe className="w-3.5 h-3.5 text-[#1D1347]" />
             <span className="flex items-center gap-1.5">
               <span>{currentLang === 'es' ? '🇵🇾' : '🇧🇷'}</span>
               <span>{currentLang === 'es' ? 'ES' : 'PT'}</span>
@@ -124,7 +124,7 @@ export default function GoogleTranslate({ className = '' }) {
           <DropdownMenuItem
             onClick={() => changeLanguage('pt')}
             className={`gap-2.5 cursor-pointer font-semibold text-xs py-2.5 px-3 rounded-xl transition-colors ${
-              currentLang === 'pt' ? 'bg-[#5C7362]/10 text-[#5C7362]' : 'text-slate-700 hover:bg-slate-50'
+              currentLang === 'pt' ? 'bg-[#1D1347]/10 text-[#1D1347]' : 'text-slate-700 hover:bg-slate-50'
             }`}
           >
             <span className="text-base">🇧🇷</span>
@@ -136,7 +136,7 @@ export default function GoogleTranslate({ className = '' }) {
           <DropdownMenuItem
             onClick={() => changeLanguage('es')}
             className={`gap-2.5 cursor-pointer font-semibold text-xs py-2.5 px-3 rounded-xl transition-colors ${
-              currentLang === 'es' ? 'bg-[#5C7362]/10 text-[#5C7362]' : 'text-slate-700 hover:bg-slate-50'
+              currentLang === 'es' ? 'bg-[#1D1347]/10 text-[#1D1347]' : 'text-slate-700 hover:bg-slate-50'
             }`}
           >
             <span className="text-base">🇵🇾</span>

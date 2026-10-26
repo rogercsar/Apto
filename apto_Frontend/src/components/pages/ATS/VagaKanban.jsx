@@ -155,7 +155,7 @@ const generateParecerPDF = (candidate, vacancy, logoData = null, empresaSelecion
     if (currentY > 260) { doc.addPage(); currentY = 20; }
     doc.setFont("helvetica", "bold");
     doc.setFontSize(12);
-    doc.setTextColor(92, 115, 98); // Cor principal #5C7362
+    doc.setTextColor(92, 115, 98); // Cor principal #1D1347
     doc.text(title.toUpperCase(), margin, currentY);
     currentY += 2;
     doc.setDrawColor(92, 115, 98);
@@ -2218,7 +2218,7 @@ const normalizeText = (text) => {
                   onClick={handleGerarParecerIAModal}
                   disabled={loadingIA}
                   size="sm"
-                  className="h-7 text-[10px] font-bold bg-[#5C7362] hover:bg-[#4A5D4F] text-white flex items-center gap-1.5 shadow-sm"
+                  className="h-7 text-[10px] font-bold bg-[#1D1347] hover:bg-[#25155A] text-white flex items-center gap-1.5 shadow-sm"
                 >
                   {loadingIA ? (
                     <>
@@ -2270,7 +2270,7 @@ const normalizeText = (text) => {
             <Button variant="ghost" onClick={() => setIsInfoComplementaresModalOpen(false)}>
               Cancelar
             </Button>
-            <Button onClick={handleSaveInfoComplementares} className="bg-[#5C7362] hover:bg-[#4A5D4F] text-white font-semibold">
+            <Button onClick={handleSaveInfoComplementares} className="bg-[#1D1347] hover:bg-[#25155A] text-white font-semibold">
               Salvar Alterações
             </Button>
           </DialogFooter>
@@ -2293,14 +2293,14 @@ const normalizeText = (text) => {
           zIndex: 9999,
         }}
         onMouseDown={onFabMouseDown}
-        className={`w-14 h-14 rounded-full bg-gradient-to-br from-[#5C7362] to-[#4A5D4F] text-white flex items-center justify-center cursor-grab active:cursor-grabbing shadow-2xl transition-all duration-300 hover:scale-110 select-none ${
+        className={`w-14 h-14 rounded-full bg-gradient-to-br from-[#1D1347] to-[#25155A] text-white flex items-center justify-center cursor-grab active:cursor-grabbing shadow-2xl transition-all duration-300 hover:scale-110 select-none ${
           isFabDragging ? 'scale-105 opacity-90' : ''
         }`}
         title="Copiloto Inteligente ATS - Especializado nesta Vaga"
       >
         <Brain className="w-7 h-7" />
         <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#5C7362] opacity-75"></span>
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#1D1347] opacity-75"></span>
           <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-emerald-400"></span>
         </span>
       </div>
