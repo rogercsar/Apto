@@ -267,12 +267,12 @@ export default function DashboardATS() {
         </div>
       </div>
 
-      <Card>
-        <CardContent className="pt-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-8 gap-3 items-center">
+      <Card className="py-2 sm:py-2.5 gap-0 shadow-xs border-[#EED6C4]/60">
+        <CardContent className="px-3 sm:px-4 py-0 pt-0">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-8 gap-2 items-center">
             <div className="flex items-center gap-2 text-muted-foreground">
               <Filter className="w-4 h-4" />
-              <span className="text-sm">Filtros</span>
+              <span className="text-sm font-medium">Filtros</span>
             </div>
 
             <Select value={filtros.periodo} onValueChange={(v) => setFiltros({ ...filtros, periodo: v })}>
