@@ -53,7 +53,7 @@ export default function Login() {
               <img
                 src="/logo-white.png"
                 alt="Apto"
-                className="h-[250px] sm:h-[400px] md:h-[480px] lg:h-[500px] w-auto object-contain drop-shadow-xl"
+                className="h-24 sm:h-28 w-auto max-w-[280px] sm:max-w-[320px] object-contain drop-shadow-xl"
               />
             </div>
           </div>
@@ -143,11 +143,11 @@ export default function Login() {
       {/* LADO ESQUERDO - Desktop com cor sólida e logo */}
       <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-[#483434] via-[#483434] to-[#483434] relative overflow-hidden items-center justify-center">
         {/* Conteúdo do lado esquerdo - Apenas o sol grande */}
-        <div className="relative z-10">
+        <div className="relative z-10 p-6 flex items-center justify-center">
           <img
             src="/logo-white.png"
             alt="Apto"
-            className="h-[700px] lg:h-[700px] w-auto max-w-[700px] object-contain drop-shadow-2xl"
+            className="h-44 md:h-52 lg:h-56 w-auto max-w-[420px] object-contain drop-shadow-2xl"
           />
         </div>
       </div>
