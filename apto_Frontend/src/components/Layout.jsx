@@ -103,7 +103,7 @@ export default function Layout({ children }) {
         <div className={`flex items-center justify-between h-20 px-4 border-b border-white/10 bg-[#483434] ${
           sidebarCollapsed ? 'flex-col gap-2' : ''
         }`}>
-            <img src="/logo-white.png" alt="Apto" className={`object-contain transition-all duration-300 ${sidebarCollapsed ? 'w-12 h-12' : 'w-48 h-16'}`} />
+            <img src="/logo-white.png" alt="Apto" className={`object-contain transition-all duration-300 ${sidebarCollapsed ? 'w-10 h-10' : 'w-32 h-10'}`} />
             <Button
               variant="ghost"
               size="sm"
@@ -172,7 +172,7 @@ export default function Layout({ children }) {
                   <div className="flex flex-col h-full">
                     {/* Mobile Sidebar Header */}
                     <div className="flex items-center gap-3 h-20 px-4 border-b border-white/10 bg-[#483434]">
-                      <img src="/logo-white.png" alt="Apto" className="w-48 h-16 object-contain" />
+                      <img src="/logo-white.png" alt="Apto" className="w-32 h-10 object-contain" />
                     </div>
 
                     {/* Mobile Navigation */}
@@ -202,7 +202,7 @@ export default function Layout({ children }) {
 
               {/* Logo Mobile */}
               <div className="flex md:hidden items-center gap-2 bg-[#483434] p-1.5 rounded-lg">
-                <img src="/logo-white.png" alt="Apto" className="w-36 h-12 object-contain" />
+                <img src="/logo-white.png" alt="Apto" className="w-28 h-8 object-contain" />
               </div>
             </div>
 

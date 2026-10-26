@@ -20,7 +20,7 @@ function Sidebar({ isOpen, currentPage, onPageChange, onSidebarToggle, candidato
       } fixed lg:relative lg:translate-x-0 z-50 w-64 h-screen bg-card border-r transition-transform duration-300 flex flex-col overflow-y-auto`}>
         
         <div className="px-4 py-4 lg:px-5 lg:py-5 border-b flex flex-col items-center text-center gap-2 bg-gradient-to-br from-[#483434] to-[#483434] text-white">
-          <img src="/logo-white.png" alt="Apto" className="w-44 h-16 object-contain" />
+          <img src="/logo-white.png" alt="Apto" className="w-32 h-10 object-contain" />
           <div className="w-full">
             <p className="text-sm font-bold truncate">{candidato?.nome || 'Portal do Candidato'}</p>
             <p className="text-xs text-white/80 font-medium truncate">Área do Candidato</p>
