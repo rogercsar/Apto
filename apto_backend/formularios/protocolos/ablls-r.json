@@ -1,0 +1,22 @@
+{
+  "nome": "ABLLS-R",
+  "descricao": "2 a 16 anos – Linguagem, aprendizado e autonomia – ABA",
+  "categoria": "aba",
+  "perguntas": [
+    {"texto": "Contexto (ambiente/avaliador)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Linguagem receptiva", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Linguagem expressiva", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Aprendizado acadêmico básico", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Jogos e lazer", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Autonomia (vida diária)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Motricidade fina/grossa", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Linguagem", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 8, "sigla": "PERC_LINGUAGEM", "formula": "PERCENTUAL(P2:P3)"},
+    {"texto": "Percentual - Acadêmico/lazer", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 9, "sigla": "PERC_ACADEMICO", "formula": "PERCENTUAL(P4:P5)"},
+    {"texto": "Percentual - Autonomia/motricidade", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 10, "sigla": "PERC_AUTONOMIA", "formula": "PERCENTUAL(P6:P7)"},
+    {"texto": "Percentual - Índice global ABLLS-R", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 11, "sigla": "PERC_ABLLSR", "formula": "PERCENTUAL(P2:P7)"}
+  ]
+}

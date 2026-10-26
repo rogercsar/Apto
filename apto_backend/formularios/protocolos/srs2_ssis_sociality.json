@@ -1,0 +1,30 @@
+{
+  "nome": "SRS-2 / SSIS / Sociality Scale",
+  "descricao": "3 a 18 anos – Sociabilidade, empatia e interação social – Social / ABA",
+  "categoria": "social",
+  "perguntas": [
+    {"texto": "Informante (pais/professor/auto)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Consciência social 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Consciência social 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Cognição social 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Cognição social 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Comunicação social 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Comunicação social 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Motivação social 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 8, "sigla": "P8", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Motivação social 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 9, "sigla": "P9", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Comportamentos sociais repetitivos 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 10, "sigla": "P10", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Comportamentos sociais repetitivos 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 11, "sigla": "P11", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Consciência social", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 12, "sigla": "PERC_CONSCIENCIA", "formula": "PERCENTUAL(P2:P3)"},
+    {"texto": "Percentual - Cognição social", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 13, "sigla": "PERC_COGNICAO", "formula": "PERCENTUAL(P4:P5)"},
+    {"texto": "Percentual - Comunicação social", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 14, "sigla": "PERC_COMUNICACAO", "formula": "PERCENTUAL(P6:P7)"},
+    {"texto": "Percentual - Motivação social", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 15, "sigla": "PERC_MOTIVACAO", "formula": "PERCENTUAL(P8:P9)"},
+    {"texto": "Percentual - Repetições sociais", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 16, "sigla": "PERC_REPET", "formula": "PERCENTUAL(P10:P11)"},
+    {"texto": "Percentual - Índice social global", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 17, "sigla": "PERC_SOCIAL", "formula": "PERCENTUAL(P2:P11)"}
+  ]
+}

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relatório DISC – Geovane Oliveira do Nascimento</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --D: #C0392B;
+    --I: #E67E22;
+    --S: #27AE60;
+    --C: #2980B9;
+    --bg: #F5F1EB;
+    --dark: #1A1A1A;
+    --mid: #4A4A4A;
+    --light: #9A9A9A;
+    --card: #FFFFFF;
+    --border: #E0D9CF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--dark);
+    line-height: 1.7;
+  }
+
+  /* COVER */
+  .cover {
+    background: var(--dark);
+    color: white;
+    padding: 70px 60px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: 'DISC';
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Playfair Display', serif;
+    font-size: 220px;
+    font-weight: 900;
+    color: rgba(255,255,255,0.04);
+    letter-spacing: -10px;
+    pointer-events: none;
+  }
+  .cover-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #B0A090;
+    margin-bottom: 18px;
+  }
+  .cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  .cover-sub {
+    font-size: 15px;
+    color: #B0A090;
+    margin-bottom: 40px;
+  }
+  .cover-info {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+  .cover-info-item label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #777;
+    margin-bottom: 4px;
+  }
+  .cover-info-item span {
+    font-size: 14px;
+    color: #DDD;
+  }
+
+  /* DISC BADGE ROW */
+  .badge-row {
+    display: flex;
+    background: var(--dark);
+    border-top: 1px solid #333;
+  }
+  .badge {
+    flex: 1;
+    padding: 22px 0;
+    text-align: center;
+    position: relative;
+  }
+  .badge:not(:last-child) { border-right: 1px solid #333; }
+  .badge-letter {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    display: block;
+  }
+  .badge-pct {
+    font-size: 13px;
+    font-weight: 600;
+    display: block;
+    margin-top: 2px;
+  }
+  .badge-name {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #666;
+    display: block;
+    margin-top: 4px;
+  }
+  .badge-D .badge-letter, .badge-D .badge-pct { color: var(--D); }
+  .badge-I .badge-letter, .badge-I .badge-pct { color: var(--I); }
+  .badge-S .badge-letter, .badge-S .badge-pct { color: var(--S); }
+  .badge-C .badge-letter, .badge-C .badge-pct { color: var(--C); }
+
+  /* CONTENT */
+  .content { padding: 50px 60px; max-width: 1000px; margin: 0 auto; }
+
+  /* SECTION */
+  .section { margin-bottom: 48px; }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-title .num {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--light);
+    text-transform: uppercase;
+  }
+
+  /* CHART */
+  .chart-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 32px; }
+  .chart-row { margin-bottom: 22px; }
+  .chart-row:last-child { margin-bottom: 0; }
+  .chart-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .chart-label { font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+  .chart-desc { font-size: 12px; color: var(--light); }
+  .chart-pct { font-size: 20px; font-weight: 700; }
+  .bar-track { background: #EDE8E0; border-radius: 6px; height: 14px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 6px; transition: width 1s ease; }
+  .bar-D { background: var(--D); }
+  .bar-I { background: var(--I); }
+  .bar-S { background: var(--S); }
+  .bar-C { background: var(--C); }
+  .chart-label-D { color: var(--D); }
+  .chart-label-I { color: var(--I); }
+  .chart-label-S { color: var(--S); }
+  .chart-label-C { color: var(--C); }
+
+  /* CARDS */
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px 30px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
+  .card p { font-size: 14.5px; color: var(--mid); line-height: 1.8; }
+
+  /* DIMENSION TABLE */
+  .dim-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .dim-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+  .dim-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .dim-letter {
+    width: 40px; height: 40px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px; font-weight: 900; color: white;
+  }
+  .dim-D { background: var(--D); }
+  .dim-I { background: var(--I); }
+  .dim-S { background: var(--S); }
+  .dim-C { background: var(--C); }
+  .dim-info h3 { font-size: 15px; font-weight: 600; }
+  .dim-info .intensity { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+  .intensity-alto { color: #C0392B; }
+  .intensity-mod  { color: #E67E22; }
+  .intensity-baixo { color: #27AE60; }
+  .dim-card p { font-size: 13.5px; color: var(--mid); line-height: 1.75; }
+
+  /* TAGS */
+  .tag-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .tag {
+    padding: 7px 16px; border-radius: 20px;
+    font-size: 13px; font-weight: 500;
+    background: var(--card); border: 1px solid var(--border);
+    color: var(--mid);
+  }
+
+  /* PONTOS */
+  .points-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .points-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+  .points-card h3 { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 14px; }
+  .points-card ul { list-style: none; padding: 0; }
+  .points-card ul li { font-size: 14px; color: var(--mid); padding: 8px 0; border-bottom: 1px solid var(--border); display: flex; gap: 10px; }
+  .points-card ul li:last-child { border-bottom: none; }
+  .bullet { font-size: 16px; }
+
+  /* ACOES */
+  .acao { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px 30px; margin-bottom: 16px; display: flex; gap: 20px; }
+  .acao-num { font-family: 'Playfair Display', serif; font-size: 36px; font-weight: 900; color: var(--border); line-height: 1; min-width: 40px; }
+  .acao-body h3 { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+  .acao-body p { font-size: 14px; color: var(--mid); line-height: 1.75; }
+
+  /* FOOTER */
+  .footer { background: var(--dark); color: #555; text-align: center; font-size: 12px; padding: 28px; letter-spacing: 1px; }
+
+  @media print {
+    .content { padding: 30px; }
+    .cover { padding: 50px 40px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- CAPA -->
+<div class="cover">
+  <p class="cover-label">Relatório de Perfil Comportamental</p>
+  <h1>Geovane Oliveira<br>do Nascimento</h1>
+  <p class="cover-sub">Análise DISC — Mapeamento Comportamental</p>
+  <div class="cover-info">
+    <div class="cover-info-item">
+      <label>Nome Completo</label>
+      <span>Geovane Oliveira do Nascimento</span>
+    </div>
+    <div class="cover-info-item">
+      <label>CPF</label>
+      <span>079.037.223-10</span>
+    </div>
+    <div class="cover-info-item">
+      <label>Data de Resposta</label>
+      <span>17 de março de 2026</span>
+    </div>
+    <div class="cover-info-item">
+      <label>Metodologia</label>
+      <span>DISC Comportamental</span>
+    </div>
+  </div>
+</div>
+
+<!-- BADGE ROW -->
+<div class="badge-row">
+  <div class="badge badge-D">
+    <span class="badge-letter">D</span>
+    <span class="badge-pct">29,2%</span>
+    <span class="badge-name">Dominância</span>
+  </div>
+  <div class="badge badge-I">
+    <span class="badge-letter">I</span>
+    <span class="badge-pct">24,4%</span>
+    <span class="badge-name">Influência</span>
+  </div>
+  <div class="badge badge-S">
+    <span class="badge-letter">S</span>
+    <span class="badge-pct">21,6%</span>
+    <span class="badge-name">Estabilidade</span>
+  </div>
+  <div class="badge badge-C">
+    <span class="badge-letter">C</span>
+    <span class="badge-pct">25,6%</span>
+    <span class="badge-name">Conformidade</span>
+  </div>
+</div>
+
+<div class="content">
+
+  <!-- 1. GRÁFICO -->
+  <div class="section">
+    <div class="section-title"><span class="num">01</span> Gráfico DISC — Resultado Percentual</div>
+    <div class="chart-wrap">
+
+      <div class="chart-row">
+        <div class="chart-header">
+          <span class="chart-label chart-label-D">D — Dominância</span>
+          <span class="chart-desc">Pontuação: 73 pontos</span>
+          <span class="chart-pct" style="color:var(--D)">29,2%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill bar-D" style="width:29.2%"></div></div>
+      </div>
+
+      <div class="chart-row">
+        <div class="chart-header">
+          <span class="chart-label chart-label-I">I — Influência</span>
+          <span class="chart-desc">Pontuação: 61 pontos</span>
+          <span class="chart-pct" style="color:var(--I)">24,4%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill bar-I" style="width:24.4%"></div></div>
+      </div>
+
+      <div class="chart-row">
+        <div class="chart-header">
+          <span class="chart-label chart-label-S">S — Estabilidade</span>
+          <span class="chart-desc">Pontuação: 54 pontos</span>
+          <span class="chart-pct" style="color:var(--S)">21,6%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill bar-S" style="width:21.6%"></div></div>
+      </div>
+
+      <div class="chart-row">
+        <div class="chart-header">
+          <span class="chart-label chart-label-C">C — Conformidade</span>
+          <span class="chart-desc">Pontuação: 64 pontos</span>
+          <span class="chart-pct" style="color:var(--C)">25,6%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill bar-C" style="width:25.6%"></div></div>
+      </div>
+
+      <p style="margin-top:20px;font-size:12px;color:var(--light);text-align:right">Total: 252 pontos · Escala percentual calculada sobre o total acumulado</p>
+    </div>
+  </div>
+
+  <!-- 2. RESUMO EXECUTIVO -->
+  <div class="section">
+    <div class="section-title"><span class="num">02</span> Resumo Executivo do Perfil</div>
+    <div class="card">
+      <p>
+        Geovane apresenta um perfil comportamental com <strong>predominância no fator D (Dominância — 29,2%)</strong>, indicando uma personalidade orientada para resultados, com forte tendência à tomada de decisão, assertividade e postura proativa diante de desafios. Como perfil secundário, destaca-se o <strong>fator C (Conformidade — 25,6%)</strong>, que adiciona uma camada analítica e criteriosa ao seu comportamento, revelando uma combinação incomum e poderosa: a agilidade de quem decide com a precisão de quem pondera.
+      </p>
+      <br>
+      <p>
+        Esse perfil <strong>D/C</strong> caracteriza profissionais que buscam controle sobre os resultados e, ao mesmo tempo, prezam pela qualidade e exatidão do que entregam. Geovane tende a agir com franqueza, comunicar-se diretamente e enfrentar conflitos de forma objetiva. Sua pontuação no fator I (Influência — 24,4%) sugere habilidade social presente, capaz de engajar pessoas quando necessário, sem que isso seja seu motor principal. O fator S (Estabilidade — 21,6%) é o mais baixo, indicando menor tolerância à rotina e maior apetite por ambientes dinâmicos, mudanças e variações no escopo de trabalho.
+      </p>
+      <br>
+      <p>
+        No ambiente profissional, Geovane tende a se destacar em papéis que exijam <strong>liderança, resolução de problemas complexos, iniciativa e rigor técnico</strong>. Seu perfil aponta para um colaborador que enfrenta desafios de frente, cobra qualidade de si e dos outros, e prefere ambientes onde tenha autonomia e clareza de metas.
+      </p>
+    </div>
+  </div>
+
+  <!-- 3. DIMENSÕES -->
+  <div class="section">
+    <div class="section-title"><span class="num">03</span> Interpretação das Dimensões DISC</div>
+    <div class="dim-grid">
+
+      <div class="dim-card">
+        <div class="dim-header">
+          <div class="dim-letter dim-D">D</div>
+          <div class="dim-info">
+            <h3>Dominância</h3>
+            <span class="intensity intensity-alto">● Alto — 29,2%</span>
+          </div>
+        </div>
+        <p>Geovane demonstra elevada necessidade de controle e orientação para resultados. Toma decisões com rapidez, enfrenta desafios diretamente e age com assertividade mesmo sob pressão. No ambiente profissional, manifesta-se como um executor de alta performance, que não teme responsabilidade e tende a assumir posições de liderança natural. O risco é tornar-se impaciente ou excessivamente crítico quando o ambiente não corresponde ao seu ritmo.</p>
+      </div>
+
+      <div class="dim-card">
+        <div class="dim-header">
+          <div class="dim-letter dim-I">I</div>
+          <div class="dim-info">
+            <h3>Influência</h3>
+            <span class="intensity intensity-mod">● Moderado — 24,4%</span>
+          </div>
+        </div>
+        <p>O fator I indica presença social moderada. Geovane é capaz de persuadir e engajar pessoas quando a situação demanda, mas não é movido primariamente pelo relacionamento interpessoal. Demonstra otimismo funcional e consegue criar conexões, sem depender de aprovação alheia. Profissionalmente, essa característica o torna equilibrado entre a afirmação de suas posições e a abertura para o diálogo estratégico.</p>
+      </div>
+
+      <div class="dim-card">
+        <div class="dim-header">
+          <div class="dim-letter dim-S">S</div>
+          <div class="dim-info">
+            <h3>Estabilidade</h3>
+            <span class="intensity intensity-baixo">● Baixo — 21,6%</span>
+          </div>
+        </div>
+        <p>A menor pontuação no fator S indica baixa tolerância à estabilidade e rotina. Geovane tende a se sentir limitado em ambientes excessivamente estruturados ou repetitivos. Valoriza variedade, novos projetos e mudanças de escopo. Essa característica reforça seu perfil de liderança ativa, mas pode gerar impaciência com processos longos ou com colaboradores de ritmo mais lento. Necessita de metas estimulantes para manter o alto nível de engajamento.</p>
+      </div>
+
+      <div class="dim-card">
+        <div class="dim-header">
+          <div class="dim-letter dim-C">C</div>
+          <div class="dim-info">
+            <h3>Conformidade</h3>
+            <span class="intensity intensity-mod">● Moderado-Alto — 25,6%</span>
+          </div>
+        </div>
+        <p>O fator C elevado revela a dimensão analítica e criteriosa do perfil. Geovane valoriza padrões, lógica e qualidade nas entregas. Questiona processos que não fazem sentido e se incomoda com erros sem explicação. Profissionalmente, essa característica o torna rigoroso, metodológico e confiável em análises e tomada de decisão. O risco está em tornar-se excessivamente crítico ou resistente a mudanças quando sua visão técnica é contrariada.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 4. CARACTERÍSTICAS PREDOMINANTES -->
+  <div class="section">
+    <div class="section-title"><span class="num">04</span> Características Predominantes do Perfil</div>
+    <div class="tag-list">
+      <span class="tag">🎯 Orientação a resultados</span>
+      <span class="tag">⚡ Assertividade e franqueza</span>
+      <span class="tag">🔍 Rigor analítico e crítico</span>
+      <span class="tag">🚀 Alta capacidade decisória</span>
+      <span class="tag">🔄 Apetite por desafios e mudanças</span>
+    </div>
+  </div>
+
+  <!-- 5–16. SEÇÕES COMPORTAMENTAIS -->
+
+  <div class="section">
+    <div class="section-title"><span class="num">05</span> Seções Comportamentais</div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--D)">Emoções</div>
+      <p>Geovane tende a vivenciar emoções de forma intensa, mas com expressão controlada e objetiva. Demonstra entusiasmo diante de desafios e realizações concretas. Sob situações de fracasso ou lentidão, pode experimentar frustração e impaciência. Sua vida emocional está diretamente ligada ao sentido de progresso e conquista de metas.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--D)">Medos</div>
+      <p>Teme perder o controle sobre situações e resultados que considera sua responsabilidade. O medo de ser incompetente ou de não atingir os padrões de qualidade que estabelece para si mesmo é uma força motivadora constante. Também demonstra receio de ambientes onde a mediocridade seja tolerada ou onde não haja clareza de propósito e metas definidas.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--I)">Uso Excessivo de</div>
+      <p>Pode fazer uso excessivo de assertividade, tornando a comunicação dura ou pouco empática em momentos de tensão. Há tendência a exigir demais — de si e dos outros — usando padrões elevados como régua para avaliar o desempenho alheio. Em situações de conflito, pode recorrer ao excesso de franqueza como mecanismo de controle, o que pode gerar atritos desnecessários.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--S)">Objetivos</div>
+      <p>Busca alcançar posições de autoridade e influência real sobre os resultados da organização. Tem como objetivo pessoal e profissional a excelência técnica aliada à liderança de projetos e pessoas. Valoriza autonomia para executar sua visão e reconhecimento pelo impacto gerado. Orienta-se por metas claras, mensuráveis e desafiadoras.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--C)">Julga Outros Por</div>
+      <p>Tende a avaliar as pessoas principalmente pela competência técnica demonstrada e pela capacidade de entregar resultados concretos. Valoriza quem é direto, coerente e responsável. Desvaloriza comportamentos de omissão, indecisão ou falta de compromisso com a qualidade. A produtividade e a seriedade são as principais métricas com que enxerga o outro.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--D)">Influencia Outros Por</div>
+      <p>Influencia principalmente pelo exemplo: sua postura decisória, competência e franqueza geram credibilidade e respeito. Utiliza argumentos lógicos, dados e resultados para persuadir. Em momentos de pressão, exerce influência pela autoridade natural que emana de sua confiança e clareza de posicionamento, tornando-se uma referência para equipes em situações de crise.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--I)">Estilo de Trabalho</div>
+      <p>Trabalha de forma autônoma, focado em resultados e com ritmo acelerado. Prefere ter clareza sobre o objetivo final e liberdade para definir como alcançá-lo. Combina visão estratégica com execução prática. Gosta de enfrentar problemas complexos e tende a se destacar em ambientes que valorizem iniciativa, responsabilidade e entrega. Trabalha melhor com metas claras e indicadores de performance visíveis.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--S)">Ambiente Ideal de Trabalho</div>
+      <p>Ambientes dinâmicos, com desafios constantes e margem para tomada de decisão. Valoriza organizações com cultura de alta performance, onde a competência é reconhecida e as hierarquias são funcionais, não burocráticas. Prefere equipes enxutas, ágeis e comprometidas. Não se adapta bem a ambientes excessivamente controlados, lentos ou sem propósito claro.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--C)">Valores que Pode Apresentar para a Empresa</div>
+      <p>Capacidade de liderar projetos com foco em resultados concretos e qualidade técnica. Traz uma combinação rara de agilidade decisória e rigor analítico, o que o torna valioso em situações de crise ou inovação. É um profissional que vai além do solicitado, cria padrões e cobra desempenho, contribuindo para elevar o nível geral da equipe e da organização.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--D)">Aumenta Sua Eficácia Se</div>
+      <p>Desenvolver escuta ativa e empatia com colegas de perfil mais voltado para relacionamento. Aprender a calibrar o ritmo de comunicação conforme o interlocutor, sem perder a objetividade. Criar espaços para reflexão antes de agir em situações de alta pressão. Delegar com confiança, aceitando que diferentes estilos de trabalho também geram resultados de qualidade.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--D)">Atuação Sob Pressão</div>
+      <p>Sob pressão, Geovane tende a assumir o controle da situação de forma ainda mais assertiva, podendo tornar-se crítico, exigente e com baixa tolerância a erros. Há risco de postura ditatorial temporária, onde toma decisões unilaterais para garantir os resultados. A pressão o ativa positivamente em termos de foco e velocidade, mas pode prejudicar o clima e o relacionamento com a equipe se não houver autoconsciência.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--I)">Perfil de Liderança</div>
+      <p>Geovane possui liderança natural orientada para resultados — o tipo de líder que inspira pela competência e direciona com clareza. Tende a assumir responsabilidade por metas coletivas e cobra o mesmo comprometimento da equipe. Sua liderança é mais diretiva do que participativa, sendo mais eficaz em contextos onde a velocidade de execução é prioritária. O desenvolvimento da inteligência emocional potencializará ainda mais seu impacto como líder.</p>
+    </div>
+
+    <div class="card" style="margin-bottom:14px">
+      <div class="card-title" style="color:var(--S)">Perfil de Subordinação</div>
+      <p>Como subordinado, Geovane performa melhor quando tem autonomia real e líderes que confiam em sua capacidade de entrega. Responde bem a gestores que comunicam clareza de objetivos sem microgerenciar. Pode apresentar resistência a lideranças que ele perceba como incompetentes ou excessivamente burocráticas. Valoriza líderes que reconhecem o mérito e que desafiam a equipe com metas ambiciosas.</p>
+    </div>
+
+  </div>
+
+  <!-- PONTOS FORTES / ATENÇÃO -->
+  <div class="section">
+    <div class="section-title"><span class="num">06</span> Pontos Fortes e Pontos de Atenção</div>
+    <div class="points-grid">
+      <div class="points-card">
+        <h3 style="color:var(--S)">✦ 5 Pontos Fortes Comportamentais</h3>
+        <ul>
+          <li><span class="bullet" style="color:var(--S)">▸</span>Capacidade decisória sob pressão com foco em resultados</li>
+          <li><span class="bullet" style="color:var(--S)">▸</span>Assertividade e clareza na comunicação</li>
+          <li><span class="bullet" style="color:var(--S)">▸</span>Rigor analítico e exigência com qualidade nas entregas</li>
+          <li><span class="bullet" style="color:var(--S)">▸</span>Iniciativa e autonomia para liderar projetos complexos</li>
+          <li><span class="bullet" style="color:var(--S)">▸</span>Alta resiliência e orientação para superação de obstáculos</li>
+        </ul>
+      </div>
+      <div class="points-card">
+        <h3 style="color:var(--D)">⚠ 5 Pontos de Atenção e Desenvolvimento</h3>
+        <ul>
+          <li><span class="bullet" style="color:var(--D)">▸</span>Impaciência com processos lentos ou perfis mais cautelosos</li>
+          <li><span class="bullet" style="color:var(--D)">▸</span>Tendência à postura crítica excessiva em momentos de tensão</li>
+          <li><span class="bullet" style="color:var(--D)">▸</span>Dificuldade em delegar sem perder o senso de controle</li>
+          <li><span class="bullet" style="color:var(--D)">▸</span>Baixa tolerância à ambiguidade em ambientes sem estrutura clara</li>
+          <li><span class="bullet" style="color:var(--D)">▸</span>Comunicação pode ser percebida como dura ou pouco empática</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- AÇÕES PRÁTICAS -->
+  <div class="section">
+    <div class="section-title"><span class="num">07</span> Ações Práticas de Desenvolvimento</div>
+
+    <div class="acao">
+      <div class="acao-num">01</div>
+      <div class="acao-body">
+        <h3>Desenvolver Inteligência Emocional e Escuta Ativa</h3>
+        <p>Participar de programas de desenvolvimento em inteligência emocional (IE) — como treinamentos baseados no modelo de Goleman — com foco em autorregulação e empatia. Praticar técnicas de escuta ativa em reuniões, adotando a regra de "compreender antes de responder". Isso ampliará sua capacidade de influenciar positivamente sem gerar resistência, tornando sua liderança mais sustentável e inspiradora no médio prazo.</p>
+      </div>
+    </div>
+
+    <div class="acao">
+      <div class="acao-num">02</div>
+      <div class="acao-body">
+        <h3>Praticar Delegação Estruturada com Autonomia Progressiva</h3>
+        <p>Criar uma rotina de delegação consciente: definir claramente o objetivo, os critérios de qualidade esperados e os pontos de controle — mas sem microgerenciar a execução. Utilizar ferramentas de gestão de projetos para acompanhar entregas sem centralizar decisões. Isso reduzirá a sobrecarga pessoal, desenvolverá a equipe e liberará Geovane para atuar nos pontos de maior impacto estratégico.</p>
+      </div>
+    </div>
+
+    <div class="acao">
+      <div class="acao-num">03</div>
+      <div class="acao-body">
+        <h3>Ampliar a Comunicação Adaptativa com Diferentes Perfis</h3>
+        <p>Aprofundar o conhecimento sobre metodologias comportamentais (DISC, MBTI) para identificar os perfis dos colegas e adaptar o estilo de comunicação conforme o interlocutor. Em interações com perfis S e I, praticar uma abordagem mais acolhedora e menos diretiva. Isso potencializará sua influência, reduzirá conflitos interpessoais e fortalecerá a coesão da equipe em ambientes colaborativos.</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="footer">
+  Relatório DISC — Geovane Oliveira do Nascimento · Metodologia Comportamental DISC · Uso restrito e confidencial
+</div>
+
+</body>
+</html>

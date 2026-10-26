@@ -1,0 +1,171 @@
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1982, in _exec_single_context
+self._handle_dbapi_exception(
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1963, in _exec_single_context
+self.dialect.do_execute(
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 943, in do_execute
+cursor.execute(statement, parameters)
+sqlalchemy.exc.DataError: (psycopg2.errors.StringDataRightTruncation) value too long for type character varying(400)
+[SQL: INSERT INTO formularios (nome, descricao, categoria, criado_em, atualizado_em, empresa_id) VALUES (%(nome)s, %(descricao)s, %(categoria)s, %(criado_em)s, %(atualizado_em)s, %(empresa_id)s) RETURNING formularios.id]
+[parameters: {'nome': 'Denver - N1', 'descricao': 'O Denver – N1 é a primeira etapa do teste Denver e serve para observar de forma rápida o desenvolvimento da criança. Ele é composto por pequenas ativ ... (123 characters truncated) ... comportamento geral. Seu objetivo é identificar precocemente se a criança está desenvolvendo essas habilidades de acordo com o esperado para a idade.', 'categoria': 'evolucao', 'criado_em': datetime.datetime(2025, 11, 14, 1, 54, 58, 401590), 'atualizado_em': datetime.datetime(2025, 11, 14, 1, 54, 58, 401592), 'empresa_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 01:55:10] "GET /api/ HTTP/1.1" 200 -
+INFO:werkzeug:10.0.1.4 - - [14/Nov/2025 01:55:14] "POST /api/formularios HTTP/1.1" 500 -
+Traceback (most recent call last):
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1963, in _exec_single_context
+self.dialect.do_execute(
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 943, in do_execute
+cursor.execute(statement, parameters)
+psycopg2.errors.StringDataRightTruncation: value too long for type character varying(400)
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+File "/usr/local/lib/python3.11/site-packages/flask/app.py", line 1536, in __call__
+return self.wsgi_app(environ, start_response)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/flask/app.py", line 1514, in wsgi_app
+response = self.handle_exception(e)
+^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+return cors_after_request(app.make_response(f(*args, **kwargs)))
+^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+response = self.full_dispatch_request()
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+rv = self.handle_user_exception(e)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+return cors_after_request(app.make_response(f(*args, **kwargs)))
+^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+rv = self.dispatch_request()
+^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/app/src/routes/formulario.py", line 154, in criar_formulario
+db.session.flush()  # garante ID disponível antes das perguntas
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 938, in flush
+return self._proxied.flush(objects=objects)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 4345, in flush
+self._flush(objects)
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 4480, in _flush
+with util.safe_reraise():
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 224, in __exit__
+raise exc_value.with_traceback(exc_tb)
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 4441, in _flush
+flush_context.execute()
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 466, in execute
+rec.execute(self)
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/unitofwork.py", line 642, in execute
+util.preloaded.orm_persistence.save_obj(
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 93, in save_obj
+_emit_insert_statements(
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 1233, in _emit_insert_statements
+result = connection.execute(
+^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1415, in execute
+return meth(
+^^^^^
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 523, in _execute_on_connection
+return connection._execute_clauseelement(
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1637, in _execute_clauseelement
+ret = self._execute_context(
+^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1842, in _execute_context
+return self._exec_single_context(
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1982, in _exec_single_context
+self._handle_dbapi_exception(
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1963, in _exec_single_context
+self.dialect.do_execute(
+File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 943, in do_execute
+cursor.execute(statement, parameters)
+sqlalchemy.exc.DataError: (psycopg2.errors.StringDataRightTruncation) value too long for type character varying(400)
+[SQL: INSERT INTO formularios (nome, descricao, categoria, criado_em, atualizado_em, empresa_id) VALUES (%(nome)s, %(descricao)s, %(categoria)s, %(criado_em)s, %(atualizado_em)s, %(empresa_id)s) RETURNING formularios.id]
+[parameters: {'nome': 'Denver - N1', 'descricao': 'O Denver – N1 é a primeira etapa do teste Denver e serve para observar de forma rápida o desenvolvimento da criança. Ele é composto por pequenas ativ ... (123 characters truncated) ... comportamento geral. Seu objetivo é identificar precocemente se a criança está desenvolvendo essas habilidades de acordo com o esperado para a idade.', 'categoria': 'evolucao', 'criado_em': datetime.datetime(2025, 11, 14, 1, 55, 14, 594241), 'atualizado_em': datetime.datetime(2025, 11, 14, 1, 55, 14, 594244), 'empresa_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 01:55:40] "GET /api/ HTTP/1.1" 200 -
+
+
+
+
+index-D1IpZ_Gy.js:1353 Payload sendo enviado: {nome: 'Denver - N1', descricao: 'O Denver – N1 é a primeira etapa do teste Denver e…abilidades de acordo com o esperado para a idade.', categoria: 'evolucao', perguntas: Array(111)}
+index-D1IpZ_Gy.js:301 API Request: {url: 'https://skillsetclin.com.br/api/formularios', config: {…}}
+index-D1IpZ_Gy.js:301  POST https://skillsetclin.com.br/api/formularios 500 (Internal Server Error)
+request @ index-D1IpZ_Gy.js:301
+createFormulario @ index-D1IpZ_Gy.js:301
+I @ index-D1IpZ_Gy.js:1353
+onSubmit @ index-D1IpZ_Gy.js:1353
+od @ index-D1IpZ_Gy.js:37
+_e @ index-D1IpZ_Gy.js:37
+Pe @ index-D1IpZ_Gy.js:37
+pT @ index-D1IpZ_Gy.js:37
+gT @ index-D1IpZ_Gy.js:37
+(anonymous) @ index-D1IpZ_Gy.js:37
+Jy @ index-D1IpZ_Gy.js:40
+Hl @ index-D1IpZ_Gy.js:37
+Jx @ index-D1IpZ_Gy.js:37
+Rx @ index-D1IpZ_Gy.js:37
+G7 @ index-D1IpZ_Gy.js:37
+index-D1IpZ_Gy.js:301 API Response: {status: 500, ok: false}
+index-D1IpZ_Gy.js:301 Content-Type: text/html; charset=utf-8
+index-D1IpZ_Gy.js:301 API Error: {}[[Prototype]]: Object
+request @ index-D1IpZ_Gy.js:301
+await in request
+createFormulario @ index-D1IpZ_Gy.js:301
+I @ index-D1IpZ_Gy.js:1353
+onSubmit @ index-D1IpZ_Gy.js:1353
+od @ index-D1IpZ_Gy.js:37
+_e @ index-D1IpZ_Gy.js:37
+Pe @ index-D1IpZ_Gy.js:37
+pT @ index-D1IpZ_Gy.js:37
+gT @ index-D1IpZ_Gy.js:37
+(anonymous) @ index-D1IpZ_Gy.js:37
+Jy @ index-D1IpZ_Gy.js:40
+Hl @ index-D1IpZ_Gy.js:37
+Jx @ index-D1IpZ_Gy.js:37
+Rx @ index-D1IpZ_Gy.js:37
+G7 @ index-D1IpZ_Gy.js:37
+index-D1IpZ_Gy.js:301 API Request Failed: Error: HTTP error! status: 500
+    at XY.request (index-D1IpZ_Gy.js:301:29730)
+    at async I (index-D1IpZ_Gy.js:1353:6636)
+request @ index-D1IpZ_Gy.js:301
+await in request
+createFormulario @ index-D1IpZ_Gy.js:301
+I @ index-D1IpZ_Gy.js:1353
+onSubmit @ index-D1IpZ_Gy.js:1353
+od @ index-D1IpZ_Gy.js:37
+_e @ index-D1IpZ_Gy.js:37
+Pe @ index-D1IpZ_Gy.js:37
+pT @ index-D1IpZ_Gy.js:37
+gT @ index-D1IpZ_Gy.js:37
+(anonymous) @ index-D1IpZ_Gy.js:37
+Jy @ index-D1IpZ_Gy.js:40
+Hl @ index-D1IpZ_Gy.js:37
+Jx @ index-D1IpZ_Gy.js:37
+Rx @ index-D1IpZ_Gy.js:37
+G7 @ index-D1IpZ_Gy.js:37
+index-D1IpZ_Gy.js:1353 Erro ao salvar formulário: Error: HTTP error! status: 500
+    at XY.request (index-D1IpZ_Gy.js:301:29730)
+    at async I (index-D1IpZ_Gy.js:1353:6636)
+I @ index-D1IpZ_Gy.js:1353
+await in I
+onSubmit @ index-D1IpZ_Gy.js:1353
+od @ index-D1IpZ_Gy.js:37
+_e @ index-D1IpZ_Gy.js:37
+Pe @ index-D1IpZ_Gy.js:37
+pT @ index-D1IpZ_Gy.js:37
+gT @ index-D1IpZ_Gy.js:37
+(anonymous) @ index-D1IpZ_Gy.js:37
+Jy @ index-D1IpZ_Gy.js:40
+Hl @ index-D1IpZ_Gy.js:37
+Jx @ index-D1IpZ_Gy.js:37
+Rx @ index-D1IpZ_Gy.js:37
+G7 @ index-D1IpZ_Gy.js:37

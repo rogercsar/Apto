@@ -1,0 +1,224 @@
+chunk-KDCVS43I.js?v=e025f8c3:21609 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+:5000/api/auth/verify-token:1  Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)
+:5000/api/auth/verify-token:1  Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)
+Login.jsx:29 ==================================================
+Login.jsx:30 🎯 [LOGIN FORM] Protocolo submetido
+Login.jsx:31 📝 Dados do protocolo: Object
+Login.jsx:32 🌍 Variáveis de ambiente: Object
+Login.jsx:36 ==================================================
+:5000/api/auth/login:1  Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)
+Login.jsx:40 📌 [LOGIN FORM] Resultado do login: Object
+Login.jsx:43 ❌ [LOGIN FORM] Erro: Email ou senha incorretos
+Login.jsx:29 ==================================================
+Login.jsx:30 🎯 [LOGIN FORM] Protocolo submetido
+Login.jsx:31 📝 Dados do protocolo: Object
+Login.jsx:32 🌍 Variáveis de ambiente: Object
+Login.jsx:36 ==================================================
+Login.jsx:40 📌 [LOGIN FORM] Resultado do login: Object
+Login.jsx:46 ✅ [LOGIN FORM] Login realizado com sucesso!
+:5000/api/ats/dashboard?periodo=mes:1  Failed to load resource: the server responded with a status of 500 (INTERNAL SERVER ERROR)
+DashboardATS.jsx:48 Erro ao carregar dashboard: Error: Erro ao gerar dashboard: (pg8000.dbapi.ProgrammingError) {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column candidatos.estado_civil does not exist', 'P': '350', 'F': 'parse_relation.c', 'L': '3822', 'R': 'errorMissingColumn'}
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT candidatos.id AS candidatos_id, candidatos.nome AS candidatos_nome, candidatos.email AS candidatos_email, candidatos.telefone AS candidatos_telefone, candidatos.data_nascimento AS candidatos_data_nascimento, candidatos.cpf AS candidatos_cpf, candidatos.documentos_pessoais AS candidatos_documentos_pessoais, candidatos.estado_civil AS candidatos_estado_civil, candidatos.nacionalidade AS candidatos_nacionalidade, candidatos.endereco AS candidatos_endereco, candidatos.cidade AS candidatos_cidade, candidatos.estado AS candidatos_estado, candidatos.cep AS candidatos_cep, candidatos.linkedin AS candidatos_linkedin, candidatos.portfolio AS candidatos_portfolio, candidatos.github AS candidatos_github, candidatos.curriculo_url AS candidatos_curriculo_url, candidatos.foto_url AS candidatos_foto_url, candidatos.anos_experiencia AS candidatos_anos_experiencia, candidatos.pretensao_salarial AS candidatos_pretensao_salarial, candidatos.disponibilidade_inicio AS candidatos_disponibilidade_inicio, candidatos.modalidade_trabalho AS candidatos_modalidade_trabalho, candidatos.tipo_contratacao AS candidatos_tipo_contratacao, candidatos.disponibilidade_viagem AS candidatos_disponibilidade_viagem, candidatos.origem_candidato AS candidatos_origem_candidato, candidatos.consentimento_lgpd AS candidatos_consentimento_lgpd, candidatos.data_consentimento AS candidatos_data_consentimento, candidatos.banco_talentos AS candidatos_banco_talentos, candidatos.vaga_id AS candidatos_vaga_id, candidatos.status AS candidatos_status, candidatos.etapa_atual_id AS candidatos_etapa_atual_id, candidatos.etapa_atual AS candidatos_etapa_atual, candidatos.resultado_etapa AS candidatos_resultado_etapa, candidatos.nota_overall AS candidatos_nota_overall, candidatos.fit_cultural_score AS candidatos_fit_cultural_score, candidatos.disc_profile AS candidatos_disc_profile, candidatos.observacoes AS candidatos_observacoes, candidatos.motivo_rejeicao AS candidatos_motivo_rejeicao, candidatos.respostas_roteiro AS candidatos_respostas_roteiro, candidatos.data_inscricao AS candidatos_data_inscricao, candidatos.data_atualizacao AS candidatos_data_atualizacao, candidatos.data_contratacao AS candidatos_data_contratacao, candidatos.empresa_id AS candidatos_empresa_id 
+FROM candidatos 
+WHERE candidatos.empresa_id = %s::INTEGER AND candidatos.data_inscricao >= %s::TIMESTAMP WITHOUT TIME ZONE AND candidatos.data_inscricao <= %s::TIMESTAMP WITHOUT TIME ZONE) AS anon_1]
+[parameters: (1, datetime.datetime(2026, 3, 1, 0, 0), datetime.datetime(2026, 3, 8, 20, 0, 58, 599803))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+    at ApiService.request (api.js:57:23)
+    at async loadDashboard (DashboardATS.jsx:45:20)
+loadDashboard @ DashboardATS.jsx:48
+:5000/api/ats/dashboard?periodo=mes:1  Failed to load resource: the server responded with a status of 500 (INTERNAL SERVER ERROR)
+DashboardATS.jsx:48 Erro ao carregar dashboard: Error: Erro ao gerar dashboard: (pg8000.dbapi.ProgrammingError) {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column candidatos.estado_civil does not exist', 'P': '350', 'F': 'parse_relation.c', 'L': '3822', 'R': 'errorMissingColumn'}
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT candidatos.id AS candidatos_id, candidatos.nome AS candidatos_nome, candidatos.email AS candidatos_email, candidatos.telefone AS candidatos_telefone, candidatos.data_nascimento AS candidatos_data_nascimento, candidatos.cpf AS candidatos_cpf, candidatos.documentos_pessoais AS candidatos_documentos_pessoais, candidatos.estado_civil AS candidatos_estado_civil, candidatos.nacionalidade AS candidatos_nacionalidade, candidatos.endereco AS candidatos_endereco, candidatos.cidade AS candidatos_cidade, candidatos.estado AS candidatos_estado, candidatos.cep AS candidatos_cep, candidatos.linkedin AS candidatos_linkedin, candidatos.portfolio AS candidatos_portfolio, candidatos.github AS candidatos_github, candidatos.curriculo_url AS candidatos_curriculo_url, candidatos.foto_url AS candidatos_foto_url, candidatos.anos_experiencia AS candidatos_anos_experiencia, candidatos.pretensao_salarial AS candidatos_pretensao_salarial, candidatos.disponibilidade_inicio AS candidatos_disponibilidade_inicio, candidatos.modalidade_trabalho AS candidatos_modalidade_trabalho, candidatos.tipo_contratacao AS candidatos_tipo_contratacao, candidatos.disponibilidade_viagem AS candidatos_disponibilidade_viagem, candidatos.origem_candidato AS candidatos_origem_candidato, candidatos.consentimento_lgpd AS candidatos_consentimento_lgpd, candidatos.data_consentimento AS candidatos_data_consentimento, candidatos.banco_talentos AS candidatos_banco_talentos, candidatos.vaga_id AS candidatos_vaga_id, candidatos.status AS candidatos_status, candidatos.etapa_atual_id AS candidatos_etapa_atual_id, candidatos.etapa_atual AS candidatos_etapa_atual, candidatos.resultado_etapa AS candidatos_resultado_etapa, candidatos.nota_overall AS candidatos_nota_overall, candidatos.fit_cultural_score AS candidatos_fit_cultural_score, candidatos.disc_profile AS candidatos_disc_profile, candidatos.observacoes AS candidatos_observacoes, candidatos.motivo_rejeicao AS candidatos_motivo_rejeicao, candidatos.respostas_roteiro AS candidatos_respostas_roteiro, candidatos.data_inscricao AS candidatos_data_inscricao, candidatos.data_atualizacao AS candidatos_data_atualizacao, candidatos.data_contratacao AS candidatos_data_contratacao, candidatos.empresa_id AS candidatos_empresa_id 
+FROM candidatos 
+WHERE candidatos.empresa_id = %s::INTEGER AND candidatos.data_inscricao >= %s::TIMESTAMP WITHOUT TIME ZONE AND candidatos.data_inscricao <= %s::TIMESTAMP WITHOUT TIME ZONE) AS anon_1]
+[parameters: (1, datetime.datetime(2026, 3, 1, 0, 0), datetime.datetime(2026, 3, 8, 20, 0, 59, 222831))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+    at ApiService.request (api.js:57:23)
+    at async loadDashboard (DashboardATS.jsx:45:20)
+loadDashboard @ DashboardATS.jsx:48
+:5000/api/candidatos:1  Failed to load resource: the server responded with a status of 500 (INTERNAL SERVER ERROR)
+Candidatos.jsx:70 Erro ao carregar candidatos: Error: Erro ao listar candidatos: (pg8000.dbapi.ProgrammingError) {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column candidatos.estado_civil does not exist', 'P': '316', 'F': 'parse_relation.c', 'L': '3822', 'R': 'errorMissingColumn'}
+[SQL: SELECT candidatos.id AS candidatos_id, candidatos.nome AS candidatos_nome, candidatos.email AS candidatos_email, candidatos.telefone AS candidatos_telefone, candidatos.data_nascimento AS candidatos_data_nascimento, candidatos.cpf AS candidatos_cpf, candidatos.documentos_pessoais AS candidatos_documentos_pessoais, candidatos.estado_civil AS candidatos_estado_civil, candidatos.nacionalidade AS candidatos_nacionalidade, candidatos.endereco AS candidatos_endereco, candidatos.cidade AS candidatos_cidade, candidatos.estado AS candidatos_estado, candidatos.cep AS candidatos_cep, candidatos.linkedin AS candidatos_linkedin, candidatos.portfolio AS candidatos_portfolio, candidatos.github AS candidatos_github, candidatos.curriculo_url AS candidatos_curriculo_url, candidatos.foto_url AS candidatos_foto_url, candidatos.anos_experiencia AS candidatos_anos_experiencia, candidatos.pretensao_salarial AS candidatos_pretensao_salarial, candidatos.disponibilidade_inicio AS candidatos_disponibilidade_inicio, candidatos.modalidade_trabalho AS candidatos_modalidade_trabalho, candidatos.tipo_contratacao AS candidatos_tipo_contratacao, candidatos.disponibilidade_viagem AS candidatos_disponibilidade_viagem, candidatos.origem_candidato AS candidatos_origem_candidato, candidatos.consentimento_lgpd AS candidatos_consentimento_lgpd, candidatos.data_consentimento AS candidatos_data_consentimento, candidatos.banco_talentos AS candidatos_banco_talentos, candidatos.vaga_id AS candidatos_vaga_id, candidatos.status AS candidatos_status, candidatos.etapa_atual_id AS candidatos_etapa_atual_id, candidatos.etapa_atual AS candidatos_etapa_atual, candidatos.resultado_etapa AS candidatos_resultado_etapa, candidatos.nota_overall AS candidatos_nota_overall, candidatos.fit_cultural_score AS candidatos_fit_cultural_score, candidatos.disc_profile AS candidatos_disc_profile, candidatos.observacoes AS candidatos_observacoes, candidatos.motivo_rejeicao AS candidatos_motivo_rejeicao, candidatos.respostas_roteiro AS candidatos_respostas_roteiro, candidatos.data_inscricao AS candidatos_data_inscricao, candidatos.data_atualizacao AS candidatos_data_atualizacao, candidatos.data_contratacao AS candidatos_data_contratacao, candidatos.empresa_id AS candidatos_empresa_id 
+FROM candidatos 
+WHERE candidatos.empresa_id = %s::INTEGER]
+[parameters: (1,)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+    at ApiService.request (api.js:57:23)
+    at async loadCandidatos (Candidatos.jsx:67:20)
+loadCandidatos @ Candidatos.jsx:70
+:5000/api/candidatos:1  Failed to load resource: the server responded with a status of 500 (INTERNAL SERVER ERROR)
+Candidatos.jsx:70 Erro ao carregar candidatos: Error: Erro ao listar candidatos: (pg8000.dbapi.ProgrammingError) {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column candidatos.estado_civil does not exist', 'P': '316', 'F': 'parse_relation.c', 'L': '3822', 'R': 'errorMissingColumn'}
+[SQL: SELECT candidatos.id AS candidatos_id, candidatos.nome AS candidatos_nome, candidatos.email AS candidatos_email, candidatos.telefone AS candidatos_telefone, candidatos.data_nascimento AS candidatos_data_nascimento, candidatos.cpf AS candidatos_cpf, candidatos.documentos_pessoais AS candidatos_documentos_pessoais, candidatos.estado_civil AS candidatos_estado_civil, candidatos.nacionalidade AS candidatos_nacionalidade, candidatos.endereco AS candidatos_endereco, candidatos.cidade AS candidatos_cidade, candidatos.estado AS candidatos_estado, candidatos.cep AS candidatos_cep, candidatos.linkedin AS candidatos_linkedin, candidatos.portfolio AS candidatos_portfolio, candidatos.github AS candidatos_github, candidatos.curriculo_url AS candidatos_curriculo_url, candidatos.foto_url AS candidatos_foto_url, candidatos.anos_experiencia AS candidatos_anos_experiencia, candidatos.pretensao_salarial AS candidatos_pretensao_salarial, candidatos.disponibilidade_inicio AS candidatos_disponibilidade_inicio, candidatos.modalidade_trabalho AS candidatos_modalidade_trabalho, candidatos.tipo_contratacao AS candidatos_tipo_contratacao, candidatos.disponibilidade_viagem AS candidatos_disponibilidade_viagem, candidatos.origem_candidato AS candidatos_origem_candidato, candidatos.consentimento_lgpd AS candidatos_consentimento_lgpd, candidatos.data_consentimento AS candidatos_data_consentimento, candidatos.banco_talentos AS candidatos_banco_talentos, candidatos.vaga_id AS candidatos_vaga_id, candidatos.status AS candidatos_status, candidatos.etapa_atual_id AS candidatos_etapa_atual_id, candidatos.etapa_atual AS candidatos_etapa_atual, candidatos.resultado_etapa AS candidatos_resultado_etapa, candidatos.nota_overall AS candidatos_nota_overall, candidatos.fit_cultural_score AS candidatos_fit_cultural_score, candidatos.disc_profile AS candidatos_disc_profile, candidatos.observacoes AS candidatos_observacoes, candidatos.motivo_rejeicao AS candidatos_motivo_rejeicao, candidatos.respostas_roteiro AS candidatos_respostas_roteiro, candidatos.data_inscricao AS candidatos_data_inscricao, candidatos.data_atualizacao AS candidatos_data_atualizacao, candidatos.data_contratacao AS candidatos_data_contratacao, candidatos.empresa_id AS candidatos_empresa_id 
+FROM candidatos 
+WHERE candidatos.empresa_id = %s::INTEGER]
+[parameters: (1,)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+    at ApiService.request (api.js:57:23)
+    at async loadCandidatos (Candidatos.jsx:67:20)
+loadCandidatos @ Candidatos.jsx:70
+:5000/api/candidatos:1  Failed to load resource: the server responded with a status of 500 (INTERNAL SERVER ERROR)
+CandidatoDetalhes.jsx:219 Erro ao salvar candidato: Error: Erro ao criar candidato: (pg8000.dbapi.ProgrammingError) {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "estado_civil" of relation "candidatos" does not exist', 'P': '91', 'F': 'parse_target.c', 'L': '1068', 'R': 'checkInsertTargets'}
+[SQL: INSERT INTO candidatos (nome, email, telefone, data_nascimento, cpf, documentos_pessoais, estado_civil, nacionalidade, endereco, cidade, estado, cep, linkedin, portfolio, github, curriculo_url, foto_url, anos_experiencia, pretensao_salarial, disponibilidade_inicio, modalidade_trabalho, tipo_contratacao, disponibilidade_viagem, origem_candidato, consentimento_lgpd, data_consentimento, banco_talentos, vaga_id, status, etapa_atual_id, etapa_atual, resultado_etapa, nota_overall, fit_cultural_score, disc_profile, observacoes, motivo_rejeicao, respostas_roteiro, data_inscricao, data_atualizacao, data_contratacao, empresa_id) VALUES (%s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::DATE, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::INTEGER, %s::FLOAT, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::BOOLEAN, %s::VARCHAR, %s::BOOLEAN, %s::TIMESTAMP WITHOUT TIME ZONE, %s::BOOLEAN, %s::INTEGER, %s, %s::INTEGER, %s::VARCHAR, %s::VARCHAR, %s::FLOAT, %s::FLOAT, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::TIMESTAMP WITHOUT TIME ZONE, %s::TIMESTAMP WITHOUT TIME ZONE, %s::TIMESTAMP WITHOUT TIME ZONE, %s::INTEGER) RETURNING candidatos.id]
+[parameters: ('KALLEB VIEIRA DE ANDRADE', 'kallebv543@gmail.com', '65996266206', datetime.date(2002, 6, 2), '07115767123', '07155767123', 'MT', '', '', 'Cuiabá', 'MT', '78055-802', 'dsadasd', 'dsadad', 'dsadsad', 'dsadsad', '', '', 10000.0, 'dsd', '', '', False, '', False, None, False, None, 'INSCRITO', None, 'Inscrição', None, None, None, None, None, None, None, datetime.datetime(2026, 3, 8, 20, 1, 47, 728383), datetime.datetime(2026, 3, 8, 20, 1, 47, 728390), None, 1)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+    at ApiService.request (api.js:57:23)
+    at async salvarEdicao (CandidatoDetalhes.jsx:205:22)
+salvarEdicao @ CandidatoDetalhes.jsx:219
+
+
+
+
+[parameters: (1,)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+127.0.0.1 - - [08/Mar/2026 16:01:05] "GET /api/candidatos HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\pg8000\legacy.py", line 254, in execute     
+    self._context = self._c.execute_unnamed(
+                    ~~~~~~~~~~~~~~~~~~~~~~~^
+        statement, vals=vals, oids=self._input_oids, stream=stream
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\pg8000\core.py", line 696, in execute_unnamed
+    self.handle_messages(context)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\pg8000\core.py", line 835, in handle_messages
+    raise context.error
+pg8000.exceptions.DatabaseError: {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "estado_civil" of relation "candidatos" does not exist', 'P': '91', 'F': 'parse_target.c', 'L': '1068', 'R': 'checkInsertTargets'}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1963, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 943, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\pg8000\legacy.py", line 281, in execute     
+    raise cls(msg)
+pg8000.dbapi.ProgrammingError: {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "estado_civil" of relation "candidatos" does not exist', 'P': '91', 'F': 'parse_target.c', 'L': '1068', 'R': 'checkInsertTargets'}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\DEV\rh_app\backend\src\routes\candidato.py", line 228, in criar_candidato
+    db.session.commit()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\scoping.py", line 599, in commit
+    return self._proxied.commit()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\session.py", line 2032, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\session.py", line 1313, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\session.py", line 1288, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\session.py", line 4345, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\session.py", line 4480, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\session.py", line 4441, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1415, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\sql\elements.py", line 523, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1637, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1842, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1982, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\base.py", line 1963, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\sqlalchemy\engine\default.py", line 943, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canop\AppData\Roaming\Python\Python314\site-packages\pg8000\legacy.py", line 281, in execute     
+    raise cls(msg)
+sqlalchemy.exc.ProgrammingError: (pg8000.dbapi.ProgrammingError) {'S': 'ERROR', 'V': 'ERROR', 'C': '42703', 'M': 'column "estado_civil" of relation "candidatos" does not exist', 'P': '91', 'F': 'parse_target.c', 'L': '1068', 'R': 'checkInsertTargets'}
+[SQL: INSERT INTO candidatos (nome, email, telefone, data_nascimento, cpf, documentos_pessoais, estado_civil, nacionalidade, endereco, cidade, estado, cep, linkedin, portfolio, github, curriculo_url, foto_url, anos_experiencia, pretensao_salarial, disponibilidade_inicio, modalidade_trabalho, tipo_contratacao, disponibilidade_viagem, origem_candidato, consentimento_lgpd, data_consentimento, banco_talentos, vaga_id, status, etapa_atual_id, etapa_atual, resultado_etapa, nota_overall, fit_cultural_score, disc_profile, observacoes, motivo_rejeicao, respostas_roteiro, data_inscricao, data_atualizacao, data_contratacao, empresa_id) VALUES (%s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::DATE, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::INTEGER, %s::FLOAT, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::BOOLEAN, %s::VARCHAR, %s::BOOLEAN, %s::TIMESTAMP WITHOUT TIME ZONE, %s::BOOLEAN, %s::INTEGER, %s, %s::INTEGER, %s::VARCHAR, %s::VARCHAR, %s::FLOAT, %s::FLOAT, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::VARCHAR, %s::TIMESTAMP WITHOUT TIME ZONE, %s::TIMESTAMP WITHOUT TIME ZONE, %s::TIMESTAMP WITHOUT TIME ZONE, %s::INTEGER) RETURNING candidatos.id]
+[parameters: ('KALLEB VIEIRA DE ANDRADE', 'kallebv543@gmail.com', '65996266206', datetime.date(2002, 6, 2), '07115767123', '07155767123', 'MT', '', '', 'Cuiabá', 'MT', '78055-802', 'dsadasd', 'dsadad', 'dsadsad', 'dsadsad', '', '', 10000.0, 'dsd', '', '', False, '', False, None, False, None, 'INSCRITO', None, 'Inscrição', None, None, None, None, None, None, None, datetime.datetime(2026, 3, 8, 20, 1, 47, 728383), datetime.datetime(2026, 3, 8, 20, 1, 47, 728390), None, 1)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+127.0.0.1 - - [08/Mar/2026 16:01:47] "POST /api/candidatos HTTP/1.1" 500 -

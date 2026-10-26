@@ -1,0 +1,378 @@
+1. Visão Geral da Arquitetura e Interface
+A interface é estruturada em um menu lateral com acesso a todos os módulos do sistema. A
+área de conteúdo principal é dinâmica e se adapta ao contexto de navegação. Breadcrumbs
+orientam o usuário em fluxos mais longos.
+1.1. Componentes da Interface
+Componente Descrição
+Menu Lateral Navegação principal, organizado por módulos. Retrátil para
+otimizar espaço de tela.
+Cabeçalho Superior Notificações, acesso ao perfil, alertas de WhatsApp e atalhos
+rápidos.
+Área de Conteúdo Principal Dashboards, formulários, listas e fluxos de candidatos.
+Breadcrumbs Indicadores de localização dentro do sistema para facilitar a
+navegação.
+Botões de Ação Salvar e Voltar, Salvar e Avançar, Editar, Excluir, Mover
+Candidato.
+2. Módulo: Empresas e Unidades
+O sistema suporta uma estrutura hierárquica de empresas, permitindo que uma empresa
+principal (matriz) gerencie múltiplas filiais (unidades). Cada unidade opera de forma
+independente dentro da plataforma, com seus próprios usuários, vagas e configurações de
+processo seletivo, mantendo vínculo com a empresa-mãe para fins de consolidação de
+relatórios e dashboards.
+2.1. Estrutura Hierárquica
+• Empresa Principal (Matriz): Entidade central que agrupa todas as unidades. Possui
+configurações globais e visibilidade sobre todos os processos.
+• Unidades / Filiais: Cada filial possui CNPJ próprio, endereço, equipe de
+recrutamento e processos seletivos independentes.
+• Autonomia por Unidade: Cada filial define seu próprio fluxo de etapas, benefícios e
+equipe, sem interferência nas demais unidades.
+• Consolidação na Matriz: A empresa-mãe tem visibilidade total sobre todas as
+unidades via dashboard consolidado.
+2.2. Campos do Cadastro
+Campo Obrig. Descrição
+Razão Social Sim Nome jurídico da empresa ou unidade.
+Nome Fantasia Sim Nome comercial exibido na plataforma.
+CNPJ Sim Cadastro Nacional de Pessoa Jurídica.
+Tipo Sim Matriz ou Filial.
+Empresa Vinculada Filiais Seleciona a matriz à qual a filial pertence.
+Endereço Completo Sim Logradouro, número, bairro, cidade, estado, CEP.
+Telefone Sim Telefone principal de contato.
+E-mail de Contato Sim E-mail corporativo.
+Responsável Sim Nome e cargo do responsável pela unidade.
+Logo / Imagem Não Logotipo específico da unidade.
+Status Sim Ativa ou Inativa.
+3. Módulo: Perfil da Empresa
+Módulo dedicado à configuração da identidade corporativa na plataforma e à gestão de
+usuários e acessos.
+3.1. Identidade Corporativa
+• Dados Cadastrais: Razão Social, CNPJ, endereço completo, telefone, e-mail e
+descrição institucional.
+• Página de Carreiras: Portal externo personalizável com URL própria, textos
+institucionais e vagas abertas.
+• Gestão de Mídia: Upload de logotipo e banners para desktop e mobile.
+3.2. Perfis de Acesso
+Perfil Nível de Acesso
+Administrador Controle total: configurações, usuários, vagas, relatórios e todas as
+unidades.
+Decisor Aprovação de etapas, acesso a relatórios e dashboards da(s) sua(s)
+unidade(s).
+Analista Operação diária: criação de vagas, triagem e condução de processos.
+Convidado Visualização restrita de informações específicas, sem permissões de
+edição.
+4. Módulo: Fluxo do Processo Seletivo
+O fluxo do processo seletivo é configurado diretamente na vaga, sem necessidade de um
+modelo externo obrigatório. O recrutador monta as etapas no momento da criação ou
+edição da vaga, de forma livre e intuitiva. Caso deseje reutilizar uma configuração, é
+possível salvar um modelo para uso futuro, mas isso não é um requisito.
+O fluxo pertence à vaga. Cada vaga tem seu próprio processo seletivo configurado e
+editável a qualquer momento, mesmo após a publicação.
+4.1. Configuração de Etapas na Vaga
+Dentro da criação ou edição de uma vaga, o recrutador define a sequência de etapas do
+processo. A interface permite:
+• Adicionar etapas personalizadas com nome e descrição livres.
+• Reordenar etapas por arrastar e soltar.
+• Remover etapas desnecessárias.
+• Definir o responsável por cada etapa (analista, gestor, decisor).
+• Editar o fluxo a qualquer momento, mesmo com candidatos já em andamento.
+4.2. Etapas Padrão Disponíveis
+O sistema oferece etapas pré-definidas como ponto de partida, que podem ser usadas,
+adaptadas ou descartadas:
+Etapa Padrão Descrição
+Triagem de Currículos Análise inicial dos perfis inscritos na vaga.
+Entrevista com RH Entrevista conduzida pela equipe de recursos humanos.
+Entrevista com Gestor Entrevista técnica ou comportamental com o gestor da área.
+Teste Técnico / Provas Aplicação de provas e avaliações dentro do sistema.
+Avaliação DISC Aplicação do questionário DISC integrado às provas e
+avaliações.
+Dinâmica de Grupo Etapa de avaliação coletiva presencial ou online.
+Entrevista Final / Board Entrevista de decisão com lideranças da empresa.
+Proposta / Oferta Apresentação e negociação da proposta ao candidato.
+Admissão Etapa final de formalização da contratação.
+4.3. Modelos de Fluxo (Opcional)
+O recrutador pode salvar configurações de fluxo como modelos reutilizáveis para agilizar a
+criação de futuras vagas com processos similares. O modelo serve apenas como ponto de
+partida — ao ser vinculado a uma vaga, o fluxo pode ser editado livremente sem alterar o
+modelo original.
+5. Módulo: Gestão de Vagas
+Módulo central para criação, publicação, acompanhamento e encerramento de vagas. Toda
+a operação do processo seletivo ocorre dentro do sistema — comunicações, avaliações,
+entrevistas e decisões são registradas na plataforma.
+5.1. Informações Exibidas na Tela de Vagas
+O card e o detalhe de cada vaga exibem as seguintes informações:
+• Título e Código: Identificação única da vaga.
+• Unidade Responsável: Filial ou matriz vinculada.
+• Salário: Pode ser exibido (faixa ou valor fixo) ou ocultado conforme configuração da
+vaga.
+• Margem de Comissão: Percentual ou valor de comissão, quando aplicável à
+posição.
+• Benefícios: Lista completa: Vale Refeição, Vale Transporte, Plano de Saúde, Plano
+Odontológico, Seguro de Vida, Auxílio Creche, PLR, Gympass, entre outros.
+• Regime e Localização: Presencial, Híbrido ou Home Office, com cidade e estado.
+• Status: Em Andamento, Concluída, Pausada ou Cancelada.
+5.2. Fluxo de Criação da Vaga
+Etapa Campos e Descrição
+1. Informações Básicas Título, Área de Atuação, Tipo (Interna/Externa), Código, Unidade
+Responsável.
+2. Descrição da Vaga Editor rico (WYSIWYG) com responsabilidades, requisitos e
+qualificações.
+3. Formação Acadêmica Nível de escolaridade e cursos relevantes.
+4. Experiência Profissional Anos de experiência e descrição de experiências desejadas.
+5. Localização Regime (Presencial, Híbrido, Home Office) e endereço.
+6. Modelo de Contratação Tipo de contrato (CLT, PJ, Estágio, Temporário), jornada e setores.
+7. Fluxo do Processo
+Seletivo
+Configuração das etapas diretamente na vaga (ver Módulo 4).
+8. Remuneração e
+Benefícios
+Salário (fixo ou faixa, visível ou oculto), margem de comissão e
+benefícios.
+9. Roteiro de Entrevista Perguntas estruturadas: Texto Livre, Sim/Não, Múltipla Escolha,
+Upload de Arquivo.
+10. Provas e Avaliações Testes da biblioteca, testes personalizados e DISC (ver Módulo 8).
+11. Idiomas Idiomas desejados com nível de proficiência.
+12. Soft Skills Competências comportamentais vinculadas à avaliação DISC.
+Etapa Campos e Descrição
+13. Outras Informações Data de publicação, data de fechamento, justificativa de abertura,
+empresa confidencial.
+6. Módulo: Candidatos
+Módulo responsável pelo cadastro, gestão e acompanhamento dos candidatos ao longo do
+processo seletivo. O candidato interage com o sistema por meio de formulários e
+avaliações, enquanto o recrutador tem acesso a uma camada privada de anotações e
+histórico.
+6.1. Formulário de Inscrição do Candidato
+Ao se inscrever em uma vaga, o candidato preenche o formulário de cadastro. Os campos
+obrigatórios impedem o envio caso não preenchidos:
+Campo Obrig. Visível ao Candidato
+Nome Completo Sim Sim
+E-mail Sim Sim
+Telefone / Celular Sim Sim
+Data de Nascimento Sim Sim
+CPF Sim Sim
+Documentos Pessoais (RG,
+CNH)
+Sim Sim
+Currículo / CV Sim Sim
+Endereço Não Sim
+LinkedIn / Portfólio Não Sim
+Pretensão Salarial Não Sim
+Disponibilidade para Início Não Sim
+Respostas ao Roteiro de
+Entrevista
+Conforme
+vaga
+Sim
+Anotações do Recrutador N/A NÃO — visível apenas para a equipe de RH
+6.2. Edição de Dados Após Upload
+Após fazer o upload do currículo ou preencher o formulário inicial, o candidato pode revisar
+e editar suas informações antes de confirmar o envio. Uma vez enviada a inscrição, os
+dados ficam disponíveis para o sistema realizar o processo de match e ranqueamento
+automaticamente.
+Após o envio, o sistema processa automaticamente o perfil do candidato e realiza o
+match com os requisitos da vaga, gerando uma pontuação de ranqueamento (ver
+Módulo 9 — Match e Ranqueamento).
+6.3. Anotações Privadas do Recrutador
+• Criação: Qualquer membro da equipe de RH pode registrar anotações no perfil do
+candidato.
+• Histórico: Todas as anotações são registradas com data, hora e autor.
+• Visibilidade Restrita: O candidato não tem acesso às anotações em nenhuma
+circunstância.
+• Edição e Exclusão: O autor pode editar ou excluir sua própria anotação.
+6.4. Movimentação no Fluxo
+• Mover o candidato entre etapas (avançar ou retroceder).
+• Registrar resultado por etapa: Aprovado, Reprovado ou Em Análise.
+• Adicionar anotações específicas por etapa.
+• Visualizar histórico completo de movimentações.
+• Disparar mensagens automáticas via WhatsApp ao mover o candidato de etapa (ver
+Módulo 10).
+7. Testes Aplicados ao Candidato
+O sistema permite a aplicação de formulários, provas e avaliações diretamente ao candidato
+dentro da plataforma, sem necessidade de ferramentas externas. Os testes podem ser
+configurados na vaga e aplicados conforme o candidato avança nas etapas do processo.
+7.1. Tipos de Testes Disponíveis
+Tipo de Teste Descrição
+Avaliação DISC Questionário comportamental que gera relatório com o perfil do
+candidato (Dominância, Influência, Estabilidade, Conformidade).
+Integrado ao fluxo da vaga e também disponível via Campanha
+Externa.
+Testes de Conhecimento Biblioteca com testes pré-definidos: Lógica, Português,
+Matemática, Inglês e Excel.
+Testes Personalizados Criação de avaliações próprias com questões de múltipla escolha,
+dissertativas e tempo limite.
+Roteiro de Entrevista Formulário estruturado com perguntas de texto livre, sim/não,
+múltipla escolha e upload de arquivo.
+Envio de Portfólio/Arquivo Solicitação de envio de documentos, trabalhos ou materiais
+complementares.
+7.2. DISC — Avaliação Comportamental
+A avaliação DISC é um instrumento psicométrico integrado ao sistema que analisa o perfil
+comportamental do candidato em quatro dimensões: Dominância (D), Influência (I),
+Estabilidade (S) e Conformidade (C).
+• Aplicação no Fluxo da Vaga: O DISC pode ser configurado como uma etapa do
+processo seletivo, sendo enviado ao candidato automaticamente ao atingir
+determinada etapa.
+• Relatório Gerado: Após a conclusão, o sistema gera automaticamente um relatório
+com o perfil comportamental do candidato, disponível para a equipe de RH.
+• Visibilidade: O relatório DISC é visível apenas para a equipe de recrutamento, não
+sendo exibido ao candidato.
+• Campanha DISC: O DISC também pode ser aplicado de forma independente via
+Campanha Externa (ver Módulo 11).
+8. Módulo: Provas e Avaliações
+Área de configuração e gerenciamento de todas as avaliações disponíveis para aplicação
+nos processos seletivos.
+8.1. Biblioteca de Testes
+O sistema disponibiliza testes pré-configurados prontos para uso imediato:
+• Lógica e Raciocínio
+• Português e Interpretação de Texto
+• Matemática e Raciocínio Numérico
+• Inglês (Leitura, Escrita e Compreensão)
+• Excel e Ferramentas de Produtividade
+• Avaliação DISC (Perfil Comportamental)
+8.2. Testes Personalizados
+O recrutador pode criar avaliações próprias com:
+• Perguntas de múltipla escolha com gabarito automático.
+• Perguntas dissertativas (correção manual pelo recrutador).
+• Tempo limite por questão ou para o teste completo.
+• Peso e pontuação por questão configurável.
+8.3. Resultados e Relatórios
+• Resultados tabulados automaticamente para testes objetivos.
+• Comparação de desempenho entre candidatos da mesma vaga.
+• Relatório DISC com perfil comportamental detalhado.
+• Histórico de todas as avaliações realizadas pelo candidato.
+9. Match e Ranqueamento de Candidatos
+Após o envio da inscrição pelo candidato, o sistema processa automaticamente o perfil e
+realiza o match com os requisitos definidos na vaga, gerando uma pontuação de
+compatibilidade e um ranqueamento entre os candidatos inscritos.
+A metodologia detalhada de cálculo do match será definida e documentada em versão
+futura. O modelo está em estruturação e será baseado nos requisitos configurados na
+vaga.
+9.1. Visão Geral do Processo de Match
+• Disparo Automático: Imediatamente após o candidato confirmar o envio da
+inscrição, o sistema inicia o processamento do match.
+• Critérios de Comparação: O match considera os requisitos configurados na vaga:
+formação, experiência, habilidades, idiomas, localização e resultados de avaliações
+aplicadas.
+• Pontuação de Compatibilidade: Cada candidato recebe uma pontuação percentual
+de compatibilidade com a vaga.
+• Ranqueamento: Os candidatos são ordenados da maior para a menor
+compatibilidade, facilitando a priorização da triagem.
+• Metodologia: A forma de cálculo e os pesos de cada critério estão em definição e
+serão documentados em versão futura do sistema.
+9.2. Exibição do Ranqueamento
+• Lista de candidatos ordenada por pontuação de match.
+• Indicador visual de compatibilidade (porcentagem e/ou barra de progresso).
+• Destaque para candidatos com alta aderência ao perfil da vaga.
+• Filtros para visualizar candidatos por faixa de compatibilidade.
+10. Integração com WhatsApp
+O sistema possui integração nativa com WhatsApp para comunicação automatizada com
+candidatos ao longo de todo o processo seletivo. Todas as mensagens são disparadas e
+registradas dentro da plataforma, mantendo o princípio de centralização total do processo.
+Nenhuma comunicação com o candidato ocorre fora do sistema. O WhatsApp é um
+canal integrado à plataforma — os disparos são controlados, registrados e auditáveis.
+10.1. Funcionalidades da Integração
+• Confirmação de Inscrição: Mensagem automática enviada ao candidato após a
+conclusão do cadastro na vaga.
+• Atualização de Status: Mensagem disparada automaticamente quando o candidato
+é movido para uma nova etapa do processo.
+• Resultado de Etapas: Comunicação de aprovação ou encerramento da
+participação do candidato.
+• Lembretes: Envio de lembretes automáticos antes de entrevistas ou vencimento de
+prazo para testes.
+10.2. Templates de Mensagem
+O sistema oferece templates pré-definidos para os principais momentos do processo, que
+podem ser personalizados pela equipe de RH. As mensagens suportam variáveis dinâmicas
+como nome do candidato, título da vaga, data e link de acesso.
+10.3. Rastreamento e Histórico
+• Todas as mensagens enviadas ficam registradas no histórico do candidato.
+• Histórico completo de comunicações por candidato e por vaga.
+11. Módulo: Campanhas de Avaliação (DISC Externo)
+O módulo de Campanhas permite que a empresa aplique a avaliação DISC para candidatos
+externos de forma simplificada, sem que o candidato precise passar pelo fluxo completo de
+inscrição em uma vaga. Esse recurso é ideal para bancos de talentos, processos seletivos
+em massa ou eventos de captação.
+11.1. Como Funciona
+• Criação da Campanha: O recrutador cria uma campanha DISC no sistema, define
+um nome, período de validade e a unidade responsável.
+• Link de Acesso Externo: O sistema gera um link único que pode ser compartilhado
+por e-mail, WhatsApp, redes sociais ou incorporado ao site da empresa.
+• Preenchimento pelo Candidato: Ao acessar o link, o candidato preenche apenas
+dados básicos (nome, e-mail, telefone) e responde ao questionário DISC, sem
+precisar se vincular a uma vaga.
+• Geração de Relatório: Após a conclusão, o sistema gera automaticamente o
+relatório comportamental DISC de cada candidato participante da campanha.
+• Banco de Talentos: Os candidatos da campanha são adicionados ao banco de
+talentos do sistema, podendo ser vinculados a vagas futuras.
+11.2. Relatório da Campanha
+• Listagem de todos os candidatos que concluíram o DISC na campanha.
+• Perfil comportamental individual de cada participante.
+• Distribuição dos perfis DISC entre os participantes (visão consolidada).
+• Exportação dos resultados em formato de relatório (PDF ou Excel).
+• Possibilidade de convidar candidatos da campanha para uma vaga específica.
+12. Dashboard Completo
+O dashboard oferece visibilidade em tempo real sobre todos os processos seletivos,
+candidatos, desempenho da equipe e resultados por unidade. Pode ser filtrado por período,
+unidade, responsável, status e tipo de contrato.
+12.1. Indicadores Gerais
+Indicador Descrição
+Total de Vagas Abertas Vagas com status Em Andamento no período selecionado.
+Total de Vagas Concluídas Vagas encerradas com contratação realizada.
+Total de Vagas
+Pausadas/Canceladas
+Vagas interrompidas no período.
+Total de Candidatos Inscritos Número total de candidaturas recebidas.
+Total de Contratações Candidatos admitidos no período.
+Taxa de Conversão Percentual de inscritos que foram contratados.
+Tempo Médio de Contratação Média de dias entre publicação da vaga e admissão.
+12.2. Funil de Recrutamento
+Visualização em funil mostrando a quantidade de candidatos em cada etapa do processo:
+• Inscritos
+• Em Triagem
+• Entrevistas Agendadas
+• Testes Aplicados
+• Aprovados na Etapa Final
+• Contratados
+12.3. Indicadores por Vaga
+Indicador Descrição
+Candidatos por Vaga Número de inscritos em cada posição.
+Distribuição por Etapa Quantos candidatos estão em cada etapa do fluxo.
+Visualizações da Vaga Quantidade de acessos à publicação.
+Taxa de Abandono Candidatos que iniciaram mas não concluíram a inscrição.
+Tempo na Etapa Tempo médio que candidatos permanecem em cada
+etapa.
+Indicador Descrição
+Salário Ofertado vs. Pretensão
+Média
+Comparativo entre o salário da vaga e a média dos
+candidatos.
+Pontuação de Match Distribuição das pontuações de compatibilidade dos
+candidatos inscritos.
+12.4. Indicadores por Unidade / Filial
+Indicador Descrição
+Vagas por Unidade Abertas, concluídas e pausadas por filial.
+Contratações por Unidade Admissões realizadas por cada unidade.
+Candidatos por Unidade Total de candidaturas por filial.
+Tempo Médio por Unidade Comparativo de eficiência entre filiais.
+Ranking de Desempenho Classificação das unidades por contratações e eficiência.
+12.5. Indicadores de Desempenho da Equipe
+Indicador Descrição
+Vagas por Analista Quantas vagas cada recrutador está gerenciando.
+Candidatos Triados por Analista Volume de triagens por membro da equipe.
+Entrevistas Realizadas Quantidade de entrevistas conduzidas por período.
+SLA de Resposta Tempo médio para retorno aos candidatos em cada etapa.
+Taxa de Aprovação por Etapa Percentual de candidatos aprovados em cada etapa.
+Mensagens WhatsApp Enviadas Volume de disparos automatizados e manuais no período.
+12.6. Visualizações Gráficas
+• Gráfico de Funil: Visualização do processo seletivo por vaga ou por período.
+• Gráfico de Barras: Comparativo de vagas e contratações por unidade, período ou
+área.
+• Gráfico de Linha: Evolução temporal de inscrições, triagens e contratações.
+• Gráfico de Radar: Análise multidimensional de candidatos — comparativo de
+competências, perfil DISC e aderência aos requisitos da vaga.
+• Heatmap de Atividade: Mapa de calor com dias e horários de maior volume de
+inscrições.
+• Tabela Detalhada Exportável: Dados completos exportáveis em Excel/CSV.
+12.7. Filtros do Dashboard
+• Período: Hoje, esta semana, este mês, trimestre, ano ou intervalo personalizado.
+• Unidade / Filial: Empresa-mãe ou filial específica.
+• Responsável: Analista, recrutador ou decisor.
+• Status da Vaga: Em andamento, concluída, pausada ou cancelada.
+• Área / Departamento: Filtro por setor da empresa.
+• Tipo de Contrato: CLT, PJ, Estágio ou Temporário.

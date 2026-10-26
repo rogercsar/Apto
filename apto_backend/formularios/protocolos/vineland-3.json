@@ -1,0 +1,26 @@
+{
+  "nome": "Vineland-3",
+  "descricao": "0 a 21 anos – Comportamentos adaptativos e autonomia – Psicométrico / ABA",
+  "categoria": "adaptativo",
+  "perguntas": [
+    {"texto": "Respondente (pais/cuidador)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Comunicação 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Comunicação 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Vida diária 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Vida diária 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Socialização 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Socialização 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Motricidade 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 8, "sigla": "P8", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Motricidade 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 9, "sigla": "P9", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Comunicação", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 10, "sigla": "PERC_COMUNICACAO", "formula": "PERCENTUAL(P2:P3)"},
+    {"texto": "Percentual - Vida diária", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 11, "sigla": "PERC_VIDA", "formula": "PERCENTUAL(P4:P5)"},
+    {"texto": "Percentual - Socialização", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 12, "sigla": "PERC_SOCIALIZACAO", "formula": "PERCENTUAL(P6:P7)"},
+    {"texto": "Percentual - Motricidade", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 13, "sigla": "PERC_MOTRICIDADE", "formula": "PERCENTUAL(P8:P9)"},
+    {"texto": "Percentual - Índice adaptativo global", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 14, "sigla": "PERC_VINELAND3", "formula": "PERCENTUAL(P2:P9)"}
+  ]
+}

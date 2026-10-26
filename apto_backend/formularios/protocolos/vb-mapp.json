@@ -1,0 +1,30 @@
+{
+  "nome": "VB-MAPP",
+  "descricao": "0 a 7 anos – Marcos verbais e comportamentais – ABA clássico",
+  "categoria": "aba_classico",
+  "perguntas": [
+    {"texto": "Contexto (sessão/avaliador)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Mandos (pedidos) 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Mandos (pedidos) 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Tatos (nomeações) 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Tatos (nomeações) 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Imitação 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Imitação 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Brincadeira social 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 8, "sigla": "P8", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Brincadeira social 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 9, "sigla": "P9", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Atenção visual 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 10, "sigla": "P10", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Atenção visual 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 11, "sigla": "P11", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Mandos", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 12, "sigla": "PERC_MANDOS", "formula": "PERCENTUAL(P2:P3)"},
+    {"texto": "Percentual - Tatos", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 13, "sigla": "PERC_TATOS", "formula": "PERCENTUAL(P4:P5)"},
+    {"texto": "Percentual - Imitação", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 14, "sigla": "PERC_IMITACAO", "formula": "PERCENTUAL(P6:P7)"},
+    {"texto": "Percentual - Brincadeira social", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 15, "sigla": "PERC_BRINCADEIRA", "formula": "PERCENTUAL(P8:P9)"},
+    {"texto": "Percentual - Atenção visual", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 16, "sigla": "PERC_ATENCAO", "formula": "PERCENTUAL(P10:P11)"},
+    {"texto": "Percentual - Índice global VB-MAPP", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 17, "sigla": "PERC_VBMAPP", "formula": "PERCENTUAL(P2:P11)"}
+  ]
+}

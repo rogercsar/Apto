@@ -1,0 +1,100 @@
+DESCRIÇÕES DOS RELATÓRIOS / PROTOCOLOS
+
+1) PEP-3 (Psychoeducational Profile)
+- Faixa etária: 2 a 12 anos
+- Foco: Perfil de desenvolvimento em crianças com TEA (e correlatos)
+- Domínios: cognição, motricidade grossa, motricidade fina, linguagem receptiva, linguagem expressiva, imitação, social/brincar
+- Uso típico: estabelecer linha de base, planejar intervenções educacionais/terapêuticas e monitorar progresso por área
+
+2) ESDM (Early Start Denver Model)
+- Faixa etária: 1 a 4 anos
+- Foco: intervenção precoce naturalística (ABA naturalístico)
+- Domínios: atenção conjunta, imitação, comunicação receptiva/expressiva, jogo social, cognição, motricidade
+- Uso típico: definição de objetivos embutidos em rotinas naturais, acompanhamento de progresso em contexto ecológico
+
+3) QABF / FAST / FAI (Avaliação da função do comportamento)
+- Faixa etária: todas as idades
+- Foco: estimar a função provável do comportamento-problema
+- Domínios/funções: atenção, fuga/escape, tangível, automático/sensorial
+- Campos de apoio: descrição do comportamento-alvo, contexto de ocorrência, intensidade/frequência
+- Uso típico: levantar hipóteses funcionais e orientar o desenho de intervenção (extinção, reforço diferencial, TCF, ajuste de demandas)
+
+4) SDQ (Strengths and Difficulties Questionnaire)
+- Faixa etária: 4 a 16 anos
+- Foco: triagem emocional e comportamental
+- Subescalas: sintomas emocionais, problemas de conduta, hiperatividade/atenção, problemas com pares, pró-sociais
+- Uso típico: rastrear dificuldades/forças e obter um índice total de dificuldades para triagem e acompanhamento
+
+5) SRS-2 / SSIS / Sociality Scale
+- Faixa etária: 3 a 18 anos
+- Foco: competências e desafios em sociabilidade
+- Domínios: consciência social, cognição social, comunicação social, motivação social, comportamentos sociais repetitivos
+- Uso típico: rastrear traços relacionados à interação social e planejar intervenções sociais/habilidades
+
+6) VB-MAPP (Verbal Behavior Milestones Assessment and Placement Program)
+- Faixa etária: 0 a 7 anos (ou nível equivalente)
+- Foco: marcos verbais e comportamentais no modelo ABA
+- Domínios: mandos (pedidos), tatos (nomeações), imitação, brincadeira social, atenção visual
+- Uso típico: mapear repertórios de linguagem/comportamento e orientar o ensino por marcos
+
+7) ABLLS-R (Assessment of Basic Language and Learning Skills – Revised)
+- Faixa etária: 2 a 16 anos
+- Foco: linguagem, aprendizado e autonomia
+- Domínios: linguagem receptiva/expressiva, acadêmico básico, jogos/lazer, autonomia, motricidade
+- Uso típico: inventário amplo de habilidades para planejamento de ensino e priorização de objetivos
+
+8) AFLS (Assessment of Functional Living Skills)
+- Faixa etária: 3 a 21 anos
+- Foco: habilidades adaptativas e de vida diária (funcionais)
+- Domínios: vida doméstica, comunidade, lazer, autocuidado
+- Uso típico: definição de metas funcionais e acompanhamento de independência
+
+9) EFL (Essential for Living)
+- Faixa etária: 3 a 21 anos
+- Foco: comunicação funcional e habilidades essenciais
+- Domínios: comunicação funcional (pedir ajuda, recusar), tolerância a atrasos/negações, cooperação com instruções, segurança pessoal
+- Uso típico: reduzir comportamentos desafiadores por aumento de repertórios funcionais prioritários
+
+10) Vineland-3 (Vineland Adaptive Behavior Scales – 3ª ed.)
+- Faixa etária: 0 a 21 anos
+- Foco: comportamentos adaptativos e autonomia
+- Domínios: comunicação, vida diária, socialização, motricidade
+- Uso típico: perfil adaptativo global para planejamento e monitoramento
+
+11) BASC-3 (Behavior Assessment System for Children – 3ª ed.)
+- Faixa etária: 2 a 21 anos
+- Foco: comportamento emocional e social
+- Domínios: ansiedade, depressão, hiperatividade, agressividade, atenção (entre outros)
+- Uso típico: triagem clínica/psicoeducacional e monitoramento de sintomas/comportamentos
+
+12) CBCL (Child Behavior Checklist)
+- Faixa etária: 1,5 a 18 anos
+- Foco: problemas emocionais e de comportamento
+- Escalas principais: internalizante, externalizante, outros problemas
+- Uso típico: triagem e comparação longitudinal
+
+CATEGORIAS GERAIS (agregadores)
+
+13) Linguagem e comportamento (ABA clássico): VB-MAPP, ABLLS-R, EFL
+- Foco: visão integrada de repertórios de linguagem, marcos comportamentais e habilidades funcionais básicas
+- Uso: consolidar índices de instrumentos ABA clássicos em um painel único
+
+14) Habilidades adaptativas e vida diária: AFLS, Vineland-3
+- Foco: independência funcional no lar, comunidade e autocuidado
+- Uso: consolidar progresso adaptativo e orientar metas de autonomia
+
+15) Função do comportamento: FAI, QABF, FAST
+- Foco: inferir a função provável de comportamentos-alvo
+- Uso: integrar indícios por instrumento para priorizar estratégias de intervenção
+
+16) Habilidades sociais e socialidade: SSIS, SRS-2, Sociality Scale
+- Foco: competências sociais (consciência, cognição, comunicação, motivação) e repertórios repetitivos
+- Uso: consolidar indicadores sociais para planejamento de habilidades sociais
+
+17) Comportamento emocional: BASC-3, CBCL, SDQ
+- Foco: rastreamento emocional/comportamental (ansiedade, depressão, atenção, conduta, pares)
+- Uso: visão combinada de triagens psicométricas para acompanhamento clínico
+
+Observação sobre índices e gráficos
+- Em cada protocolo, os índices são calculados por itens do tipo PERCENTUAL com fórmulas do formato PERCENTUAL(Px:Py), agregando faixas de Siglas de perguntas.
+- Isso permite alimentar gráficos por domínio e um índice global por instrumento/categoria quando aplicável.

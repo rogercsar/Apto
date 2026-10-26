@@ -1,0 +1,26 @@
+{
+  "nome": "AFLS",
+  "descricao": "3 a 21 anos – Habilidades adaptativas e de vida diária – ABA funcional",
+  "categoria": "aba_funcional",
+  "perguntas": [
+    {"texto": "Contexto (ambiente/avaliador)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Vida doméstica 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Vida doméstica 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Comunidade 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Comunidade 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Lazer 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Lazer 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Autocuidado 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 8, "sigla": "P8", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Autocuidado 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 9, "sigla": "P9", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Vida doméstica", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 10, "sigla": "PERC_DOMESTICA", "formula": "PERCENTUAL(P2:P3)"},
+    {"texto": "Percentual - Comunidade", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 11, "sigla": "PERC_COMUNIDADE", "formula": "PERCENTUAL(P4:P5)"},
+    {"texto": "Percentual - Lazer", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 12, "sigla": "PERC_LAZER", "formula": "PERCENTUAL(P6:P7)"},
+    {"texto": "Percentual - Autocuidado", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 13, "sigla": "PERC_AUTOCUIDADO", "formula": "PERCENTUAL(P8:P9)"},
+    {"texto": "Percentual - Índice global AFLS", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 14, "sigla": "PERC_AFLS", "formula": "PERCENTUAL(P2:P9)"}
+  ]
+}

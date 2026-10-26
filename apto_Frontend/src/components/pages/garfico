@@ -1,0 +1,56 @@
+Ordem	Texto	Sigla	Tipo	Fórmula	Opções	Obrigatória
+1	Emite 2 palavras, sinais ou ícones selecionados, mas pode necessitar de ajuda ecóica, imitativa ou outro tipo de ajuda, mas sem ajuda física	MANDO_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+2	Emite 4 diferentes mandos 'pedidos' sem ajuda, exceto: 'O que você quer?' o item desejado pode estar presente	MANDO_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+3	Generaliza 6 mandos entre duas pessoas, dois ambientes e dois exemplos diferentes de um reforçador	MANDO_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+4	Espontaneamente, emite (sem instruções verbais) 5 mandos - o item desejado pode estar presente	MANDO_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+5	Emite 10 mandos diferentes sem dica (exceto 'O que você quer?') O item desejado pode estar presente	MANDO_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+6	Mando - Percentual	MANDO_P	PERCENTUAL	PERCENTUAL(P1:P6)		TRUE
+7	Nomeia 2 itens com dica ecoica ou imitativa	TATO_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+8	Nomeia 4 itens quaisquer sem dica ecoica ou imitativa	TATO_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+9	Nomeia 6 itens não reforçadores	TATO_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+10	Nomeia espontaneamente (sem ajuda verbal) 2 itens diferentes	TATO_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+11	Nomeia 10 itens (objetos comuns, partes do corpo, pessoas, figuras)	TATO_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+12	Tato - Percentual	TATO_P	PERCENTUAL	PERCENTUAL(P1:P12)		TRUE
+13	Atente para uma voz falante (Fazer contato visual 2 vezes em 30m, Fazer contato visual 5 vezes em 30m)	OUVINTE_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+14	Responder ao ouvir seu próprio nome por 5 vezes	OUVINTE_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+15	Olhar, tocar ou apontar para um membro da família correto, animal ou outro reforçador presente em um arranjo 2, para 5 reforçadores diferente	OUVINTE_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+16	Execute 4 ações motoras diferente quando solicitado sem dica visual	OUVINTE_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+17	Seleciona o item correto num arranjo de 4 itens, para 20 diferentes ou figuras	OUVINTE_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+18	Ouvinte - Percentual	OUVINTE_P	PERCENTUAL	PERCENTUAL(P1:P18)		TRUE
+19	Visualmente rastrear estímulo em movimento por 2 segundo em 5 vezes. TO: 30 minutos	VISUAL_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+20	Pegar pequenos objetos com o dedo indicado e o polegar 'movimento de pinça' 5 vezes	VISUAL_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+21	Permanecer olhando para um Brinquedo ou livro por 30 segundos	VISUAL_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+22	Colocar 3 itens em um Recipiente, empilhar 3 Blocos ou 3 anéis em um suporte para dois Desse ou para outra atividades similares	VISUAL_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+23	Parear quaisquer 10 itens idênticos	VISUAL_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+24	Percepção Visual - Percentual	VISUAL_P	PERCENTUAL	PERCENTUAL(P1:P24)		TRUE
+25	Brincar e explorar objetos por 1 minuto, em um tempo de observação de 30 minutos	BRINCAR_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+26	Mostrar variação no brincar, interagindo de forma independente com 5 itens diferente	BRINCAR_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+27	Demonstra generalização ao se envolver em movimentos exploratório e brincadeiras em um ambiente novo por 2 minutos de forma independente, durante um tempo de observação de 30 minutos	BRINCAR_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+28	Independentemente, envolver-se em brincadeira com movimentos de 2 minutos	BRINCAR_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+29	Independentemente, envolver-se em brincadeira do tipo causa e/ou efeito por 2 minutos, em um tempo de observação de 30 minutos	BRINCAR_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+30	Brincar Independente - Percentual	BRINCAR_P	PERCENTUAL	PERCENTUAL(P1:P30)		TRUE
+31	Faz contato visual como uma forma de mando (pedido) por 5 vezes no tempo de observação de 30 minutos	SOCIAL_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+32	Mostra interesse que deseja ser segurado ou que quer brincar fisicamente por duas vezes, em um tempo de 60 minutos	SOCIAL_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+33	Espontaneamente, faz contato visual com outra criança por 5 vezes, em um tempo de 30 minutos de observação	SOCIAL_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+34	Tem facilidade de engaja-se em brincadeira paralelas próximo de outras crianças por 2 minutos, em um tempo de observação de 30 minutos	SOCIAL_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+35	Espontaneamente, segue seus pares ou imita seus movimentos motores por 2 vezes, por um período de tempo de 30 minutos de observação	SOCIAL_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+36	Comportamento Social - Percentual	SOCIAL_P	PERCENTUAL	PERCENTUAL(P1:P36)		TRUE
+37	Imitar 2 movimentos motores grossos quando ouvi a instrução: 'Faça isso' 'Faça assim'	IMITACAO_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+38	Imitar 4 movimentos motores quando receber a instrução: Faça igual	IMITACAO_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+39	Imita 8 movimentos motores, sendo 2 com objetos	IMITACAO_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+40	Imita espontaneamente comportamento motores de outra pessoa em 5 ocasiões	IMITACAO_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+41	Imita 20 movimentos motores de qualquer tipo. Exemplo: fino, grosso e imitação com objeto	IMITACAO_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+42	Imitação Motora - Percentual	IMITACAO_P	PERCENTUAL	PERCENTUAL(P1:P42)		TRUE
+43	Pontua pelo menos 2 no sub-teste ESSA	ECOICO_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+44	Pontua pelo menos 5 no sub-teste ESSA	ECOICO_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+45	Pontua pelo menos 10 no sub-teste ESSA	ECOICO_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+46	Pontua pelo menos 15 no sub-teste ESSA	ECOICO_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+47	Pontua pelo menos 25 no sub-teste ESSA (pelo menos 20 do grupo 1)	ECOICO_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+48	Ecoíco - Percentual	ECOICO_P	PERCENTUAL	PERCENTUAL(P1:P48)		TRUE
+49	Espontaneamente, emite uma média de 5 sons por hora, em um período de tempo de 60 minutos	VOCAL_1	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+50	Espontaneamente, emiti 5 sons diversificados em uma média de 10 sons por hora	VOCAL_2	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+51	Espontaneamente emite 10 sons diversificados e com entonações diferentes em uma média 25 sons por hora	VOCAL_3	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+52	Espontaneamente, emite 5 aproximada palavras inteiras variadas, em um tempo de observação de 60 minutos	VOCAL_4	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+53	Espontaneamente, pronuncia 15 palavras inteiras ou frases com entonação e ritmo apropriados, em um período de tempo de 60 minutos	VOCAL_5	MULTIPLA		Não Adquirido, Parcial, Adquirido	TRUE
+54	Comportamento Vocal - Percentual	VOCAL_P	PERCENTUAL	PERCENTUAL(P1:P54)		TRUE
+55	VB-MAPP N1 - Percentual Total	TOTAL	PERCENTUAL	PERCENTUAL(P1:P55)		TRUE

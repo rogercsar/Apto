@@ -1,0 +1,37 @@
+chunk-KDCVS43I.js?v=4f716376:21609 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+RelatorioGerador.jsx:390 Erro ao exportar PDF: Error: Attempting to parse an unsupported color function "oklch"
+    at Object.parse (html2canvas.js?v=4f716376:1673:15)
+    at parseColor (html2canvas.js?v=4f716376:1790:18)
+    at parseBackgroundColor (html2canvas.js?v=4f716376:7778:50)
+    at html2canvas.js?v=4f716376:7733:30
+    at step (html2canvas.js?v=4f716376:116:17)
+    at Object.next (html2canvas.js?v=4f716376:68:14)
+    at fulfilled (html2canvas.js?v=4f716376:40:24)
+handleExportarPDF @ RelatorioGerador.jsx:390
+RelatorioGerador.jsx:578 Erro ao exportar Word: TypeError: options.children is not iterable
+    at new TableRow (docx.js?v=4f716376:15294:33)
+    at handleExportarWord (RelatorioGerador.jsx:449:17)
+    at HTMLUnknownElement.callCallback2 (chunk-KDCVS43I.js?v=4f716376:3680:22)
+    at Object.invokeGuardedCallbackDev (chunk-KDCVS43I.js?v=4f716376:3705:24)
+    at invokeGuardedCallback (chunk-KDCVS43I.js?v=4f716376:3739:39)
+    at invokeGuardedCallbackAndCatchFirstError (chunk-KDCVS43I.js?v=4f716376:3742:33)
+    at executeDispatch (chunk-KDCVS43I.js?v=4f716376:7046:11)
+    at processDispatchQueueItemsInOrder (chunk-KDCVS43I.js?v=4f716376:7066:15)
+    at processDispatchQueue (chunk-KDCVS43I.js?v=4f716376:7075:13)
+    at dispatchEventsForPlugins (chunk-KDCVS43I.js?v=4f716376:7083:11)
+handleExportarWord @ RelatorioGerador.jsx:578
+callCallback2 @ chunk-KDCVS43I.js?v=4f716376:3680
+invokeGuardedCallbackDev @ chunk-KDCVS43I.js?v=4f716376:3705
+invokeGuardedCallback @ chunk-KDCVS43I.js?v=4f716376:3739
+invokeGuardedCallbackAndCatchFirstError @ chunk-KDCVS43I.js?v=4f716376:3742
+executeDispatch @ chunk-KDCVS43I.js?v=4f716376:7046
+processDispatchQueueItemsInOrder @ chunk-KDCVS43I.js?v=4f716376:7066
+processDispatchQueue @ chunk-KDCVS43I.js?v=4f716376:7075
+dispatchEventsForPlugins @ chunk-KDCVS43I.js?v=4f716376:7083
+(anonymous) @ chunk-KDCVS43I.js?v=4f716376:7206
+batchedUpdates$1 @ chunk-KDCVS43I.js?v=4f716376:18966
+batchedUpdates @ chunk-KDCVS43I.js?v=4f716376:3585
+dispatchEventForPluginEventSystem @ chunk-KDCVS43I.js?v=4f716376:7205
+dispatchEventWithEnableCapturePhaseSelectiveHydrationWithoutDiscreteEventReplay @ chunk-KDCVS43I.js?v=4f716376:5484
+dispatchEvent @ chunk-KDCVS43I.js?v=4f716376:5478
+dispatchDiscreteEvent @ chunk-KDCVS43I.js?v=4f716376:5455

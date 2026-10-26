@@ -1,0 +1,24 @@
+{
+  "nome": "CBCL",
+  "descricao": "1.5 a 18 anos – Problemas emocionais e de comportamento – Psicométrico",
+  "categoria": "psicometrico",
+  "perguntas": [
+    {"texto": "Respondente (pais/cuidador)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Internalizante 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Internalizante 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Internalizante 3", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Externalizante 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Externalizante 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Externalizante 3", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Outros problemas 1", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 8, "sigla": "P8", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Outros problemas 2", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 9, "sigla": "P9", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Internalizante", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 10, "sigla": "PERC_INTERNAL", "formula": "PERCENTUAL(P2:P4)"},
+    {"texto": "Percentual - Externalizante", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 11, "sigla": "PERC_EXTERNAL", "formula": "PERCENTUAL(P5:P7)"},
+    {"texto": "Percentual - Outros", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 12, "sigla": "PERC_OUTROS", "formula": "PERCENTUAL(P8:P9)"},
+    {"texto": "Percentual - Índice total CBCL", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 13, "sigla": "PERC_CBCL", "formula": "PERCENTUAL(P2:P9)"}
+  ]
+}

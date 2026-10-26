@@ -1,0 +1,20 @@
+{
+  "nome": "PEP-3",
+  "descricao": "Psychoeducational Profile – 2 a 12 anos – Habilidades cognitivas, motoras e comunicação (TEA) – Desenvolvimento",
+  "categoria": "avaliacao",
+  "perguntas": [
+    {"texto": "Contexto da avaliação (observações iniciais)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+    {"texto": "Idade (meses)", "tipo": "NUMERO", "obrigatoria": true, "ordem": 2, "sigla": "P2", "formula": ""},
+    {"texto": "Seção avaliada", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Cognitivo", "Motor fino", "Motor grosso", "Linguagem receptiva", "Linguagem expressiva", "Imitação", "Social/Brincar"], "formula": ""},
+    {"texto": "Desempenho cognitivo (observação)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Motricidade grossa (observação)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Motricidade fina (observação)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Linguagem receptiva (observação)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Linguagem expressiva (observação)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 8, "sigla": "P8", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Imitação (observação)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 9, "sigla": "P9", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Social/Brincar (observação)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 10, "sigla": "P10", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Escore total estimado", "tipo": "NUMERO", "obrigatoria": false, "ordem": 11, "sigla": "P11", "formula": ""},
+    {"texto": "Recomendações e metas iniciais", "tipo": "TEXTO", "obrigatoria": false, "ordem": 12, "sigla": "P12", "formula": ""},
+    {"texto": "Percentual - Índice Global PEP-3", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 13, "sigla": "PERC_PEP3", "formula": "PERCENTUAL(P4:P10)"}
+  ]
+}

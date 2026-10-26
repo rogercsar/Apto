@@ -1,0 +1,10 @@
+# Configuração para Nixpacks - evita cache desnecessário
+# Criar este arquivo na raiz do frontend se usar Nixpacks para deploy
+
+[buildpacks]
+ruby.version = "3.2"
+
+[build]
+# Adicionar variável para invalidar cache a cada build
+# Basta incrementar este número para limpar cache completamente
+cacheKey = "v1"

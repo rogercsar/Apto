@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, viewport-fit=cover" />
+    <title>Vagas de Emprego Brasil e Paraguai | Apto - Recrutamento e Seleção Inteligente</title>
+    
+    <!-- SEO Básico e Local -->
+    <meta name="description" content="Encontre vagas de emprego no Brasil e no Paraguai no portal Apto. Recrutamento e seleção especializado com inscrição rápida e inteligente." />
+    <meta name="keywords" content="vagas de emprego brasil e paraguai, vagas brasil, vagas paraguai, empregos brasil, empregos paraguai, apto recrutamento, apto talent, recrutamento e selecao, ats" />
+    <meta name="author" content="Apto Tecnologia & Recrutamento" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Redes Sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Apto" />
+    <meta property="og:title" content="Vagas de Emprego Brasil e Paraguai | Apto" />
+    <meta property="og:description" content="Explore as melhores vagas de emprego no Brasil e no Paraguai na plataforma Apto." />
+    <meta property="og:url" content="https://app.apto.com.br/vagas" />
+    <meta property="og:image" content="/header_banner.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vagas de Emprego Brasil e Paraguai | Apto" />
+    <meta name="twitter:description" content="Explore as melhores vagas de emprego no Brasil e no Paraguai no portal Apto." />
+    <meta name="twitter:image" content="/header_banner.png" />
+
+    <style>
+      .goog-te-banner-frame, iframe.goog-te-banner-frame, iframe[class*="VIpgJd"], div[class*="VIpgJd"], #goog-gt-tt, .goog-tooltip {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        height: 0 !important;
+        width: 0 !important;
+        position: absolute !important;
+        top: -9999px !important;
+      }
+      html, body {
+        top: 0px !important;
+        position: static !important;
+      }
+      body > .skiptranslate {
+        display: none !important;
+      }
+    </style>
+    <script>
+      // Previne NotFoundError no React quando tradutores modificam o DOM
+      if (typeof Node === 'function' && Node.prototype) {
+        var origRemove = Node.prototype.removeChild;
+        Node.prototype.removeChild = function(c) {
+          if (c.parentNode !== this) {
+            return c.parentNode ? c.parentNode.removeChild(c) : c;
+          }
+          return origRemove.apply(this, arguments);
+        };
+        var origInsert = Node.prototype.insertBefore;
+        Node.prototype.insertBefore = function(n, r) {
+          if (r && r.parentNode !== this) {
+            return r.parentNode ? r.parentNode.insertBefore(n, r) : this.appendChild(n);
+          }
+          return origInsert.apply(this, arguments);
+        };
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /vagas
+Allow: /vagas/*
+Allow: /para-empresas
+Allow: /sobre
+Allow: /carreira
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /login/
+Disallow: /portal-candidato/
+Disallow: /ats/
+Disallow: /usuarios/
+Disallow: /pacientes/
+Disallow: /profissionais/
+Disallow: /planos-terapeuticos/
+Disallow: /metas-terapeuticas/
+Disallow: /registro-diario/
+Disallow: /Protocolo/
+Disallow: /pergunta/
+Disallow: /resposta/
+Disallow: /tarefas/
+Disallow: /relatorios/
+Disallow: /empresas/
+
+Sitemap: https://app.skillsetconsultoria.com.br/sitemap.xml

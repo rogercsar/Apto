@@ -1,0 +1,18 @@
+{
+  "nome": "ESDM",
+  "descricao": "Early Start Denver Model – 1 a 4 anos – Intervenção precoce naturalística – ABA naturalístico",
+  "categoria": "avaliacao",
+  "perguntas": [
+    {"texto": "Contexto da sessão (ambiente naturalístico)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+    {"texto": "Atenção conjunta (olhar compartilhado)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Imitação motora", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Comunicação receptiva", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Comunicação expressiva", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Jogo social/brincadeira", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Cognitivo (solução de problemas)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Motricidade fina/grossa", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 8, "sigla": "P8", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Estratégias naturalísticas aplicadas", "tipo": "MULTIPLA", "obrigatoria": false, "ordem": 9, "sigla": "P9", "opcoes": ["Modelagem", "Encadeamento", "Promptes naturais", "Reforço diferencial"], "formula": ""},
+    {"texto": "Resumo de progresso (livre)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 10, "sigla": "P10", "formula": ""},
+    {"texto": "Percentual - Índice Global ESDM", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 11, "sigla": "PERC_ESDM", "formula": "PERCENTUAL(P2:P8)"}
+  ]
+}

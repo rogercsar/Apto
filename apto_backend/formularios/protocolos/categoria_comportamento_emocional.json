@@ -1,0 +1,15 @@
+{
+  "nome": "Categoria: Comportamento emocional",
+  "descricao": "BASC-3, CBCL, SDQ – 4 a 16 anos",
+  "categoria": "categoria_geral",
+  "perguntas": [
+    {"texto": "Contexto (relato/observação)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Sintomas emocionais/ansiedade", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Hiperatividade/atenção", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Conduta/agressividade", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Relacionamento com pares", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Índice emocional", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 6, "sigla": "PERC_EMOCIONAL", "formula": "PERCENTUAL(P2:P5)"}
+  ]
+}

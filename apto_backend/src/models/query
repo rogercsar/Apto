@@ -1,0 +1,19 @@
+RelatorioGerador.jsx:245  POST http://localhost:5000/api/ia/gerar-relatorio 405 (METHOD NOT ALLOWED)
+handleGerarRelatorio @ RelatorioGerador.jsx:245
+callCallback2 @ chunk-NXESFFTV.js?v=48801ca3:3680
+invokeGuardedCallbackDev @ chunk-NXESFFTV.js?v=48801ca3:3705
+invokeGuardedCallback @ chunk-NXESFFTV.js?v=48801ca3:3739
+invokeGuardedCallbackAndCatchFirstError @ chunk-NXESFFTV.js?v=48801ca3:3742
+executeDispatch @ chunk-NXESFFTV.js?v=48801ca3:7046
+processDispatchQueueItemsInOrder @ chunk-NXESFFTV.js?v=48801ca3:7066
+processDispatchQueue @ chunk-NXESFFTV.js?v=48801ca3:7075
+dispatchEventsForPlugins @ chunk-NXESFFTV.js?v=48801ca3:7083
+(anonymous) @ chunk-NXESFFTV.js?v=48801ca3:7206
+batchedUpdates$1 @ chunk-NXESFFTV.js?v=48801ca3:18966
+batchedUpdates @ chunk-NXESFFTV.js?v=48801ca3:3585
+dispatchEventForPluginEventSystem @ chunk-NXESFFTV.js?v=48801ca3:7205
+dispatchEventWithEnableCapturePhaseSelectiveHydrationWithoutDiscreteEventReplay @ chunk-NXESFFTV.js?v=48801ca3:5484
+dispatchEvent @ chunk-NXESFFTV.js?v=48801ca3:5478
+dispatchDiscreteEvent @ chunk-NXESFFTV.js?v=48801ca3:5455Understand this error
+RelatorioGerador.jsx:309 Erro ao gerar relatório: Error: Erro ao chamar API de IA
+    at handleGerarRelatorio (RelatorioGerador.jsx:258:15)

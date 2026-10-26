@@ -1,0 +1,28 @@
+services:
+  app:
+    build: .
+    container_name: aba_app_hml2
+    restart: always
+    environment:
+      DB_USER: postgres
+      DB_PASS: sr3dxtwn56ZwJotkE7xu
+      DB_NAME: postgres
+      DB_HOST: 31.97.250.120
+      DB_PORT: 3356
+      SECRET_KEY: "sua_chave_secreta_aqui_123"
+      JWT_SECRET: "minha_chave_jwt_secreta_123"
+      CORS_ORIGINS: "https://app.skillsetconsultoria.com,https://localhost:5173,http://localhost:5173,http://localhost:5174"
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./src:/app/src
+      - ./migrations:/app/migrations
+      - ./alembic.ini:/app/alembic.ini
+    command: >
+      sh -c "
+        echo '🚀 Verificando conexão com banco remoto...' &&
+        until pg_isready -h $$DB_HOST -p $$DB_PORT -U $$DB_USER -d $$DB_NAME; do sleep 2; done &&
+        python init_db_simple.py &&
+        echo '🎯 Iniciando aplicação Flask...' &&
+        python src/main.py
+      "

@@ -1,0 +1,18 @@
+{
+  "nome": "QABF / FAST / FAI",
+  "descricao": "Todas as idades – Análise da função de comportamentos-problema (atenção, fuga, tangível, sensorial)",
+  "categoria": "avaliacao",
+  "perguntas": [
+    {"texto": "Descrição do comportamento-alvo", "tipo": "TEXTO", "obrigatoria": true, "ordem": 1, "sigla": "P1", "formula": ""},
+    {"texto": "Contexto típico de ocorrência", "tipo": "TEXTO", "obrigatoria": false, "ordem": 2, "sigla": "P2", "formula": ""},
+    {"texto": "Função provável: Atenção", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Função provável: Fuga/Escape", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Função provável: Tangível", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Função provável: Automático/Sensorial", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Intensidade média (0-10)", "tipo": "NUMERO", "obrigatoria": false, "ordem": 7, "sigla": "P7", "formula": ""},
+    {"texto": "Frequência semanal (nº de episódios)", "tipo": "NUMERO", "obrigatoria": false, "ordem": 8, "sigla": "P8", "formula": ""},
+    {"texto": "Estratégias sugeridas", "tipo": "MULTIPLA", "obrigatoria": false, "ordem": 9, "sigla": "P9", "opcoes": ["Extinção programada", "Reforço diferencial", "Treino de comunicação funcional", "Ajuste de demandas"], "formula": ""},
+    {"texto": "Observações finais", "tipo": "TEXTO", "obrigatoria": false, "ordem": 10, "sigla": "P10", "formula": ""},
+    {"texto": "Percentual - Funções prováveis", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 11, "sigla": "PERC_FUNCAO", "formula": "PERCENTUAL(P3:P6)"}
+  ]
+}

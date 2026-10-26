@@ -1,0 +1,22 @@
+{
+  "nome": "Categoria: Linguagem e Comportamento (ABA clássico)",
+  "descricao": "VB-MAPP, ABLLS-R, EFL – 2 a 16 anos",
+  "categoria": "categoria_geral",
+  "perguntas": [
+    {"texto": "Contexto (meta/caso)", "tipo": "TEXTO", "obrigatoria": false, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "VB-MAPP – Mandos/Tatos", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "VB-MAPP – Imitação/Brincadeira", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "ABLLS-R – Linguagem receptiva/expressiva", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "ABLLS-R – Autonomia/motricidade", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "EFL – Comunicação funcional", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 6, "sigla": "P6", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "EFL – Tolerância/cooperação", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 7, "sigla": "P7", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - VB-MAPP", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 8, "sigla": "PERC_VBMAPP", "formula": "PERCENTUAL(P2:P3)"},
+    {"texto": "Percentual - ABLLS-R", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 9, "sigla": "PERC_ABLLSR", "formula": "PERCENTUAL(P4:P5)"},
+    {"texto": "Percentual - EFL", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 10, "sigla": "PERC_EFL", "formula": "PERCENTUAL(P6:P7)"},
+    {"texto": "Percentual - Índice categoria Linguagem/Comportamento", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 11, "sigla": "PERC_CAT_LING_COMP", "formula": "PERCENTUAL(P2:P7)"}
+  ]
+}

@@ -1,0 +1,3483 @@
+{
+  "nome": "Social Skills Solutions",
+  "descricao": "Checklist por áreas (SSS) convertido de texto para formulário",
+  "categoria": "social",
+  "perguntas": [
+    {
+      "texto": "Informante (pais/professor/auto)",
+      "tipo": "TEXTO",
+      "obrigatoria": false,
+      "ordem": 1,
+      "sigla": "P1",
+      "formula": ""
+    },
+    {
+      "texto": "Contexto (escola/lar/outros)",
+      "tipo": "TEXTO",
+      "obrigatoria": false,
+      "ordem": 2,
+      "sigla": "P2",
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Segue o olhar, apontar ou gesto de outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 3,
+      "sigla": "P3",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Vira ou se orienta em direção à pessoa quando faz perguntas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 4,
+      "sigla": "P4",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Olha/se orienta/responde quando um objeto é apresentado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 5,
+      "sigla": "P5",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Olha/se orienta quando está ouvindo outras pessoas (vira o corpo em direção à pessoa/olha dentro de poucos segundos.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 6,
+      "sigla": "P6",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Imita 1 a 2 passos de tarefas motoras",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 7,
+      "sigla": "P7",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Olha na expectativa que algo aconteça",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 8,
+      "sigla": "P8",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Senta e realiza atividades simples (10 min)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 9,
+      "sigla": "P9",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Senta silenciosamente em círculo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 10,
+      "sigla": "P10",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Imita movimentos com as mãos em círculo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 11,
+      "sigla": "P11",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Repete o que está sendo dito em unissono",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 12,
+      "sigla": "P12",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Segue comandos básicos de 1 a 2 passos (direcionados ao grupo).",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 13,
+      "sigla": "P13",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Senta próximo de pares",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 14,
+      "sigla": "P14",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Passa itens aos pares",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 15,
+      "sigla": "P15",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 1 - Ganha atenção apropriada de outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 16,
+      "sigla": "P16",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Repete direções de 2 a 3 passos e completa a ação",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 17,
+      "sigla": "P17",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Senta-se em silêncio quando apropriado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 18,
+      "sigla": "P18",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Pode sentar e ouvir à histórias em grupo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 19,
+      "sigla": "P19",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Aponta objetos para compartilhar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 20,
+      "sigla": "P20",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Segue o olhar de outros para objetos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 21,
+      "sigla": "P21",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Reconhece o lugar e fica em fila",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 22,
+      "sigla": "P22",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Anda no mesmo ritmo que os outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 23,
+      "sigla": "P23",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 2 - Segue instruções para pegar itens/materiais",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 24,
+      "sigla": "P24",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 3 - Segue e completa uma instrução de grupo grande (com toda a classe)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 25,
+      "sigla": "P25",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 3 - Pode ouvir e tomar escrever",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 26,
+      "sigla": "P26",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 3 - Pode seguir instruções de teste",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 27,
+      "sigla": "P27",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 3 - Percebe e consegue a atenção de outros quando necessário",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 28,
+      "sigla": "P28",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Atenção Compartilhada/Atentar - Nível 3 - Usa gestos para se comunicar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 29,
+      "sigla": "P29",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 1 - Aproxima-se de outros para cumprimentar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 30,
+      "sigla": "P30",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 1 - Retribui afeto",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 31,
+      "sigla": "P31",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 2 - Mantem o contato visual por 1-3 segundos durante o cumprimento",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 32,
+      "sigla": "P32",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 2 - Pede por atenção (abraço, etc)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 33,
+      "sigla": "P33",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 2 - Fornece ajuda a outros quando perguntado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 34,
+      "sigla": "P34",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 3 - Reconhece ter batido em outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 35,
+      "sigla": "P35",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 3 - Pergunta para a família/amigos sobre o dia",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 36,
+      "sigla": "P36",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 3 - Corrige outras pessoas adequadamente ou polidamente negligencia erros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 37,
+      "sigla": "P37",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Cumprimentos - Nível 3 - Recebe bem elogios",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 38,
+      "sigla": "P38",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Brinca paralelo por 15 minutos, próximo de pares com brinquedos com objetivo delimitado.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 39,
+      "sigla": "P39",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Imita movimentos com objetos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 40,
+      "sigla": "P40",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Imita 4-6 ações em rotinas de brincar.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 41,
+      "sigla": "P41",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Troca de turno por 5 turnos com brinquedos concretos. Ex: blocos, senhor cabeça de batata, balanço, etc.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 42,
+      "sigla": "P42",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Sustenta a brincadeira imaginativa. Ex.: restaurante, médico, caminhão, etc, por 15 minutos com um adulto.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 43,
+      "sigla": "P43",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Sustenta a brincadeira imaginativa. Ex.: restaurante, médico, caminhão, etc, por 15 minutos com uma criança.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 44,
+      "sigla": "P44",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Compartilha brinquedos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 45,
+      "sigla": "P45",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Negocia uso de brinquedos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 46,
+      "sigla": "P46",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Para o que estiver fazendo quando um par diz para parar.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 47,
+      "sigla": "P47",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Encerra a brincadeira apropriadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 48,
+      "sigla": "P48",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Guarda os brinquedos quando termina",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 49,
+      "sigla": "P49",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Entra em um grupo pequeno de brincar livre",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 50,
+      "sigla": "P50",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Brinca funcionalmente com brinquedos de playgroud com um par.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 51,
+      "sigla": "P51",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 1 - Senta e brinca de brinquedos simples com o direcionamento de um adulto.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 52,
+      "sigla": "P52",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Pode brincar sozinho por até 30 minutos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 53,
+      "sigla": "P53",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Pode seguir regras de playground",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 54,
+      "sigla": "P54",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Pode pedir para 1-3 pares para brincar com ele de algo que ele escolheu.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 55,
+      "sigla": "P55",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Pode brincar/construir/trabalhar compartilhado em um projeto simples",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 56,
+      "sigla": "P56",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Pede para 1-3 pares para unir-se a ele durante o brincar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 57,
+      "sigla": "P57",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Sustenta brincar até 20 minutos com pares",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 58,
+      "sigla": "P58",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Permite que outra criança escolha brincar com o brinquedo primeiro",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 59,
+      "sigla": "P59",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Tolera brincar de algo que outro escolheu atrasando sua própria escolha para outra vez.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 60,
+      "sigla": "P60",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Pode brincar de 2-3 bola/jogos externos por até 20 minutos com um grupo de mais de 5 pares.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 61,
+      "sigla": "P61",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Aceita ser retirado do jogo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 62,
+      "sigla": "P62",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Aceita perder jogos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 63,
+      "sigla": "P63",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Vence de forma apropriada",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 64,
+      "sigla": "P64",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Brinca e sustenta-se em jogos de tabuleiro",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 65,
+      "sigla": "P65",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Troca ideias de brincadeiras com outros e sustenta",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 66,
+      "sigla": "P66",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Segue o brincar/entende o jogo/entende quem está participando",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 67,
+      "sigla": "P67",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Imita ações/velocidade das ações",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 68,
+      "sigla": "P68",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 2 - Segue auditivamente direcionamentos de tempo, sequência e direcionalidade (primeiro, meio, segundo até o último)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 69,
+      "sigla": "P69",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Sustenta brincar com o que o outro escolheu por + 20 minutos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 70,
+      "sigla": "P70",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Sustenta brincar: jogos de bola +30 minutos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 71,
+      "sigla": "P71",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Sustenta brincar: outros jogos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 72,
+      "sigla": "P72",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Junta-se a brincadeira no recreio espontaneamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 73,
+      "sigla": "P73",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Lida com provocações apropriadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 74,
+      "sigla": "P74",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Fica com o time-segue o time em um jogo/torcida/regras",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 75,
+      "sigla": "P75",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Aceita ideias/mudanças no jogo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 76,
+      "sigla": "P76",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Torce para os outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 77,
+      "sigla": "P77",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Brincadeira Social - Nível 3 - Conhece jogos e brincadeiras da cultura popular",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 78,
+      "sigla": "P78",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Auto consciência - Nível 1 - Possui a habilidade tolerar o atraso do reforçador por 1 -2 horas.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 79,
+      "sigla": "P79",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Auto consciência - Nível 1 - Aceita interrupções durante a atividade preferida",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 80,
+      "sigla": "P80",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Auto consciência - Nível 1 - Pede ajuda ao invés de evitar a tarefa",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 81,
+      "sigla": "P81",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Auto consciência - Nível 1 - Aceita encerramentos/transições",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 82,
+      "sigla": "P82",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Auto consciência - Nível 1 - Aceita 1-2 mudanças na rotina (flexibilidade)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 83,
+      "sigla": "P83",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Auto consciência - Nível 1 - Aceita mudanças no brincar (flexibilidade no brincar)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 84,
+      "sigla": "P84",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Habilidade para brincar de jogos e permanecer no jogo até o fim",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 85,
+      "sigla": "P85",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Habilidade para atrasar o reforçamento: várias horas (até o lanche/hora de ir embora)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 86,
+      "sigla": "P86",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Segue regras gerais da sala de aula.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 87,
+      "sigla": "P87",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Levanta a mão e aguarda para falar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 88,
+      "sigla": "P88",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Compartilha materiais com outros de forma tranquila",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 89,
+      "sigla": "P89",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Reconhece e pede por intervalos e acesso a itens para se acalmar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 90,
+      "sigla": "P90",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Expressa raiva apropriadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 91,
+      "sigla": "P91",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Aceita quando as coisas são diferentes do planejado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 92,
+      "sigla": "P92",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Aceita feedback/ser corrigido/ estar errado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 93,
+      "sigla": "P93",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Habilidade de protestar/dizer para outros para parar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 94,
+      "sigla": "P94",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 2 - Reconhece o próprio espaço/não invade o espaço dos outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 95,
+      "sigla": "P95",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Aceitar a autoridade de pais/pares",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 96,
+      "sigla": "P96",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Diminui comportamentos inadequados alvo a 0-2 severos por semana",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 97,
+      "sigla": "P97",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Aceita erros em si/em outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 98,
+      "sigla": "P98",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Lida com críticas construtivas/tenta mudar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 99,
+      "sigla": "P99",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Recursa pedidos de outros adequadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 100,
+      "sigla": "P100",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Questiona o que acredita ser injusto",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 101,
+      "sigla": "P101",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Responde apropriadamente ao bullying",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 102,
+      "sigla": "P102",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Responde à provocações adequadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 103,
+      "sigla": "P103",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Responde a agressões físicas apropriadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 104,
+      "sigla": "P104",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidade de se acalmar - Nível 3 - Auto-regula níveis de excitação",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 105,
+      "sigla": "P105",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Nomeia (tateia) mais de 100 itens.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 106,
+      "sigla": "P106",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Identifica outros pelo nome",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 107,
+      "sigla": "P107",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Responde 1-3 questões sociais. Ex: nome, idade, nome de familiares, nome de animais.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 108,
+      "sigla": "P108",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Responde a outros apropriadamente (sem ecolalia)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 109,
+      "sigla": "P109",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Cita ou chama outras pessoas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 110,
+      "sigla": "P110",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Responde sim/não apropriadamente para as perguntas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 111,
+      "sigla": "P111",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Espera ser chamado em um grupo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 112,
+      "sigla": "P112",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Voluntariamente fornece informações sobre um tópico",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 113,
+      "sigla": "P113",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 1 - Oferece informações sobre um dia na escola",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 114,
+      "sigla": "P114",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Ganha atenção apropriadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 115,
+      "sigla": "P115",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Responde + de 5 questões do próprio interesse",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 116,
+      "sigla": "P116",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Responde questões de não- interesse (com adultos/pares)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 117,
+      "sigla": "P117",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Tem conhecimento/usa pronomes",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 118,
+      "sigla": "P118",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Descreve usando pronomes",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 119,
+      "sigla": "P119",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Pergunta por coisas usando pronomes",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 120,
+      "sigla": "P120",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Tem conhecimneto de adjetivos/advérbios",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 121,
+      "sigla": "P121",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Fala sobre futuro e passado imediato",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 122,
+      "sigla": "P122",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Fala sobre eventos e filmes que estão ocorrendo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 123,
+      "sigla": "P123",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 2 - Conta + 3 piadas simples",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 124,
+      "sigla": "P124",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Controla a espera com pausasa para perguntar ou iniciar perguntas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 125,
+      "sigla": "P125",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Interrompe adequadamente ex: levanta a mão na sala. Ex: espera para interromper em conversas com amigos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 126,
+      "sigla": "P126",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Mantem conversas com 6 trocas para responder perguntas e perguntar para obter informações",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 127,
+      "sigla": "P127",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Identifica tópicos e comenta sobre o tópico",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 128,
+      "sigla": "P128",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Inicia tópicos e mantem a conversa",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 129,
+      "sigla": "P129",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Conta + de 5 piadas para o par/grupo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 130,
+      "sigla": "P130",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Pode mudar de tópicos para até 3 tópicos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 131,
+      "sigla": "P131",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Espera pela confirmação do ouvinte antes de continuar a conversa",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 132,
+      "sigla": "P132",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Conversas - Nível 3 - Encerra a conversa de forma apropriada",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 133,
+      "sigla": "P133",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Nomeia emoções em pessoas/desenhos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 134,
+      "sigla": "P134",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Nomeia emoções em si mesmo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 135,
+      "sigla": "P135",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Diz o que o deixa: feliz, triste, etc",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 136,
+      "sigla": "P136",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Nomeia partes do corpo em outra pessoa incluindo a cor de cabelo, cor de olho, óculos, etc.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 137,
+      "sigla": "P137",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Adivinha as imitações de emoções em outros.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 138,
+      "sigla": "P138",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Procura/encontra objetos escondidos e os esconde",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 139,
+      "sigla": "P139",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Brinca de charadas/imita outros personagens",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 140,
+      "sigla": "P140",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 1 - Percebe e tenta confortar outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 141,
+      "sigla": "P141",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 2 - Respeita o espaço pessoal da família, amigos e estranhos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 142,
+      "sigla": "P142",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 2 - Em figuras, determina a causa da emoção",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 143,
+      "sigla": "P143",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 2 - Em pessoas, determina a causa da emoção",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 144,
+      "sigla": "P144",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 2 - Em filmes, procura para dicas sociais das emoções",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 145,
+      "sigla": "P145",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 2 - Pode olhar para figuras e entender experiências compartilhadas e não compartilhadas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 146,
+      "sigla": "P146",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 2 - Pode observar pistas sociais em figuras",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 147,
+      "sigla": "P147",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 2 - Entende o papel de vários membros da comunidade",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 148,
+      "sigla": "P148",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Reconhece outras emoções mais complexas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 149,
+      "sigla": "P149",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Interrompe comportamento baseado na resposta emocional de outros: Ex: triste, entediado, frustrado, etc.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 150,
+      "sigla": "P150",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Pode explicar emoções próprias",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 151,
+      "sigla": "P151",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Reconhece quando outros fazem algo legal",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 152,
+      "sigla": "P152",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Identifica o que é legal x não é legal x provocação",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 153,
+      "sigla": "P153",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Demonstra empatia em relação à outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 154,
+      "sigla": "P154",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Detecta o nível de interesse de outros na atividade",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 155,
+      "sigla": "P155",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Usa linguagem apropriada para expressar o que não gosta",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 156,
+      "sigla": "P156",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Tomada de perspectiva - Nível 3 - Aceita a preferência de outros e as tolera",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 157,
+      "sigla": "P157",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Fazer escolhas dadas 3 opções",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 158,
+      "sigla": "P158",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Entende conceitos: Primeiro, Então",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 159,
+      "sigla": "P159",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Pode sequenciar figuras com até 4 passos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 160,
+      "sigla": "P160",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Pode recontar até 4 figuras em sequência",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 161,
+      "sigla": "P161",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Pode categorizar itens/temas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 162,
+      "sigla": "P162",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Reconta eventos diários com ajuda visual",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 163,
+      "sigla": "P163",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Pode encontrar itens que não estão presentes.",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 164,
+      "sigla": "P164",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Habilidades de Pensamento Crítico - Nível 1 - Pode nomear opostos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 165,
+      "sigla": "P165",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Pode dizer o que vem depois",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 166,
+      "sigla": "P166",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Reconta eventos do dia/ontem",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 167,
+      "sigla": "P167",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Reconta histórias curtas com ou sem ajuda visual",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 168,
+      "sigla": "P168",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Pode fazer associações com palavras - categorias orais (com tempo de resposta rápida)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 169,
+      "sigla": "P169",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Pode identificar o que está faltando em figuras, objetos, etc",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 170,
+      "sigla": "P170",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Memória de curto-prazo: Reconta 3-5 figuras mostradas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 171,
+      "sigla": "P171",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Memória de curto-prazo: Reconta 3-5 itens mostrados",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 172,
+      "sigla": "P172",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Memória de curto-prazo: Reconta 3-5 direções verbais (instruções)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 173,
+      "sigla": "P173",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Habilidade de utilizar a auto- conversa como uma estratégias reversa",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 174,
+      "sigla": "P174",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Habilidade de usar a auto- conversa como um lembrete para o que ele precisa fazer",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 175,
+      "sigla": "P175",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Separa 3-4 pares de uma história simples: personagens/ações/locais",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 176,
+      "sigla": "P176",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Pode gerar (verbalmente) listas de itens que ele precisa Ex.: para o almoço ou música",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 177,
+      "sigla": "P177",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Entende conceitos de seguro versus perigoso",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 178,
+      "sigla": "P178",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Escreve uma história (assunto/titulo, personagens, ambiente)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 179,
+      "sigla": "P179",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Reconta/discute sobre eventos passados com + de 3 palavras",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 180,
+      "sigla": "P180",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Interpreta idiomas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 181,
+      "sigla": "P181",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Entende inferências, paráfrases",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 182,
+      "sigla": "P182",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Parafraseia/resume uma historia ou situação que viveu",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 183,
+      "sigla": "P183",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Sabe a diferença entre fatos e opiniões",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 184,
+      "sigla": "P184",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Decodifica o conteúdo da história (consegue entender - qual a moral)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 185,
+      "sigla": "P185",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Escreve uma história (assunto/título, personagens, ambiente, ideia principal/ação, detalhes)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 186,
+      "sigla": "P186",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Reconta informações pertinentes",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 187,
+      "sigla": "P187",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Mantem um calendário para se organizar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 188,
+      "sigla": "P188",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Pode explicar causa e efeito e como mudar",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 189,
+      "sigla": "P189",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Faz deduções de histórias curtas -  o que vai acontecer na historia",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 190,
+      "sigla": "P190",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Entende conceito de mentiras versus verdade",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 191,
+      "sigla": "P191",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Fala sobre planos para o futuro",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 192,
+      "sigla": "P192",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Pode comparar itens e explicar o mesmo/diferente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 193,
+      "sigla": "P193",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Explica a ideia central de uma história simples",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 194,
+      "sigla": "P194",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 2 - Está começando a ler",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 195,
+      "sigla": "P195",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Habilidade de entender a ideia principal da história",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 196,
+      "sigla": "P196",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Habilidade de recitar/escrever uma narrativa pessoal",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 197,
+      "sigla": "P197",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Habilidade de recitar/escrever uma narrativa descritiva",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 198,
+      "sigla": "P198",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Habilidade de recitar/escrever uma narrativa processual",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 199,
+      "sigla": "P199",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Identifica e entende homônimo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 200,
+      "sigla": "P200",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Identifica e entende sinônimo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 201,
+      "sigla": "P201",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Resolução de problemas - Nível 3 - Identifica e entende antônimo",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 202,
+      "sigla": "P202",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Brinca com o mesmo par durante vários dias e várias atividades",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 203,
+      "sigla": "P203",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Compartilha (lanche/brinquedo) com par",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 204,
+      "sigla": "P204",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Interage em festa de aniversário com o par",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 205,
+      "sigla": "P205",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Responde sinceramente sobre as coisas (incluindo o que é errado de fazer)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 206,
+      "sigla": "P206",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Pede desculpas a outros quando apropriado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 207,
+      "sigla": "P207",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Ajuda outros quando pedido",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 208,
+      "sigla": "P208",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Convida amigos para encontros de brincadeira",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 209,
+      "sigla": "P209",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Engaja em brincadeiras agendadas com um parceiro de brincadeira",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 210,
+      "sigla": "P210",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Anda com um grupo de amigos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 211,
+      "sigla": "P211",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Reconhece outros como amigos e o justifica",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 212,
+      "sigla": "P212",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Apresenta-se a outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 213,
+      "sigla": "P213",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Permite que outros acessem suas posses quando pedido",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 214,
+      "sigla": "P214",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Pede permissão para usar posses de outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 215,
+      "sigla": "P215",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Expressa entusiasmo sobre comentários/posses/trabalhos bem feitos de outros",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 216,
+      "sigla": "P216",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Convida amigos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 217,
+      "sigla": "P217",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Responde a convites",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 218,
+      "sigla": "P218",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Começa descoberta sexual quando necessário e apropriado ex.: sabe que é privado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 219,
+      "sigla": "P219",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Casa: Utiliza o banheiro",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 220,
+      "sigla": "P220",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Retira a roupa quando apropriado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 221,
+      "sigla": "P221",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Tenta se vestir sozinho",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 222,
+      "sigla": "P222",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Dorme na própria cama",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 223,
+      "sigla": "P223",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Senta para comer",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 224,
+      "sigla": "P224",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Permanece em casa de forma segura",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 225,
+      "sigla": "P225",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Evita situações perigosas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 226,
+      "sigla": "P226",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Comunidade: (alguns exemplos) Fica com pais na comunidade (mais de 20 minutos)",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 227,
+      "sigla": "P227",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Vai para o consultório médico sem inadequados",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 228,
+      "sigla": "P228",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Fica com a família em lojas e shoppings",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 229,
+      "sigla": "P229",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Brinca perto/com pares na comunidade (bicicleta, bola, caminhão, boneca, etc).",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 230,
+      "sigla": "P230",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Feriados:Segue a rotina do aniversário: Espera enquanto outros abrem os presentes/Tolera as fantasias de Dia das Bruxas/ Anda com a família",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 231,
+      "sigla": "P231",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 1 - Outros feriados: Senta com a família durante as refeições",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 232,
+      "sigla": "P232",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Casa: Conhece o endereço/número do telefone",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 233,
+      "sigla": "P233",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Conhece o nome de membros da família",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 234,
+      "sigla": "P234",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Conhece o aniversário",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 235,
+      "sigla": "P235",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Limpa os pratos/copos quando termina de comer",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 236,
+      "sigla": "P236",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Limpa a comida que cai fora do prato",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 237,
+      "sigla": "P237",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Atende ao telefone e direciona para a pessoa apropriada",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 238,
+      "sigla": "P238",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Tem bom relacionamento com irmãos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 239,
+      "sigla": "P239",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Comunidade: Fica com a família em comunidade e participa",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 240,
+      "sigla": "P240",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Pode fazer compras básicas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 241,
+      "sigla": "P241",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Tem comportamento de supermercado apropriado",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 242,
+      "sigla": "P242",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Espera a familia na faixa de pedestre",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 243,
+      "sigla": "P243",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Conhece e pode explicar feriados individuais",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 244,
+      "sigla": "P244",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 2 - Segue tradições familiares básicas",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 245,
+      "sigla": "P245",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Casa: Veste-se de forma apropriada com a idade/pares",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 246,
+      "sigla": "P246",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Segue rotina de limpeza do quarto com 3-4 passos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 247,
+      "sigla": "P247",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Completa outras tarefas domésticas, ex: alimentar o animal, limpar os pratos, levar o lixo, etc",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 248,
+      "sigla": "P248",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Pode preparar seu próprio almoço",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 249,
+      "sigla": "P249",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Pode preparar 1-3 refeições",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 250,
+      "sigla": "P250",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Pede no restaurante apropriadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 251,
+      "sigla": "P251",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Conhece e executa rotinas de casa para segurança contra incêndio",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 252,
+      "sigla": "P252",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Sabe como usar o fogão adequadamente",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 253,
+      "sigla": "P253",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Pode pedir ajuda em uma emergência",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 254,
+      "sigla": "P254",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Reconhece a necessidade de discar para os serviços de polícia, emergência e bombeiro",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 255,
+      "sigla": "P255",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Sabe o que fazer se tiver um estranho na porta",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 256,
+      "sigla": "P256",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Liga para alguém no telefone, mantém + de 4 trocas de conversa",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 257,
+      "sigla": "P257",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Comunidade: Utiliza faixa de pedestre e olha em ambos os lados",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 258,
+      "sigla": "P258",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Une-se a amigos em eventos da comunidade",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 259,
+      "sigla": "P259",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Não fala com estranhos",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 260,
+      "sigla": "P260",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Permanece seguro em eventos da comunidade",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 261,
+      "sigla": "P261",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Amizades - Nível 3 - Sabe como pedir ajuda",
+      "tipo": "MULTIPLA",
+      "obrigatoria": true,
+      "ordem": 262,
+      "sigla": "P262",
+      "opcoes": [
+        "Não Adquirido",
+        "Parcial",
+        "Adquirido"
+      ],
+      "formula": ""
+    },
+    {
+      "texto": "Percentual - Atenção Compartilhada/Atentar",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 263,
+      "sigla": "PERC_ATENCAO_COMPARTILHADA_ATENTAR",
+      "formula": "PERCENTUAL(P3:P29)"
+    },
+    {
+      "texto": "Percentual - Cumprimentos",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 264,
+      "sigla": "PERC_CUMPRIMENTOS",
+      "formula": "PERCENTUAL(P30:P38)"
+    },
+    {
+      "texto": "Percentual - Brincadeira Social",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 265,
+      "sigla": "PERC_BRINCADEIRA_SOCIAL",
+      "formula": "PERCENTUAL(P39:P78)"
+    },
+    {
+      "texto": "Percentual - Auto consciência",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 266,
+      "sigla": "PERC_AUTO_CONSCIENCIA",
+      "formula": "PERCENTUAL(P79:P84)"
+    },
+    {
+      "texto": "Percentual - Habilidade de se acalmar",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 267,
+      "sigla": "PERC_HABILIDADE_DE_SE_ACALMAR",
+      "formula": "PERCENTUAL(P85:P105)"
+    },
+    {
+      "texto": "Percentual - Conversas",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 268,
+      "sigla": "PERC_CONVERSAS",
+      "formula": "PERCENTUAL(P106:P133)"
+    },
+    {
+      "texto": "Percentual - Tomada de perspectiva",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 269,
+      "sigla": "PERC_TOMADA_DE_PERSPECTIVA",
+      "formula": "PERCENTUAL(P134:P157)"
+    },
+    {
+      "texto": "Percentual - Habilidades de Pensamento Crítico",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 270,
+      "sigla": "PERC_HABILIDADES_DE_PENSAMENTO_CRITICO",
+      "formula": "PERCENTUAL(P158:P165)"
+    },
+    {
+      "texto": "Percentual - Resolução de problemas",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 271,
+      "sigla": "PERC_RESOLUCAO_DE_PROBLEMAS",
+      "formula": "PERCENTUAL(P166:P202)"
+    },
+    {
+      "texto": "Percentual - Amizades",
+      "tipo": "PERCENTUAL",
+      "obrigatoria": false,
+      "ordem": 272,
+      "sigla": "PERC_AMIZADES",
+      "formula": "PERCENTUAL(P203:P262)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "nome": "Categoria: Função do comportamento",
+  "descricao": "FAI, QABF, FAST – Todas as idades",
+  "categoria": "categoria_geral",
+  "perguntas": [
+    {"texto": "Comportamento-alvo (descrição)", "tipo": "TEXTO", "obrigatoria": true, "ordem": 1, "sigla": "P1", "formula": ""},
+
+    {"texto": "Atenção (indícios)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 2, "sigla": "P2", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Fuga/Escape (indícios)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 3, "sigla": "P3", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Tangível (indícios)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 4, "sigla": "P4", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+    {"texto": "Automático/Sensorial (indícios)", "tipo": "MULTIPLA", "obrigatoria": true, "ordem": 5, "sigla": "P5", "opcoes": ["Não Adquirido", "Parcial", "Adquirido"], "formula": ""},
+
+    {"texto": "Percentual - Funções prováveis", "tipo": "PERCENTUAL", "obrigatoria": false, "ordem": 6, "sigla": "PERC_FUNCAO", "formula": "PERCENTUAL(P2:P5)"}
+  ]
+}
