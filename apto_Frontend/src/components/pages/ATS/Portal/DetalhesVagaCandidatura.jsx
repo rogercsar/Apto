@@ -222,7 +222,7 @@ const InfoBlock = ({ label, value }) => {
   )
 }
 
-const ListSection = ({ title, icon: Icon, items, iconColorClass = 'text-[#1D1347]', bulletClass = 'bg-[#1D1347]' }) => {
+const ListSection = ({ title, icon: Icon, items, iconColorClass = 'text-[#483434]', bulletClass = 'bg-[#483434]' }) => {
   const validItems = (items || []).map(formatListItem).filter(Boolean)
   if (!validItems.length) return null
 
@@ -312,7 +312,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
     return (
       <div className="flex items-center justify-center min-h-screen">
         <div className="text-center space-y-4">
-          <div className="w-12 h-12 rounded-full border-4 border-slate-200 border-t-[#1D1347] animate-spin mx-auto" />
+          <div className="w-12 h-12 rounded-full border-4 border-slate-200 border-t-[#483434] animate-spin mx-auto" />
           <p className="text-slate-600 font-medium">Carregando detalhes da vaga...</p>
         </div>
       </div>
@@ -326,7 +326,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
           variant="outline"
           size="sm"
           onClick={handleBack}
-          className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10 rounded-lg"
+          className="gap-2 border-[#483434] text-[#483434] hover:bg-[#483434]/10 rounded-lg"
         >
           <ArrowLeft className="w-4 h-4" /> Voltar
         </Button>
@@ -346,7 +346,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
   return (
     <div className="w-full space-y-6">
       <div className="flex items-center justify-between">
-        <Button variant="outline" size="sm" onClick={handleBack} className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10 rounded-lg">
+        <Button variant="outline" size="sm" onClick={handleBack} className="gap-2 border-[#483434] text-[#483434] hover:bg-[#483434]/10 rounded-lg">
           <ArrowLeft className="w-4 h-4" /> Voltar
         </Button>
         <div className="flex items-center gap-2">
@@ -359,7 +359,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
         </div>
       </div>
 
-      <Card className="border-0 shadow-lg bg-gradient-to-br from-[#1D1347] to-[#25155A] text-white">
+      <Card className="border-0 shadow-lg bg-gradient-to-br from-[#483434] to-[#3A2828] text-white">
         <CardContent className="p-8 lg:p-10 space-y-6">
           <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
             <div className="space-y-3 flex-1">
@@ -411,7 +411,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
       {vaga.etapasProcesso && vaga.etapasProcesso.length > 0 ? (
         <Card className="border-slate-200 shadow-lg">
           <CardHeader className="border-b pb-4">
-            <CardTitle className="flex items-center gap-2"><Zap className="w-5 h-5 text-[#1D1347]" /> Etapas do Processo</CardTitle>
+            <CardTitle className="flex items-center gap-2"><Zap className="w-5 h-5 text-[#483434]" /> Etapas do Processo</CardTitle>
           </CardHeader>
           <CardContent className="pt-6">
             {/* Timeline Horizontal com Setas */}
@@ -427,7 +427,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                       <div className={`relative flex flex-col items-center ${isAtual ? 'scale-110' : ''} transition-transform`}>
                         <div className={`w-12 h-12 rounded-full flex items-center justify-center font-black text-sm transition-all ${
                           isAtual 
-                            ? 'bg-[#1D1347] text-white shadow-lg shadow-[#1D1347]/30' 
+                            ? 'bg-[#483434] text-white shadow-lg shadow-[#483434]/30' 
                             : isConcluida
                             ? 'bg-emerald-100 text-emerald-700 border-2 border-emerald-300'
                             : 'bg-slate-100 text-slate-400 border-2 border-slate-200'
@@ -435,7 +435,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                           {isConcluida ? <Check className="w-5 h-5" /> : index + 1}
                         </div>
                         <p className={`text-xs font-black mt-2 text-center max-w-[80px] ${
-                          isAtual ? 'text-[#1D1347]' : 'text-slate-400'
+                          isAtual ? 'text-[#483434]' : 'text-slate-400'
                         }`}>
                           {etapa.titulo || 'Etapa'}
                         </p>
@@ -444,7 +444,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                       {index < vaga.etapasProcesso.length - 1 && (
                         <div className="flex items-center gap-1">
                           <ChevronRight className={`w-5 h-5 transition-colors ${
-                            isConcluida || isAtual ? 'text-[#1D1347]' : 'text-slate-200'
+                            isConcluida || isAtual ? 'text-[#483434]' : 'text-slate-200'
                           }`} />
                         </div>
                       )}
@@ -454,9 +454,9 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
               </div>
               
               {candidaturaNormalizada?.etapaAtual && (
-                <div className="flex items-center gap-2 p-3 bg-[#1D1347]/5 border border-[#1D1347]/20 rounded-lg">
-                  <div className="w-2 h-2 rounded-full bg-[#1D1347]" />
-                  <p className="text-sm font-bold text-[#1D1347]">
+                <div className="flex items-center gap-2 p-3 bg-[#483434]/5 border border-[#483434]/20 rounded-lg">
+                  <div className="w-2 h-2 rounded-full bg-[#483434]" />
+                  <p className="text-sm font-bold text-[#483434]">
                     Você está em: <span className="font-black">{candidaturaNormalizada.etapaAtual}</span>
                   </p>
                 </div>
@@ -481,12 +481,12 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
       {/* Summary Stats Grid - informações principais */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {[
-          { icon: Briefcase, label: "Modelo", value: vaga.modalidadeTrabalho, color: "text-[#1D1347] bg-[#1D1347]/5" },
-          { icon: Plus, label: "Regime", value: vaga.tipoContratacao, color: "text-[#B4FD10] bg-[#B4FD10]/10" },
+          { icon: Briefcase, label: "Modelo", value: vaga.modalidadeTrabalho, color: "text-[#483434] bg-[#483434]/5" },
+          { icon: Plus, label: "Regime", value: vaga.tipoContratacao, color: "text-[#EED6C4] bg-[#EED6C4]/10" },
           { icon: ShieldCheck, label: "Setor", value: vaga.areaAtuacao, color: "text-sky-600 bg-sky-50" },
           { icon: GraduationCap, label: "Escolaridade", value: vaga.nivelEscolaridade || 'Não informada', color: "text-purple-600 bg-purple-50" },
           { icon: Clock, label: "Experiência", value: vaga.nivelExperiencia || 'Não informada', color: "text-amber-600 bg-amber-50" },
-          { icon: DollarSign, label: "Salário", value: vaga.salarioFormatado, color: "text-[#1D1347] bg-[#1D1347]/5" }
+          { icon: DollarSign, label: "Salário", value: vaga.salarioFormatado, color: "text-[#483434] bg-[#483434]/5" }
         ].map((stat, i) => (
           (stat.value) && (
             <Card key={i} className="border-none shadow-sm flex items-center gap-4 p-5 hover:shadow-md transition-shadow bg-white">
@@ -528,7 +528,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
       {vaga.requisitosLista.length > 0 && (
         <Card className="border-slate-200 shadow-lg">
           <CardHeader className="border-b pb-4">
-            <CardTitle className="flex items-center gap-2"><Award className="w-5 h-5 text-[#1D1347]" /> O que buscamos?</CardTitle>
+            <CardTitle className="flex items-center gap-2"><Award className="w-5 h-5 text-[#483434]" /> O que buscamos?</CardTitle>
           </CardHeader>
           <CardContent className="pt-6">
             <ul className="space-y-2">
@@ -545,7 +545,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
       {vaga.beneficiosLista.length > 0 && (
         <Card className="border-slate-200 shadow-lg">
           <CardHeader className="border-b pb-4">
-            <CardTitle className="flex items-center gap-2"><Star className="w-5 h-5 text-[#1D1347]" /> Nossos Benefícios</CardTitle>
+            <CardTitle className="flex items-center gap-2"><Star className="w-5 h-5 text-[#483434]" /> Nossos Benefícios</CardTitle>
           </CardHeader>
           <CardContent className="pt-6">
             <ul className="space-y-2">
@@ -586,7 +586,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                 </h3>
                 <div className="flex flex-wrap gap-3">
                   {vaga.softSkillsLista.map((skill, index) => (
-                    <div key={`skill-${index}`} className="flex items-center gap-2 bg-[#1D1347]/5 text-[#1D1347] px-5 py-2.5 rounded-2xl text-sm font-bold border border-[#1D1347]/10 transition-colors hover:bg-[#1D1347]/10">
+                    <div key={`skill-${index}`} className="flex items-center gap-2 bg-[#483434]/5 text-[#483434] px-5 py-2.5 rounded-2xl text-sm font-bold border border-[#483434]/10 transition-colors hover:bg-[#483434]/10">
                       <CheckCircle2 size={16} /> {formatListItem(skill)}
                     </div>
                   ))}
@@ -630,11 +630,11 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
         </Card>
       )}
 
-      <ListSection title="Diferenciais" icon={Sparkles} items={vaga.diferenciaisLista} bulletClass="bg-[#B4FD10]" iconColorClass="text-[#B4FD10]" />
+      <ListSection title="Diferenciais" icon={Sparkles} items={vaga.diferenciaisLista} bulletClass="bg-[#EED6C4]" iconColorClass="text-[#EED6C4]" />
       <ListSection title="Cursos Relevantes" icon={GraduationCap} items={vaga.cursosLista} />
 
       {/* <div className="pt-2">
-        <Button className="w-full bg-[#1D1347] hover:bg-[#25155A] text-white rounded-xl h-11 font-bold" onClick={handleBack}>
+        <Button className="w-full bg-[#483434] hover:bg-[#3A2828] text-white rounded-xl h-11 font-bold" onClick={handleBack}>
           Ver Status da Candidatura
         </Button>
       </div> */}

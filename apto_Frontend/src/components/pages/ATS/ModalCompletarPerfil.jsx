@@ -61,7 +61,7 @@ const ModalCompletarPerfil = ({
                                 required
                                 value={formData.nome || ''}
                                 onChange={handleChange}
-                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                 placeholder="Seu nome completo"
                             />
                         </div>
@@ -76,7 +76,7 @@ const ModalCompletarPerfil = ({
                                 required
                                 value={formData.cpf || ''}
                                 onChange={handleChange}
-                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                 placeholder="000.000.000-00"
                             />
                         </div>
@@ -91,7 +91,7 @@ const ModalCompletarPerfil = ({
                                 required
                                 value={formData.telefone || ''}
                                 onChange={handleChange}
-                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                 placeholder="(00) 00000-0000"
                             />
                         </div>
@@ -106,7 +106,7 @@ const ModalCompletarPerfil = ({
                                 required
                                 value={formData.data_nascimento || ''}
                                 onChange={handleChange}
-                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                             />
                         </div>
                     )}
@@ -119,7 +119,7 @@ const ModalCompletarPerfil = ({
                                 required
                                 value={formData.escolaridade || ''}
                                 onChange={handleChange}
-                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                             >
                                 <option value="">Selecione sua escolaridade</option>
                                 <option value="ENSINO_MEDIO">Ensino Médio</option>
@@ -143,7 +143,7 @@ const ModalCompletarPerfil = ({
                                     required
                                     value={formData.cidade || ''}
                                     onChange={handleChange}
-                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                     placeholder="Ex: São Paulo"
                                 />
                             </div>
@@ -159,7 +159,7 @@ const ModalCompletarPerfil = ({
                                     maxLength={2}
                                     value={formData.estado || ''}
                                     onChange={handleChange}
-                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700 uppercase"
+                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700 uppercase"
                                     placeholder="SP"
                                 />
                             </div>
@@ -177,7 +177,7 @@ const ModalCompletarPerfil = ({
                                     required
                                     value={formData.anos_experiencia || ''}
                                     onChange={handleChange}
-                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                     placeholder="Ex: 24"
                                 />
                             </div>
@@ -194,7 +194,7 @@ const ModalCompletarPerfil = ({
                                     required
                                     value={formData.pretensao_salarial || ''}
                                     onChange={handleChange}
-                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                     placeholder="R$"
                                 />
                             </div>
@@ -209,7 +209,7 @@ const ModalCompletarPerfil = ({
                                 required
                                 value={formData.modalidade_trabalho || ''}
                                 onChange={handleChange}
-                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                             >
                                 <option value="">Selecione a modalidade</option>
                                 <option value="PRESENCIAL">Presencial</option>
@@ -228,7 +228,7 @@ const ModalCompletarPerfil = ({
                                     required
                                     value={formData.cnh || ''}
                                     onChange={handleChange}
-                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                 >
                                     <option value="">Selecione</option>
                                     <option value="NÃO POSSUI">Não possui</option>
@@ -251,7 +251,7 @@ const ModalCompletarPerfil = ({
                                     required
                                     value={formData.disponibilidade_inicio || ''}
                                     onChange={handleChange}
-                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#1D1347] focus:border-[#1D1347] outline-none text-slate-700"
+                                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-[#483434] focus:border-[#483434] outline-none text-slate-700"
                                     placeholder="Ex: Imediata"
                                 />
                             </div>
@@ -268,7 +268,7 @@ const ModalCompletarPerfil = ({
                                 </p>
                                 <a
                                     href="/portal-candidato/curriculo"
-                                    className="inline-block text-xs font-black text-[#1D1347] hover:text-[#25155A] underline mt-2 uppercase tracking-wider"
+                                    className="inline-block text-xs font-black text-[#483434] hover:text-[#3A2828] underline mt-2 uppercase tracking-wider"
                                 >
                                     Realizar Teste Agora →
                                 </a>
@@ -289,7 +289,7 @@ const ModalCompletarPerfil = ({
                         <button
                             type="submit"
                             disabled={loading}
-                            className={`px-6 py-2.5 bg-[#1D1347] text-white font-bold rounded-xl hover:bg-[#1D1347]/90 transition-colors flex items-center gap-2 disabled:opacity-70 ${isMandatory ? 'w-full justify-center' : ''}`}
+                            className={`px-6 py-2.5 bg-[#483434] text-white font-bold rounded-xl hover:bg-[#483434]/90 transition-colors flex items-center gap-2 disabled:opacity-70 ${isMandatory ? 'w-full justify-center' : ''}`}
                         >
                             {loading ? 'Salvando...' : (
                                 <>

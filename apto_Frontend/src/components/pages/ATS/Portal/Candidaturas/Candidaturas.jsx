@@ -24,7 +24,7 @@ export default function Candidaturas({ candidaturas, stats, onViewVaga }) {
 
   return (
     <div className="w-full space-y-8 pb-8">
-      <div className="bg-gradient-to-r from-[#1D1347] to-[#25155A] rounded-3xl p-10 text-white">
+      <div className="bg-gradient-to-r from-[#483434] to-[#3A2828] rounded-3xl p-10 text-white">
         <h1 className="text-4xl font-black mb-2">Minhas Candidaturas</h1>
         <p className="text-white/80 text-lg font-medium">Acompanhe suas candidaturas e o andamento de cada processo seletivo</p>
       </div>
@@ -40,13 +40,13 @@ export default function Candidaturas({ candidaturas, stats, onViewVaga }) {
           <Tabs defaultValue="ativas" className="w-full">
             <div className="mb-6 overflow-x-auto pb-2 scrollbar-hide">
               <TabsList className="bg-slate-100 p-1 rounded-xl h-auto border border-slate-200 shadow-inner gap-1">
-                <TabsTrigger value="ativas" className="rounded-lg px-4 py-2 font-bold text-sm whitespace-nowrap data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm transition-all">
+                <TabsTrigger value="ativas" className="rounded-lg px-4 py-2 font-bold text-sm whitespace-nowrap data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm transition-all">
                   Ativas <Badge variant="secondary" className="ml-2 bg-slate-200 text-slate-600 border-none px-2">{filterCandidaturas(candidaturas, 'ativas').length}</Badge>
                 </TabsTrigger>
-                <TabsTrigger value="em-progresso" className="rounded-lg px-4 py-2 font-bold text-sm whitespace-nowrap data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm transition-all">
+                <TabsTrigger value="em-progresso" className="rounded-lg px-4 py-2 font-bold text-sm whitespace-nowrap data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm transition-all">
                   Em Progresso <Badge variant="secondary" className="ml-2 bg-slate-200 text-slate-600 border-none px-2">{filterCandidaturas(candidaturas, 'em-progresso').length}</Badge>
                 </TabsTrigger>
-                <TabsTrigger value="concluidas" className="rounded-lg px-4 py-2 font-bold text-sm whitespace-nowrap data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm transition-all">
+                <TabsTrigger value="concluidas" className="rounded-lg px-4 py-2 font-bold text-sm whitespace-nowrap data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm transition-all">
                   Concluídas <Badge variant="secondary" className="ml-2 bg-slate-200 text-slate-600 border-none px-2">{filterCandidaturas(candidaturas, 'concluidas').length}</Badge>
                 </TabsTrigger>
               </TabsList>

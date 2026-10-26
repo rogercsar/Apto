@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 
-export function JobInfoCard({ icon: Icon, title, content, prose = false, iconColor = 'text-[#1D1347]' }) {
+export function JobInfoCard({ icon: Icon, title, content, prose = false, iconColor = 'text-[#483434]' }) {
   return (
     <Card className="rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
       <CardHeader className="bg-slate-50 border-b border-slate-200 py-6">

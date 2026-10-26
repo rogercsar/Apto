@@ -27,7 +27,7 @@ import {
 } from 'recharts';
 import ApiService from '@/lib/api';
 
-const COLORS = ['#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#ec4899'];
+const COLORS = ['#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#6B4F4F', '#ec4899'];
 
 export default function DashboardSuperAdmin() {
   const [loading, setLoading] = useState(true);
@@ -236,7 +236,7 @@ export default function DashboardSuperAdmin() {
               <Tooltip />
               <Legend />
               <Bar dataKey="usuarios" fill="#10b981" name="Usuários" />
-              <Bar dataKey="pacientes" fill="#8b5cf6" name="Pacientes" />
+              <Bar dataKey="pacientes" fill="#6B4F4F" name="Pacientes" />
             </BarChart>
           </ResponsiveContainer>
         </div>

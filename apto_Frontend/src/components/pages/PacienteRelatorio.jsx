@@ -721,7 +721,7 @@ export default function PacienteRelatorio({ paciente, relatorioPaciente, agendam
                             <Bar 
                               key={serie.name} 
                               dataKey={serie.name} 
-                              fill={["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#8b5cf6", "#ec4899"][idx % 6]} 
+                              fill={["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#6B4F4F", "#ec4899"][idx % 6]} 
                             />
                           ))}
                         </BarChart>
@@ -762,7 +762,7 @@ export default function PacienteRelatorio({ paciente, relatorioPaciente, agendam
                               key={serie.name} 
                               type="monotone"
                               dataKey={serie.name} 
-                              stroke={["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#8b5cf6", "#ec4899"][idx % 6]}
+                              stroke={["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#6B4F4F", "#ec4899"][idx % 6]}
                               strokeWidth={2}
                               dot={{ r: 5 }}
                             />
@@ -806,7 +806,7 @@ export default function PacienteRelatorio({ paciente, relatorioPaciente, agendam
                             dataKey="value"
                           >
                             {categorias.map((_, idx) => (
-                              <Cell key={`cell-${idx}`} fill={["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#8b5cf6", "#ec4899", "#06b6d4", "#84cc16"][idx % 8]} />
+                              <Cell key={`cell-${idx}`} fill={["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#6B4F4F", "#ec4899", "#06b6d4", "#84cc16"][idx % 8]} />
                             ))}
                           </Pie>
                           <RechartsTooltip 
@@ -839,7 +839,7 @@ export default function PacienteRelatorio({ paciente, relatorioPaciente, agendam
                             chart: { type: 'radar', toolbar: { show: true }, animations: { enabled: true }, sparkline: { enabled: false } },
                             stroke: { width: 2 },
                             fill: { opacity: 0.2 },
-                            colors: ["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#8b5cf6", "#ec4899"],
+                            colors: ["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#6B4F4F", "#ec4899"],
                             markers: { size: 6 },
                             dataLabels: { enabled: true, offsetY: 8, style: { fontSize: '10px', fontWeight: 500 } },
                             legend: { show: true, position: 'bottom', fontSize: '12px', fontFamily: 'inherit', offsetY: 10 },

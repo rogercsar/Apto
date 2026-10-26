@@ -107,7 +107,7 @@ export default function TabRelatorio({ paciente, relatorioPaciente, agendamentos
     return getPieChartData(relatorioPaciente, datasSelecionadas);
   }, [relatorioPaciente, datasSelecionadas, selectedCharts]);
 
-  const chartPalette = ["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#8b5cf6", "#ec4899", "#14b8a6", "#84cc16"]; 
+  const chartPalette = ["#0ea5e9", "#22c55e", "#f59e0b", "#ef4444", "#6B4F4F", "#ec4899", "#14b8a6", "#84cc16"]; 
 
   const chartsToShow = useMemo(() => {
     if (selectedCharts.length === 0) {

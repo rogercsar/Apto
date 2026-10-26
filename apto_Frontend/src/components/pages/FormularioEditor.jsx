@@ -747,7 +747,7 @@ export default function FormularioEditor() {
                       }}
                       variant="outline"
                       className="flex items-center gap-2 h-9 font-medium whitespace-nowrap text-xs sm:text-sm"
-                      style={{borderColor: '#8b5cf6', color: '#8b5cf6'}}
+                      style={{borderColor: '#6B4F4F', color: '#6B4F4F'}}
                     >
                       Padrão GMFM
                     </Button>

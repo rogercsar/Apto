@@ -12,7 +12,7 @@ import { formatarDataBR } from '@/utils/dateUtils'
 
 const InfoRow = ({ label, value, icon: Icon }) => (
   <div className="flex items-center gap-3 py-2">
-    {Icon && <Icon className="w-4 h-4 text-[#1D1347]" />}
+    {Icon && <Icon className="w-4 h-4 text-[#483434]" />}
     <div className="flex-1">
       <p className="text-xs font-black uppercase text-slate-400 tracking-wider">{label}</p>
       <p className="text-slate-800 font-bold">{value || '-'}</p>
@@ -68,7 +68,7 @@ function PerfilPessoal({
 
   return (
     <div className="w-full space-y-8 pb-8">
-      <div className="bg-gradient-to-r from-[#1D1347] to-[#25155A] rounded-3xl p-8 md:p-10 text-white">
+      <div className="bg-gradient-to-r from-[#483434] to-[#3A2828] rounded-3xl p-8 md:p-10 text-white">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
           <div>
             <h1 className="text-4xl font-black tracking-tight">Meu Perfil</h1>
@@ -76,14 +76,14 @@ function PerfilPessoal({
           </div>
           <div className="flex gap-3">
           <Button
-            className="gap-2 bg-white text-[#1D1347] hover:bg-white/90 h-11 px-5 rounded-xl shadow-sm transition-all font-bold hidden md:flex"
+            className="gap-2 bg-white text-[#483434] hover:bg-white/90 h-11 px-5 rounded-xl shadow-sm transition-all font-bold hidden md:flex"
             onClick={handleEditar}
           >
             <Upload className="w-4 h-4" />
             Importar PDF
           </Button>
           <Button
-            className="gap-2 bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white h-11 px-5 rounded-xl shadow-sm transition-all font-bold"
+            className="gap-2 bg-[#6B4F4F] hover:bg-[#483434] text-white h-11 px-5 rounded-xl shadow-sm transition-all font-bold"
             onClick={handleEditar}
           >
             <Edit className="w-4 h-4" />
@@ -98,7 +98,7 @@ function PerfilPessoal({
           <Card className="border-slate-200 shadow-lg">
             <CardHeader className="border-b pb-4">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <User className="w-5 h-5 text-[#1D1347]" />
+                <User className="w-5 h-5 text-[#483434]" />
                 Dados Pessoais
               </CardTitle>
             </CardHeader>
@@ -114,7 +114,7 @@ function PerfilPessoal({
               {/* Diversidade e Inclusão */}
               <div className="pt-6 mt-6 border-t border-slate-100">
                 <h3 className="text-sm font-black uppercase text-slate-700 tracking-wider mb-4 flex items-center gap-2">
-                  <HeartHandshake className="w-4 h-4 text-[#1D1347]" />
+                  <HeartHandshake className="w-4 h-4 text-[#483434]" />
                   Diversidade e Acessibilidade
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -132,7 +132,7 @@ function PerfilPessoal({
           <Card className="border-slate-200 shadow-lg">
             <CardHeader className="border-b pb-4">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <Mail className="w-5 h-5 text-[#1D1347]" />
+                <Mail className="w-5 h-5 text-[#483434]" />
                 Contato e Portfólio
               </CardTitle>
             </CardHeader>
@@ -144,11 +144,11 @@ function PerfilPessoal({
               <div className="pt-4 border-t border-slate-100 space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <Linkedin className="w-4 h-4 text-[#1D1347]" />
+                    <Linkedin className="w-4 h-4 text-[#483434]" />
                     <span className="text-sm font-bold text-slate-700">LinkedIn</span>
                   </div>
                   {candidato?.linkedin ? (
-                    <a href={candidato.linkedin} target="_blank" rel="noopener noreferrer" className="text-xs font-bold text-[#1D1347] hover:underline">
+                    <a href={candidato.linkedin} target="_blank" rel="noopener noreferrer" className="text-xs font-bold text-[#483434] hover:underline">
                       Acessar Perfil
                     </a>
                   ) : (
@@ -157,11 +157,11 @@ function PerfilPessoal({
                 </div>
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <Github className="w-4 h-4 text-[#1D1347]" />
+                    <Github className="w-4 h-4 text-[#483434]" />
                     <span className="text-sm font-bold text-slate-700">GitHub</span>
                   </div>
                   {candidato?.github ? (
-                    <a href={candidato.github} target="_blank" rel="noopener noreferrer" className="text-xs font-bold text-[#1D1347] hover:underline">
+                    <a href={candidato.github} target="_blank" rel="noopener noreferrer" className="text-xs font-bold text-[#483434] hover:underline">
                       Ver Repositório
                     </a>
                   ) : (
@@ -171,7 +171,7 @@ function PerfilPessoal({
                 {candidato?.portfolio && (
                   <div className="flex items-center justify-between">
                     <span className="text-sm font-bold text-slate-700">Portfólio</span>
-                    <a href={candidato.portfolio} target="_blank" rel="noopener noreferrer" className="text-xs font-bold text-[#1D1347] hover:underline">
+                    <a href={candidato.portfolio} target="_blank" rel="noopener noreferrer" className="text-xs font-bold text-[#483434] hover:underline">
                       Acessar Site
                     </a>
                   </div>
@@ -184,7 +184,7 @@ function PerfilPessoal({
           <Card className="border-slate-200 shadow-lg">
             <CardHeader className="border-b pb-4">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <MapPin className="w-5 h-5 text-[#1D1347]" />
+                <MapPin className="w-5 h-5 text-[#483434]" />
                 Localização
               </CardTitle>
             </CardHeader>
@@ -202,7 +202,7 @@ function PerfilPessoal({
           <Card className="border-slate-200 shadow-lg">
             <CardHeader className="border-b pb-4">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <Briefcase className="w-5 h-5 text-[#1D1347]" />
+                <Briefcase className="w-5 h-5 text-[#483434]" />
                 Caminho Profissional
               </CardTitle>
             </CardHeader>

@@ -28,7 +28,7 @@ export default function GraficosTab({ stats }) {
       <Card className="lg:col-span-2 border-none shadow-sm flex flex-col min-h-[450px]">
         <CardHeader className="bg-white border-b border-slate-50 flex flex-row items-center justify-between">
           <CardTitle className="text-lg flex items-center gap-2">
-            <Zap className="w-5 h-5 text-[#1D1347]" />
+            <Zap className="w-5 h-5 text-[#483434]" />
             Visualização do Perfil DISC
           </CardTitle>
           <div className="flex bg-slate-100 p-1 rounded-lg">
@@ -36,7 +36,7 @@ export default function GraficosTab({ stats }) {
               variant="ghost" 
               size="sm" 
               onClick={() => setChartType('radar')}
-              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'radar' ? 'bg-white shadow-sm text-[#1D1347]' : 'text-slate-400 hover:text-slate-600'}`}
+              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'radar' ? 'bg-white shadow-sm text-[#483434]' : 'text-slate-400 hover:text-slate-600'}`}
               title="Radar"
             >
               <Hexagon className="w-4 h-4" />
@@ -45,7 +45,7 @@ export default function GraficosTab({ stats }) {
               variant="ghost" 
               size="sm" 
               onClick={() => setChartType('bar')}
-              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'bar' ? 'bg-white shadow-sm text-[#1D1347]' : 'text-slate-400 hover:text-slate-600'}`}
+              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'bar' ? 'bg-white shadow-sm text-[#483434]' : 'text-slate-400 hover:text-slate-600'}`}
               title="Barras"
             >
               <BarChart3 className="w-4 h-4" />
@@ -54,7 +54,7 @@ export default function GraficosTab({ stats }) {
               variant="ghost" 
               size="sm" 
               onClick={() => setChartType('line')}
-              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'line' ? 'bg-white shadow-sm text-[#1D1347]' : 'text-slate-400 hover:text-slate-600'}`}
+              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'line' ? 'bg-white shadow-sm text-[#483434]' : 'text-slate-400 hover:text-slate-600'}`}
               title="Linhas"
             >
               <LineChartIcon className="w-4 h-4" />
@@ -63,7 +63,7 @@ export default function GraficosTab({ stats }) {
               variant="ghost" 
               size="sm" 
               onClick={() => setChartType('scatter')}
-              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'scatter' ? 'bg-white shadow-sm text-[#1D1347]' : 'text-slate-400 hover:text-slate-600'}`}
+              className={`h-8 w-8 p-0 rounded-md transition-all ${chartType === 'scatter' ? 'bg-white shadow-sm text-[#483434]' : 'text-slate-400 hover:text-slate-600'}`}
               title="Dispersão"
             >
               <Activity className="w-4 h-4" />
@@ -80,15 +80,15 @@ export default function GraficosTab({ stats }) {
                 <Radar
                   name="Natural"
                   dataKey="natural"
-                  stroke="#1D1347"
-                  fill="#1D1347"
+                  stroke="#483434"
+                  fill="#483434"
                   fillOpacity={0.5}
                 />
                 <Radar
                   name="Adaptado"
                   dataKey="adaptado"
-                  stroke="#B4FD10"
-                  fill="#B4FD10"
+                  stroke="#EED6C4"
+                  fill="#EED6C4"
                   fillOpacity={0.5}
                 />
                 <Tooltip contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 15px -3px rgb(0 0 0 / 0.1)' }} />
@@ -104,8 +104,8 @@ export default function GraficosTab({ stats }) {
                   cursor={{ fill: '#F8FAFC' }}
                 />
                 <Legend verticalAlign="bottom" height={36}/>
-                <Bar name="Natural" dataKey="natural" fill="#1D1347" radius={[4, 4, 0, 0]} barSize={30} />
-                <Bar name="Adaptado" dataKey="adaptado" fill="#B4FD10" radius={[4, 4, 0, 0]} barSize={30} />
+                <Bar name="Natural" dataKey="natural" fill="#483434" radius={[4, 4, 0, 0]} barSize={30} />
+                <Bar name="Adaptado" dataKey="adaptado" fill="#EED6C4" radius={[4, 4, 0, 0]} barSize={30} />
               </BarChart>
             ) : chartType === 'line' ? (
               <LineChart data={radarData} margin={{ top: 20, right: 30, left: 20, bottom: 5 }}>
@@ -114,8 +114,8 @@ export default function GraficosTab({ stats }) {
                 <YAxis axisLine={false} tickLine={false} tick={{ fill: '#64748B', fontSize: 11 }} />
                 <Tooltip contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 15px -3px rgb(0 0 0 / 0.1)' }} />
                 <Legend verticalAlign="bottom" height={36}/>
-                <Line type="monotone" name="Natural" dataKey="natural" stroke="#1D1347" strokeWidth={3} dot={{ r: 6, fill: '#1D1347', strokeWidth: 2, stroke: '#fff' }} activeDot={{ r: 8 }} />
-                <Line type="monotone" name="Adaptado" dataKey="adaptado" stroke="#B4FD10" strokeWidth={3} dot={{ r: 6, fill: '#B4FD10', strokeWidth: 2, stroke: '#fff' }} activeDot={{ r: 8 }} />
+                <Line type="monotone" name="Natural" dataKey="natural" stroke="#483434" strokeWidth={3} dot={{ r: 6, fill: '#483434', strokeWidth: 2, stroke: '#fff' }} activeDot={{ r: 8 }} />
+                <Line type="monotone" name="Adaptado" dataKey="adaptado" stroke="#EED6C4" strokeWidth={3} dot={{ r: 6, fill: '#EED6C4', strokeWidth: 2, stroke: '#fff' }} activeDot={{ r: 8 }} />
               </LineChart>
             ) : (
               <ScatterChart data={radarData} margin={{ top: 20, right: 30, left: 20, bottom: 5 }}>
@@ -124,8 +124,8 @@ export default function GraficosTab({ stats }) {
                 <YAxis axisLine={false} tickLine={false} tick={{ fill: '#64748B', fontSize: 11 }} />
                 <Tooltip contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 15px -3px rgb(0 0 0 / 0.1)' }} cursor={{ strokeDasharray: '3 3' }} />
                 <Legend verticalAlign="bottom" height={36}/>
-                <Scatter name="Natural" dataKey="natural" fill="#1D1347" shape="circle" line={{ stroke: '#1D1347', strokeWidth: 1, strokeDasharray: '5 5' }} />
-                <Scatter name="Adaptado" dataKey="adaptado" fill="#B4FD10" shape="circle" line={{ stroke: '#B4FD10', strokeWidth: 1, strokeDasharray: '5 5' }} />
+                <Scatter name="Natural" dataKey="natural" fill="#483434" shape="circle" line={{ stroke: '#483434', strokeWidth: 1, strokeDasharray: '5 5' }} />
+                <Scatter name="Adaptado" dataKey="adaptado" fill="#EED6C4" shape="circle" line={{ stroke: '#EED6C4', strokeWidth: 1, strokeDasharray: '5 5' }} />
               </ScatterChart>
             )}
           </ResponsiveContainer>

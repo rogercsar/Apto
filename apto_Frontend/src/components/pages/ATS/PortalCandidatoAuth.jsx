@@ -241,7 +241,7 @@ export default function PortalCandidatoAuth() {
 
   return (
     <div className="min-h-screen flex overflow-x-hidden bg-white">
-      <div className="lg:hidden w-full bg-gradient-to-br from-[#1D1347] to-[#130A33] relative flex flex-col min-h-screen overflow-y-auto">
+      <div className="lg:hidden w-full bg-gradient-to-br from-[#483434] to-[#483434] relative flex flex-col min-h-screen overflow-y-auto">
         <div className="relative z-10 flex flex-col justify-center min-h-screen pt-8 pb-12 px-6">
           <div className="text-center mb-6 sm:mb-12">
 
@@ -252,12 +252,12 @@ export default function PortalCandidatoAuth() {
                 className="h-[250px] sm:h-[400px] md:h-[480px] lg:h-[500px] w-auto object-contain drop-shadow-xl"
               />
             </div>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-1 tracking-tight text-[#F5F3FF]">Portal Candidato</h1>
+            <h1 className="text-3xl sm:text-4xl font-bold mb-1 tracking-tight text-[#FFF3E4]">Portal Candidato</h1>
           </div>
 
           <div className="w-full max-w-sm mx-auto space-y-5">
             <div className="text-center mb-5">
-              <h2 className="text-2xl font-bold text-[#F5F3FF] mb-0.5">{
+              <h2 className="text-2xl font-bold text-[#FFF3E4] mb-0.5">{
                 tab === 'login' ? 'Entrar' : 
                 tab === 'register' ? 'Criar Conta' : 
                 'Recuperar Senha'
@@ -301,8 +301,8 @@ export default function PortalCandidatoAuth() {
             >
               {tab === 'forgot-email' && (
                 <div className="space-y-2">
-                  <p className="text-sm text-[#F5F3FF] mb-4">Informe seu e-mail de login para receber um código de verificação.</p>
-                  <Label htmlFor="forgot_email_m" className="block text-xs font-semibold text-[#F5F3FF]">Email Login</Label>
+                  <p className="text-sm text-[#FFF3E4] mb-4">Informe seu e-mail de login para receber um código de verificação.</p>
+                  <Label htmlFor="forgot_email_m" className="block text-xs font-semibold text-[#FFF3E4]">Email Login</Label>
                   <Input
                     id="forgot_email_m"
                     name="email_login"
@@ -310,15 +310,15 @@ export default function PortalCandidatoAuth() {
                     value={forgotEmail}
                     onChange={(e) => setForgotEmail(e.target.value)}
                     required
-                    className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                    className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                   />
                 </div>
               )}
               
               {tab === 'forgot-code' && (
                 <div className="space-y-2">
-                  <p className="text-sm text-[#F5F3FF] mb-4">Enviamos um código para <strong>{forgotEmail.replace(/(.{2})(.*)(?=@)/, (gp1, gp2, gp3) => gp2 + '*'.repeat(gp3.length))}</strong></p>
-                  <Label htmlFor="forgot_code_m" className="block text-xs font-semibold text-[#F5F3FF]">Código de Verificação (6 dígitos)</Label>
+                  <p className="text-sm text-[#FFF3E4] mb-4">Enviamos um código para <strong>{forgotEmail.replace(/(.{2})(.*)(?=@)/, (gp1, gp2, gp3) => gp2 + '*'.repeat(gp3.length))}</strong></p>
+                  <Label htmlFor="forgot_code_m" className="block text-xs font-semibold text-[#FFF3E4]">Código de Verificação (6 dígitos)</Label>
                   <Input
                     id="forgot_code_m"
                     name="codigo"
@@ -327,7 +327,7 @@ export default function PortalCandidatoAuth() {
                     value={forgotCode}
                     onChange={(e) => setForgotCode(e.target.value.replace(/\D/g, ''))}
                     required
-                    className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm tracking-widest text-center"
+                    className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm tracking-widest text-center"
                   />
                 </div>
               )}
@@ -335,7 +335,7 @@ export default function PortalCandidatoAuth() {
               {tab === 'forgot-password-reset' && (
                 <>
                   <div className="space-y-2">
-                    <Label htmlFor="forgot_senha_m" className="block text-xs font-semibold text-[#F5F3FF]">Nova Senha</Label>
+                    <Label htmlFor="forgot_senha_m" className="block text-xs font-semibold text-[#FFF3E4]">Nova Senha</Label>
                     <Input
                       id="forgot_senha_m"
                       name="senha"
@@ -343,11 +343,11 @@ export default function PortalCandidatoAuth() {
                       value={forgotNovaSenha}
                       onChange={(e) => setForgotNovaSenha(e.target.value)}
                       required
-                      className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                      className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="forgot_confirmar_m" className="block text-xs font-semibold text-[#F5F3FF]">Confirmar Nova Senha</Label>
+                    <Label htmlFor="forgot_confirmar_m" className="block text-xs font-semibold text-[#FFF3E4]">Confirmar Nova Senha</Label>
                     <Input
                       id="forgot_confirmar_m"
                       name="confirmar_senha"
@@ -355,7 +355,7 @@ export default function PortalCandidatoAuth() {
                       value={forgotConfirmarSenha}
                       onChange={(e) => setForgotConfirmarSenha(e.target.value)}
                       required
-                      className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                      className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                     />
                   </div>
                 </>
@@ -364,7 +364,7 @@ export default function PortalCandidatoAuth() {
               {tab === 'login' && (
                 <>
                   <div className="space-y-2">
-                    <Label htmlFor="email_login" className="block text-xs font-semibold text-[#F5F3FF]">Email Login</Label>
+                    <Label htmlFor="email_login" className="block text-xs font-semibold text-[#FFF3E4]">Email Login</Label>
                     <Input
                       id="email_login"
                       name="email_login"
@@ -372,12 +372,12 @@ export default function PortalCandidatoAuth() {
                       value={loginData.email_login}
                       onChange={handleChange(setLoginData)}
                       required
-                      className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                      className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                     />
                   </div>
 
                   <div className="space-y-2">
-                    <Label htmlFor="senha" className="block text-xs font-semibold text-[#F5F3FF]">Senha</Label>
+                    <Label htmlFor="senha" className="block text-xs font-semibold text-[#FFF3E4]">Senha</Label>
                     <Input
                       id="senha"
                       name="senha"
@@ -385,30 +385,30 @@ export default function PortalCandidatoAuth() {
                       value={loginData.senha}
                       onChange={handleChange(setLoginData)}
                       required
-                      className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                      className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                     />
                   </div>
                   <div className="flex justify-end">
-                    <button type="button" onClick={() => setTab('forgot-email')} className="text-xs text-[#B4FD10] hover:text-[#CCFF00]">Esqueci minha senha</button>
+                    <button type="button" onClick={() => setTab('forgot-email')} className="text-xs text-[#EED6C4] hover:text-[#FFF3E4]">Esqueci minha senha</button>
                   </div>
                 </>
               )}
               {tab === 'register' && (
                 <>
                   <div className="space-y-2">
-                    <Label htmlFor="nome" className="block text-xs font-semibold text-[#F5F3FF]">Nome</Label>
+                    <Label htmlFor="nome" className="block text-xs font-semibold text-[#FFF3E4]">Nome</Label>
                     <Input
                       id="nome"
                       name="nome"
                       value={registroData.nome}
                       onChange={handleChange(setRegistroData)}
                       required
-                      className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                      className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                     />
                   </div>
 
                   <div className="space-y-2">
-                    <Label htmlFor="email_login" className="block text-xs font-semibold text-[#F5F3FF]">Email Login</Label>
+                    <Label htmlFor="email_login" className="block text-xs font-semibold text-[#FFF3E4]">Email Login</Label>
                     <Input
                       id="email_login"
                       name="email_login"
@@ -416,24 +416,24 @@ export default function PortalCandidatoAuth() {
                       value={registroData.email_login}
                       onChange={handleChange(setRegistroData)}
                       required
-                      className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                      className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                     />
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <div>
-                      <Label htmlFor="telefone" className="block text-xs font-semibold text-[#F5F3FF]">Celular</Label>
+                      <Label htmlFor="telefone" className="block text-xs font-semibold text-[#FFF3E4]">Celular</Label>
                       <Input
                         id="telefone"
                         name="telefone"
                         value={registroData.telefone}
                         onChange={handleChange(setRegistroData)}
                         required
-                        className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                        className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                       />
                     </div>
                     <div>
-                      <Label htmlFor="data_nascimento" className="block text-xs font-semibold text-[#F5F3FF]">Data de Nascimento</Label>
+                      <Label htmlFor="data_nascimento" className="block text-xs font-semibold text-[#FFF3E4]">Data de Nascimento</Label>
                       <div className="relative flex items-center">
                         <Input
                           id="data_nascimento"
@@ -444,28 +444,28 @@ export default function PortalCandidatoAuth() {
                           value={registroData.data_nascimento}
                           onChange={handleDateMask}
                           required
-                          className="w-full pr-10 px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                          className="w-full pr-10 px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                         />
                       </div>
-                      <p className="text-[10px] text-[#F5F3FF]/60 mt-1">Mínimo 14 anos</p>
+                      <p className="text-[10px] text-[#FFF3E4]/60 mt-1">Mínimo 14 anos</p>
                     </div>
                   </div>
 
                   <div className="space-y-2">
-                    <Label htmlFor="cpf" className="block text-xs font-semibold text-[#F5F3FF]">CPF</Label>
+                    <Label htmlFor="cpf" className="block text-xs font-semibold text-[#FFF3E4]">CPF</Label>
                     <Input
                       id="cpf"
                       name="cpf"
                       value={registroData.cpf}
                       onChange={handleChange(setRegistroData)}
                       required
-                      className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                      className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                     />
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <div className="space-y-2">
-                      <Label htmlFor="senha" className="block text-xs font-semibold text-[#F5F3FF]">Senha</Label>
+                      <Label htmlFor="senha" className="block text-xs font-semibold text-[#FFF3E4]">Senha</Label>
                       <Input
                         id="senha"
                         name="senha"
@@ -473,12 +473,12 @@ export default function PortalCandidatoAuth() {
                         value={registroData.senha}
                         onChange={handleChange(setRegistroData)}
                         required
-                        className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                        className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                       />
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="confirmar_senha" className="block text-xs font-semibold text-[#F5F3FF]">Confirmar Senha</Label>
+                      <Label htmlFor="confirmar_senha" className="block text-xs font-semibold text-[#FFF3E4]">Confirmar Senha</Label>
                       <Input
                         id="confirmar_senha"
                         name="confirmar_senha"
@@ -486,7 +486,7 @@ export default function PortalCandidatoAuth() {
                         value={registroData.confirmar_senha}
                         onChange={handleChange(setRegistroData)}
                         required
-                        className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                        className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                       />
                     </div>
 
@@ -522,14 +522,14 @@ export default function PortalCandidatoAuth() {
                       <label 
                         htmlFor="aceite_termos_m" 
                         onClick={(e) => e.stopPropagation()}
-                        className="text-xs text-[#F5F3FF] leading-relaxed cursor-pointer"
+                        className="text-xs text-[#FFF3E4] leading-relaxed cursor-pointer"
                       >
                         Declaro que li, compreendi e aceito os{' '}
-                        <a href="/termos-de-uso" target="_blank" rel="noopener noreferrer" className="font-bold text-[#B4FD10] underline hover:text-white" onClick={(e) => e.stopPropagation()}>
+                        <a href="/termos-de-uso" target="_blank" rel="noopener noreferrer" className="font-bold text-[#EED6C4] underline hover:text-white" onClick={(e) => e.stopPropagation()}>
                           Termos de Uso
                         </a>{' '}
                         e o{' '}
-                        <a href="/aviso-privacidade" target="_blank" rel="noopener noreferrer" className="font-bold text-[#B4FD10] underline hover:text-white" onClick={(e) => e.stopPropagation()}>
+                        <a href="/aviso-privacidade" target="_blank" rel="noopener noreferrer" className="font-bold text-[#EED6C4] underline hover:text-white" onClick={(e) => e.stopPropagation()}>
                           Aviso de Privacidade
                         </a>{' '}
                         da Plataforma Apto (LGPD).
@@ -542,24 +542,24 @@ export default function PortalCandidatoAuth() {
               <Button 
                 type="submit" 
                 disabled={loading || (tab === 'register' && !registroData.aceite_termos)} 
-                className={`w-full py-2.5 bg-[#F5F3FF] hover:bg-[#EDE9FE] text-[#1D1347] font-semibold rounded-lg transition-all shadow-lg text-sm ${(tab === 'register' && !registroData.aceite_termos) ? 'opacity-50 cursor-not-allowed hover:bg-[#F5F3FF]' : ''}`}
+                className={`w-full py-2.5 bg-[#FFF3E4] hover:bg-[#FFF3E4] text-[#483434] font-semibold rounded-lg transition-all shadow-lg text-sm ${(tab === 'register' && !registroData.aceite_termos) ? 'opacity-50 cursor-not-allowed hover:bg-[#FFF3E4]' : ''}`}
                 title={tab === 'register' && !registroData.aceite_termos ? "Marque a caixa de aceite dos termos para habilitar a criação da conta" : ""}
               >
                 {loading ? <><Loader2 className="mr-2 h-4 w-4 animate-spin" />Aguarde...</> : (tab === 'login' ? 'Entrar' : tab === 'register' ? 'Criar Conta' : 'Continuar')}
               </Button>
               {tab === 'register' && !registroData.aceite_termos && (
-                <p className="text-[11px] text-[#F5F3FF]/90 text-center font-medium mt-1">
+                <p className="text-[11px] text-[#FFF3E4]/90 text-center font-medium mt-1">
                   * É obrigatório aceitar os Termos e Aviso de Privacidade para criar sua conta.
                 </p>
               )}
             </form>
 
-            <div className="text-center pt-4 border-t border-[#F5F3FF]/20">
-              <p className="text-xs text-[#F5F3FF]/70">
+            <div className="text-center pt-4 border-t border-[#FFF3E4]/20">
+              <p className="text-xs text-[#FFF3E4]/70">
                 {tab === 'login' ? 'Não tem uma conta?' : tab === 'register' ? 'Já tem uma conta?' : 'Lembrou a senha?'}{' '}
                 <button
                   onClick={() => {setTab(tab === 'login' ? 'register' : 'login'); setError(''); setSuccessMessage('');}}
-                  className="text-[#B4FD10] hover:text-[#CCFF00] font-semibold"
+                  className="text-[#EED6C4] hover:text-[#FFF3E4] font-semibold"
                 >
                   {tab === 'login' ? 'Criar Conta' : 'Voltar para o Login'}
                 </button>
@@ -569,7 +569,7 @@ export default function PortalCandidatoAuth() {
         </div>
       </div>
 
-      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-[#1D1347] via-[#2A1869] to-[#130A33] relative overflow-hidden items-center justify-center">
+      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-[#483434] via-[#483434] to-[#483434] relative overflow-hidden items-center justify-center">
         <div className="relative z-10">
           <img
             src="/logo-white.png"
@@ -713,7 +713,7 @@ export default function PortalCandidatoAuth() {
                     />
                   </div>
                   <div className="flex justify-end">
-                    <button type="button" onClick={() => setTab('forgot-email')} className="text-sm text-[#1D1347] hover:text-[#130A33] font-medium">Esqueci minha senha</button>
+                    <button type="button" onClick={() => setTab('forgot-email')} className="text-sm text-[#483434] hover:text-[#483434] font-medium">Esqueci minha senha</button>
                   </div>
                 </>
               )}
@@ -863,7 +863,7 @@ export default function PortalCandidatoAuth() {
               <Button 
                 type="submit" 
                 disabled={loading || (tab === 'register' && !registroData.aceite_termos)} 
-                className={`w-full py-4 text-lg bg-gradient-to-r from-[#1D1347] to-[#7D4FD5] hover:from-[#2B1B6D] hover:to-[#9333EA] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg ${(tab === 'register' && !registroData.aceite_termos) ? 'opacity-50 cursor-not-allowed hover:from-[#1D1347] hover:to-[#7D4FD5]' : ''}`}
+                className={`w-full py-4 text-lg bg-gradient-to-r from-[#483434] to-[#6B4F4F] hover:from-[#483434] hover:to-[#6B4F4F] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg ${(tab === 'register' && !registroData.aceite_termos) ? 'opacity-50 cursor-not-allowed hover:from-[#483434] hover:to-[#6B4F4F]' : ''}`}
                 title={tab === 'register' && !registroData.aceite_termos ? "Marque a caixa de aceite dos termos para habilitar a criação da conta" : ""}
               >
                 {loading ? <><Loader2 className="mr-2 h-5 w-5 animate-spin" />Aguarde...</> : (tab === 'login' ? 'Entrar' : tab === 'register' ? 'Criar Conta' : 'Continuar')}
@@ -876,7 +876,7 @@ export default function PortalCandidatoAuth() {
 
               <div className="flex items-center justify-between text-sm">
                 <p>{tab === 'login' ? 'Ainda não tem conta?' : tab === 'register' ? 'Já tem conta?' : 'Lembrou a senha?'}</p>
-                <button type="button" onClick={() => {setTab(tab === 'login' ? 'register' : 'login'); setError(''); setSuccessMessage('');}} className="text-[#1D1347] hover:text-[#130A33] font-medium">
+                <button type="button" onClick={() => {setTab(tab === 'login' ? 'register' : 'login'); setError(''); setSuccessMessage('');}} className="text-[#483434] hover:text-[#483434] font-medium">
                   {tab === 'login' ? 'Criar Conta' : 'Voltar para o Login'}
                 </button>
               </div>

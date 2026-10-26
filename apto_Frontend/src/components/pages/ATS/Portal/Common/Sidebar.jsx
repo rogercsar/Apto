@@ -19,7 +19,7 @@ function Sidebar({ isOpen, currentPage, onPageChange, onSidebarToggle, candidato
         isOpen ? 'translate-x-0' : '-translate-x-full'
       } fixed lg:relative lg:translate-x-0 z-50 w-64 h-screen bg-card border-r transition-transform duration-300 flex flex-col overflow-y-auto`}>
         
-        <div className="px-4 py-4 lg:px-5 lg:py-5 border-b flex flex-col items-center text-center gap-2 bg-gradient-to-br from-[#1D1347] to-[#130A33] text-white">
+        <div className="px-4 py-4 lg:px-5 lg:py-5 border-b flex flex-col items-center text-center gap-2 bg-gradient-to-br from-[#483434] to-[#483434] text-white">
           <img src="/logo-white.png" alt="Apto" className="w-40 h-40 lg:w-40 lg:h-40 object-contain" />
           <div className="w-full">
             <p className="text-sm font-bold truncate">{candidato?.nome || 'Portal do Candidato'}</p>
@@ -42,7 +42,7 @@ function Sidebar({ isOpen, currentPage, onPageChange, onSidebarToggle, candidato
                 }}
                 className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200 ${
                   isActive
-                    ? 'bg-[#1D1347] text-white shadow-lg shadow-[#1D1347]/20 translate-x-1'
+                    ? 'bg-[#483434] text-white shadow-lg shadow-[#483434]/20 translate-x-1'
                     : 'text-slate-600 hover:bg-slate-100 hover:text-slate-800'
                 }`}
               >

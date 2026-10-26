@@ -291,7 +291,7 @@ export default function Usuarios() {
             resetForm()
             setShowForm(true)
           }}
-          className="h-10 px-4 bg-[#1D1347] text-white rounded-lg hover:bg-[#130A33] flex items-center gap-2 font-medium"
+          className="h-10 px-4 bg-[#483434] text-white rounded-lg hover:bg-[#483434] flex items-center gap-2 font-medium"
         >
           <Plus className="w-5 h-5" />
           Novo Usuário
@@ -410,7 +410,7 @@ export default function Usuarios() {
               <div className="rounded-2xl border-2 border-slate-200 bg-slate-50/50 p-4 space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-lg bg-[#1D1347]/10 flex items-center justify-center text-[#1D1347]">
+                    <div className="w-8 h-8 rounded-lg bg-[#483434]/10 flex items-center justify-center text-[#483434]">
                       <Building2 className="w-4 h-4" />
                     </div>
                     <div>
@@ -419,7 +419,7 @@ export default function Usuarios() {
                     </div>
                   </div>
 
-                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#1D1347]/10 text-[#1D1347]">
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#483434]/10 text-[#483434]">
                     {empresaIdsSelecionadas.length} de {empresasDisponiveis.length} marcada(s)
                   </span>
                 </div>
@@ -443,7 +443,7 @@ export default function Usuarios() {
                   <div className="flex items-center gap-2">
                     <button
                       type="button"
-                      className="text-xs font-semibold text-[#1D1347] hover:underline"
+                      className="text-xs font-semibold text-[#483434] hover:underline"
                       onClick={() => {
                         const idsFiltrados = empresasFiltradas.map((e) => Number(e.id))
                         setEmpresaIdsSelecionadas((prev) => Array.from(new Set([...prev, ...idsFiltrados])))
@@ -465,7 +465,7 @@ export default function Usuarios() {
                 <div className="max-h-56 overflow-y-auto space-y-2 pr-1">
                   {loadingAcessosUsuario ? (
                     <div className="p-4 text-center text-xs text-slate-400 flex items-center justify-center gap-2">
-                      <Loader2 className="w-4 h-4 animate-spin text-[#1D1347]" /> Carregando empresas do usuário...
+                      <Loader2 className="w-4 h-4 animate-spin text-[#483434]" /> Carregando empresas do usuário...
                     </div>
                   ) : empresasFiltradas.length === 0 ? (
                     <div className="p-4 text-center text-xs text-slate-400">
@@ -482,7 +482,7 @@ export default function Usuarios() {
                           onClick={() => toggleEmpresaSelecionada(empresaId)}
                           className={`flex items-center justify-between p-3 rounded-xl border-2 transition-all cursor-pointer select-none ${
                             isChecked
-                              ? 'bg-[#1D1347]/10 border-[#1D1347] text-slate-900 shadow-xs'
+                              ? 'bg-[#483434]/10 border-[#483434] text-slate-900 shadow-xs'
                               : 'bg-white border-slate-200 hover:border-slate-300 text-slate-700 hover:bg-slate-50'
                           }`}
                         >
@@ -490,8 +490,8 @@ export default function Usuarios() {
                             <div
                               className={`w-6 h-6 rounded-lg flex items-center justify-center transition-all ${
                                 isChecked
-                                  ? 'bg-[#1D1347] text-white shadow-xs'
-                                  : 'border-2 border-slate-400 bg-white hover:border-[#1D1347]'
+                                  ? 'bg-[#483434] text-white shadow-xs'
+                                  : 'border-2 border-slate-400 bg-white hover:border-[#483434]'
                               }`}
                             >
                               {isChecked ? (
@@ -522,7 +522,7 @@ export default function Usuarios() {
                               </span>
                             )}
                             {isChecked && (
-                              <CheckCircle2 className="w-5 h-5 text-[#1D1347]" />
+                              <CheckCircle2 className="w-5 h-5 text-[#483434]" />
                             )}
                           </div>
                         </div>
@@ -574,7 +574,7 @@ export default function Usuarios() {
                 <button
                   type="submit"
                   disabled={isSubmitting || loadingAcessosUsuario}
-                  className="flex-1 h-11 rounded-xl bg-[#1D1347] text-white hover:bg-[#130A33] font-bold disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-md shadow-[#1D1347]/20"
+                  className="flex-1 h-11 rounded-xl bg-[#483434] text-white hover:bg-[#483434] font-bold disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-md shadow-[#483434]/20"
                 >
                   {isSubmitting && <Loader2 className="w-4 h-4 animate-spin" />}
                   {isSubmitting ? 'Salvando...' : editingId ? 'Salvar Alterações' : 'Criar Usuário'}
@@ -626,7 +626,7 @@ export default function Usuarios() {
                       <div className="flex items-center gap-2">
                         <button
                           onClick={() => handleEdit(usuario)}
-                          className="p-2 text-[#1D1347] hover:bg-green-50 rounded transition-colors"
+                          className="p-2 text-[#483434] hover:bg-green-50 rounded transition-colors"
                           title="Editar"
                         >
                           <Edit className="w-4 h-4" />

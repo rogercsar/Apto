@@ -131,7 +131,7 @@ export default function TesteDISCDashboard() {
             <ArrowLeft className="w-5 h-5" />
           </Button>
           <div className="flex items-center gap-4">
-            <div className="w-14 h-14 bg-[#1D1347] rounded-2xl flex items-center justify-center text-white shadow-lg shadow-[#1D1347]/20">
+            <div className="w-14 h-14 bg-[#483434] rounded-2xl flex items-center justify-center text-white shadow-lg shadow-[#483434]/20">
               <User className="w-7 h-7" />
             </div>
             <div>
@@ -155,22 +155,22 @@ export default function TesteDISCDashboard() {
         {/* TabsList com Scroll Lateral em Mobile */}
         <div className="w-full overflow-x-auto pb-2 scrollbar-hide">
           <TabsList className="bg-white border p-1 h-12 rounded-xl mb-4 shadow-sm w-max md:w-full flex justify-start md:justify-center min-w-full">
-            <TabsTrigger value="apuracao" className="rounded-lg font-bold data-[state=active]:bg-[#1D1347] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
+            <TabsTrigger value="apuracao" className="rounded-lg font-bold data-[state=active]:bg-[#483434] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
               Apuração & GAP
             </TabsTrigger>
-            <TabsTrigger value="scores" className="rounded-lg font-bold data-[state=active]:bg-[#1D1347] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
+            <TabsTrigger value="scores" className="rounded-lg font-bold data-[state=active]:bg-[#483434] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
               Scores Brutos
             </TabsTrigger>
-            <TabsTrigger value="adjetivos" className="rounded-lg font-bold data-[state=active]:bg-[#1D1347] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
+            <TabsTrigger value="adjetivos" className="rounded-lg font-bold data-[state=active]:bg-[#483434] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
               Raio-X Adjetivos
             </TabsTrigger>
-            <TabsTrigger value="sintese" className="rounded-lg font-bold data-[state=active]:bg-[#1D1347] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
+            <TabsTrigger value="sintese" className="rounded-lg font-bold data-[state=active]:bg-[#483434] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
               Síntese de Perfil
             </TabsTrigger>
-            <TabsTrigger value="graficos" className="rounded-lg font-bold data-[state=active]:bg-[#1D1347] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
+            <TabsTrigger value="graficos" className="rounded-lg font-bold data-[state=active]:bg-[#483434] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
               Visualização Gráfica
             </TabsTrigger>
-            <TabsTrigger value="respostas" className="rounded-lg font-bold data-[state=active]:bg-[#1D1347] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
+            <TabsTrigger value="respostas" className="rounded-lg font-bold data-[state=active]:bg-[#483434] data-[state=active]:text-white whitespace-nowrap px-4 text-xs md:text-sm">
               Respostas do Formulário
             </TabsTrigger>
           </TabsList>

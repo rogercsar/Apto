@@ -298,7 +298,7 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
           <div className="p-4 border-b">
             <Button 
               onClick={() => handleCriarConversaChat('Nova conversa')}
-              className="w-full flex items-center justify-center gap-1.5 bg-[#1D1347] hover:bg-[#25155A] text-white h-9 text-xs font-semibold shadow-sm"
+              className="w-full flex items-center justify-center gap-1.5 bg-[#483434] hover:bg-[#3A2828] text-white h-9 text-xs font-semibold shadow-sm"
             >
               <Plus className="w-3.5 h-3.5" />
               Nova Conversa
@@ -308,7 +308,7 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
           <div className="flex-1 overflow-y-auto p-2 space-y-1">
             {loadingConversas ? (
               <div className="flex items-center justify-center py-10 text-[11px] text-muted-foreground font-medium">
-                <Loader2 className="w-3.5 h-3.5 mr-1.5 animate-spin text-[#1D1347]" />
+                <Loader2 className="w-3.5 h-3.5 mr-1.5 animate-spin text-[#483434]" />
                 Carregando conversas...
               </div>
             ) : conversas.length === 0 ? (
@@ -325,7 +325,7 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
                     onClick={() => setSelectedConversaId(conversa.id)}
                     className={`group flex items-center justify-between p-2.5 rounded-lg cursor-pointer transition-all duration-150 ${
                       isSelected 
-                        ? 'bg-[#1D1347] text-white shadow-sm font-semibold' 
+                        ? 'bg-[#483434] text-white shadow-sm font-semibold' 
                         : 'hover:bg-slate-200/50 text-slate-700'
                     }`}
                   >
@@ -353,8 +353,8 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
           {!selectedConversaId ? (
             /* Welcome State */
             <div className="flex-1 flex flex-col items-center justify-center p-8 text-center max-w-xl mx-auto overflow-y-auto">
-              <div className="w-14 h-14 rounded-2xl bg-[#1D1347]/10 flex items-center justify-center mb-5 animate-pulse">
-                <Sparkles className="w-7 h-7 text-[#1D1347]" />
+              <div className="w-14 h-14 rounded-2xl bg-[#483434]/10 flex items-center justify-center mb-5 animate-pulse">
+                <Sparkles className="w-7 h-7 text-[#483434]" />
               </div>
               <h2 className="text-xl font-bold text-slate-800 tracking-tight">Copiloto IA Especialista</h2>
               <p className="text-slate-500 mt-1.5 text-xs leading-relaxed">
@@ -380,9 +380,9 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
                           toast({ title: 'Erro ao iniciar conversa' })
                         }
                       }}
-                      className="p-2.5 text-left rounded-xl border bg-white hover:border-[#1D1347] hover:bg-[#1D1347]/5 text-slate-700 text-xs font-semibold shadow-sm transition-all duration-200 flex items-center gap-2"
+                      className="p-2.5 text-left rounded-xl border bg-white hover:border-[#483434] hover:bg-[#483434]/5 text-slate-700 text-xs font-semibold shadow-sm transition-all duration-200 flex items-center gap-2"
                     >
-                      <HelpCircle className="w-3.5 h-3.5 text-[#1D1347] shrink-0" />
+                      <HelpCircle className="w-3.5 h-3.5 text-[#483434] shrink-0" />
                       {sug}
                     </button>
                   ))}
@@ -395,8 +395,8 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
               {/* Header */}
               <div className="p-3.5 border-b bg-white flex items-center justify-between shadow-sm flex-shrink-0">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-8 h-8 rounded-lg bg-[#1D1347]/10 flex items-center justify-center">
-                    <Brain className="w-4.5 h-4.5 text-[#1D1347]" />
+                  <div className="w-8 h-8 rounded-lg bg-[#483434]/10 flex items-center justify-center">
+                    <Brain className="w-4.5 h-4.5 text-[#483434]" />
                   </div>
                   <div>
                     <h3 className="font-bold text-xs text-slate-800">
@@ -413,7 +413,7 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
               <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-slate-50/30 custom-scrollbar">
                 {loadingMensagens ? (
                   <div className="flex flex-col items-center justify-center py-20 gap-1.5">
-                    <Loader2 className="w-6 h-6 animate-spin text-[#1D1347]" />
+                    <Loader2 className="w-6 h-6 animate-spin text-[#483434]" />
                     <p className="text-xs text-muted-foreground font-semibold">Carregando histórico...</p>
                   </div>
                 ) : mensagens.length === 0 ? (
@@ -429,7 +429,7 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
                         className={`flex gap-3 items-start ${isUser ? 'justify-end' : 'justify-start'}`}
                       >
                         {!isUser && (
-                          <div className="w-7 h-7 rounded-full bg-[#1D1347] text-white flex items-center justify-center font-bold text-[10px] shrink-0 shadow-sm">
+                          <div className="w-7 h-7 rounded-full bg-[#483434] text-white flex items-center justify-center font-bold text-[10px] shrink-0 shadow-sm">
                             <Bot className="w-3.5 h-3.5" />
                           </div>
                         )}
@@ -461,7 +461,7 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
 
                           <div className={`p-3 rounded-xl shadow-xs text-xs leading-relaxed ${
                             isUser 
-                              ? 'bg-[#1D1347] text-white rounded-tr-none whitespace-pre-wrap' 
+                              ? 'bg-[#483434] text-white rounded-tr-none whitespace-pre-wrap' 
                               : 'bg-white text-slate-800 border rounded-tl-none'
                           }`}>
                             {isUser ? msg.content : parseMarkdown(msg.content)}
@@ -479,12 +479,12 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
                 )}
                 {sendingChatMessage && (
                   <div className="flex gap-3 items-start justify-start">
-                    <div className="w-7 h-7 rounded-full bg-[#1D1347] text-white flex items-center justify-center shrink-0 shadow-sm">
+                    <div className="w-7 h-7 rounded-full bg-[#483434] text-white flex items-center justify-center shrink-0 shadow-sm">
                       <Bot className="w-3.5 h-3.5" />
                     </div>
                     <div className="flex flex-col gap-1.5 max-w-[70%] items-start">
                       <div className="flex items-center gap-1.5 p-2.5 bg-white border rounded-xl rounded-tl-none text-[11px] font-semibold text-slate-600 shadow-xs animate-pulse">
-                        <Loader2 className="w-3.5 h-3.5 animate-spin text-[#1D1347]" />
+                        <Loader2 className="w-3.5 h-3.5 animate-spin text-[#483434]" />
                         IA está analisando os dados e raciocinando...
                       </div>
                     </div>
@@ -513,13 +513,13 @@ export default function CopilotoVagaModal({ isOpen, onOpenChange, vagaId, vagaTi
                     }}
                     disabled={sendingChatMessage}
                     placeholder="Pergunte sobre candidatos, compare perfis, ranqueie colunas (Shift+Enter para nova linha)..."
-                    className="flex-1 px-4 py-3 rounded-xl border border-slate-200 outline-none focus:border-[#1D1347] text-sm bg-slate-50 focus:bg-white transition-all disabled:opacity-50 resize-none min-h-[50px] max-h-[120px] custom-scrollbar"
+                    className="flex-1 px-4 py-3 rounded-xl border border-slate-200 outline-none focus:border-[#483434] text-sm bg-slate-50 focus:bg-white transition-all disabled:opacity-50 resize-none min-h-[50px] max-h-[120px] custom-scrollbar"
                     rows={1}
                   />
                   <Button 
                     type="submit" 
                     disabled={sendingChatMessage || !chatInputValue.trim()}
-                    className="px-4 bg-[#1D1347] hover:bg-[#25155A] text-white rounded-xl flex items-center justify-center shrink-0 h-[50px] w-[50px]"
+                    className="px-4 bg-[#483434] hover:bg-[#3A2828] text-white rounded-xl flex items-center justify-center shrink-0 h-[50px] w-[50px]"
                   >
                     <Send className="w-4 h-4" />
                   </Button>

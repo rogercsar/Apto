@@ -56,7 +56,7 @@ const STATUS_COLORS = {
 }
 
 const AVATAR_COLORS = [
-  'bg-[#1D1347]', 'bg-[#25155A]', 'bg-[#B4FD10]',
+  'bg-[#483434]', 'bg-[#3A2828]', 'bg-[#EED6C4]',
   'bg-indigo-500', 'bg-violet-500', 'bg-teal-600',
 ]
 

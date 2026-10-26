@@ -851,10 +851,10 @@ export default function CandidatoDetalhes() {
           <title>Relatório de Processo Jurídico - ${p.numero || 'Sem Número'}</title>
           <style>
             body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.5; color: #333; padding: 40px; max-width: 900px; margin: auto; }
-            .header { text-align: center; border-bottom: 2px solid #1D1347; padding-bottom: 20px; margin-bottom: 30px; }
-            .header h1 { color: #1D1347; margin: 0; font-size: 24px; }
+            .header { text-align: center; border-bottom: 2px solid #483434; padding-bottom: 20px; margin-bottom: 30px; }
+            .header h1 { color: #483434; margin: 0; font-size: 24px; }
             .section { margin-bottom: 25px; }
-            .section-title { background: #f4f4f4; padding: 8px 12px; font-weight: bold; font-size: 14px; text-transform: uppercase; border-left: 4px solid #1D1347; margin-bottom: 15px; }
+            .section-title { background: #f4f4f4; padding: 8px 12px; font-weight: bold; font-size: 14px; text-transform: uppercase; border-left: 4px solid #483434; margin-bottom: 15px; }
             .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
             .item { margin-bottom: 10px; }
             .label { font-size: 11px; color: #777; text-transform: uppercase; font-weight: bold; display: block; }
@@ -1062,9 +1062,9 @@ export default function CandidatoDetalhes() {
           <title>Dossiê do Candidato - ${candidato?.nome}</title>
           <style>
             body { font-family: sans-serif; line-height: 1.4; color: #333; padding: 25px; }
-            .h1 { color: #1D1347; border-bottom: 2px solid #1D1347; margin-bottom: 20px; }
+            .h1 { color: #483434; border-bottom: 2px solid #483434; margin-bottom: 20px; }
             .section { margin-bottom: 20px; break-inside: auto; page-break-inside: auto; }
-            .section-title { background: #f0f0f0; padding: 5px 10px; font-weight: bold; margin-bottom: 10px; border-left: 4px solid #1D1347; break-after: avoid; page-break-after: avoid; }
+            .section-title { background: #f0f0f0; padding: 5px 10px; font-weight: bold; margin-bottom: 10px; border-left: 4px solid #483434; break-after: avoid; page-break-after: avoid; }
             .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
             .label { font-weight: bold; font-size: 11px; color: #666; }
             .value { font-size: 13px; }
@@ -1299,7 +1299,7 @@ export default function CandidatoDetalhes() {
               padding: 20px 25px;
             }
             .header {
-              border-bottom: 2px solid #1D1347;
+              border-bottom: 2px solid #483434;
               padding-bottom: 16px;
               margin-bottom: 20px;
               break-inside: avoid;
@@ -1347,8 +1347,8 @@ export default function CandidatoDetalhes() {
             .section-title {
               font-size: 14px;
               font-weight: bold;
-              color: #1D1347;
-              border-bottom: 1.5px solid #1D1347;
+              color: #483434;
+              border-bottom: 1.5px solid #483434;
               padding-bottom: 4px;
               margin-bottom: 12px;
               text-transform: uppercase;
@@ -1517,7 +1517,7 @@ export default function CandidatoDetalhes() {
           <title>Relatório Consolidado de Processos - ${candidato?.nome}</title>
           <style>
             body { font-family: sans-serif; padding: 30px; }
-            h1 { color: #1D1347; border-bottom: 2px solid #1D1347; }
+            h1 { color: #483434; border-bottom: 2px solid #483434; }
             .process-block { margin-bottom: 30px; border: 1px solid #eee; padding: 15px; break-inside: avoid; }
             .proc-title { font-weight: bold; font-size: 16px; margin-bottom: 10px; color: #333; }
             .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; font-size: 12px; }
@@ -1598,7 +1598,7 @@ export default function CandidatoDetalhes() {
         <div className="flex items-center gap-3">
           {!editando && !isNovo && (
             <>
-              <Button size="sm" onClick={imprimirCurriculo} className="gap-2 bg-[#1D1347] hover:bg-[#25155A] text-white">
+              <Button size="sm" onClick={imprimirCurriculo} className="gap-2 bg-[#483434] hover:bg-[#3A2828] text-white">
                 <FileText className="w-4 h-4" /> Gerar Currículo
               </Button>
               <Button size="sm" variant="outline" onClick={imprimirPerfil} className="gap-2">
@@ -1873,19 +1873,19 @@ export default function CandidatoDetalhes() {
                       <div>
                         <h3 className="text-sm font-bold mb-3 uppercase tracking-wider text-slate-400">Teste Comportamental</h3>
                         {hasTesteConcluido ? (
-                          <div className="bg-[#F5F3FF]/30 border border-[#1D1347]/20 rounded-lg p-4 flex items-center justify-between">
+                          <div className="bg-[#FFF3E4]/30 border border-[#483434]/20 rounded-lg p-4 flex items-center justify-between">
                             <div className="flex items-center gap-3">
-                              <div className="w-10 h-10 bg-[#1D1347] rounded-full flex items-center justify-center text-white">
+                              <div className="w-10 h-10 bg-[#483434] rounded-full flex items-center justify-center text-white">
                                 <ClipboardCheck className="w-5 h-5" />
                               </div>
                               <div>
-                                <p className="font-bold text-[#130A33]">Teste Concluído</p>
-                                <p className="text-xs text-[#1D1347]">O candidato finalizou a avaliação DISC</p>
+                                <p className="font-bold text-[#483434]">Teste Concluído</p>
+                                <p className="text-xs text-[#483434]">O candidato finalizou a avaliação DISC</p>
                               </div>
                             </div>
                             <Button 
                               onClick={() => navigate(`/ats/candidatos/${candidato.id}/disc`)}
-                              className="bg-[#1D1347] hover:bg-[#130A33] text-white gap-2"
+                              className="bg-[#483434] hover:bg-[#483434] text-white gap-2"
                             >
                               <BarChart3 className="w-4 h-4" />
                               Ver Dashboard DISC
@@ -1949,7 +1949,7 @@ export default function CandidatoDetalhes() {
                                 </a>
                               )}
                               {candidato?.curriculo_url && (
-                                <a href={candidato.curriculo_url} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-2 sm:px-3 py-2 bg-[#1D1347] text-white rounded-lg hover:bg-[#25155A] transition-colors font-bold shadow-sm text-sm">
+                                <a href={candidato.curriculo_url} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-2 sm:px-3 py-2 bg-[#483434] text-white rounded-lg hover:bg-[#3A2828] transition-colors font-bold shadow-sm text-sm">
                                   <FileText className="w-4 h-4" /> <span className="hidden sm:inline">Currículo</span><span className="sm:hidden">CV</span>
                                 </a>
                               )}
@@ -1968,7 +1968,7 @@ export default function CandidatoDetalhes() {
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
-                    <Briefcase className="w-5 h-5 text-[#1D1347]" />
+                    <Briefcase className="w-5 h-5 text-[#483434]" />
                     Experiência Profissional
                   </CardTitle>
                 </CardHeader>
@@ -1988,7 +1988,7 @@ export default function CandidatoDetalhes() {
                         <Textarea value={novaExperiencia.descricao} onChange={e => setNovaExperiencia({ ...novaExperiencia, descricao: e.target.value })} rows={3} placeholder="Descrição das atividades..." />
                       </div>
                       <div className="flex gap-2 flex-wrap">
-                        <Button size="sm" onClick={adicionarExperiencia} className="bg-[#1D1347] hover:bg-[#25155A] flex-1 sm:flex-none min-w-fit">
+                        <Button size="sm" onClick={adicionarExperiencia} className="bg-[#483434] hover:bg-[#3A2828] flex-1 sm:flex-none min-w-fit">
                           Adicionar
                         </Button>
                       </div>
@@ -2016,7 +2016,7 @@ export default function CandidatoDetalhes() {
                                 <Textarea value={novaExperiencia.descricao} onChange={e => setNovaExperiencia({ ...novaExperiencia, descricao: e.target.value })} rows={3} placeholder="Descrição das atividades..." />
                               </div>
                               <div className="flex gap-2 flex-wrap">
-                                <Button size="sm" onClick={adicionarExperiencia} className="bg-[#1D1347] hover:bg-[#25155A] flex-1 sm:flex-none min-w-fit">
+                                <Button size="sm" onClick={adicionarExperiencia} className="bg-[#483434] hover:bg-[#3A2828] flex-1 sm:flex-none min-w-fit">
                                   Atualizar
                                 </Button>
                                 <Button size="sm" variant="outline" onClick={() => {
@@ -2032,7 +2032,7 @@ export default function CandidatoDetalhes() {
                               <div className="flex justify-between items-start mb-2">
                                 <div className="flex-1">
                                   <h4 className="font-bold text-slate-800">{exp.cargo || 'Sem cargo'}</h4>
-                                  <p className="text-sm text-[#1D1347] font-semibold flex items-center gap-1.5 mt-1">
+                                  <p className="text-sm text-[#483434] font-semibold flex items-center gap-1.5 mt-1">
                                     <Building2 size={14} /> {exp.empresa || 'Sem empresa'}
                                   </p>
                                 </div>
@@ -2067,7 +2067,7 @@ export default function CandidatoDetalhes() {
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
-                    <GraduationCap className="w-5 h-5 text-[#1D1347]" />
+                    <GraduationCap className="w-5 h-5 text-[#483434]" />
                     Formação Acadêmica
                   </CardTitle>
                 </CardHeader>
@@ -2095,7 +2095,7 @@ export default function CandidatoDetalhes() {
                         </div>
                       </div>
                       <div className="flex gap-2 flex-wrap">
-                        <Button size="sm" onClick={adicionarEscolaridade} className="bg-[#1D1347] hover:bg-[#25155A] flex-1 sm:flex-none min-w-fit">
+                        <Button size="sm" onClick={adicionarEscolaridade} className="bg-[#483434] hover:bg-[#3A2828] flex-1 sm:flex-none min-w-fit">
                           Adicionar
                         </Button>
                       </div>
@@ -2131,7 +2131,7 @@ export default function CandidatoDetalhes() {
                                 </div>
                               </div>
                               <div className="flex gap-2 flex-wrap">
-                                <Button size="sm" onClick={adicionarEscolaridade} className="bg-[#1D1347] hover:bg-[#25155A] flex-1 sm:flex-none min-w-fit">
+                                <Button size="sm" onClick={adicionarEscolaridade} className="bg-[#483434] hover:bg-[#3A2828] flex-1 sm:flex-none min-w-fit">
                                   Atualizar
                                 </Button>
                                 <Button size="sm" variant="outline" onClick={() => {
@@ -2145,8 +2145,8 @@ export default function CandidatoDetalhes() {
                           ) : (
                             <>
                               <div className="flex gap-3 flex-1">
-                                <div className="w-10 h-10 rounded-full bg-[#1D1347]/10 flex items-center justify-center shrink-0">
-                                  <GraduationCap className="w-5 h-5 text-[#1D1347]" />
+                                <div className="w-10 h-10 rounded-full bg-[#483434]/10 flex items-center justify-center shrink-0">
+                                  <GraduationCap className="w-5 h-5 text-[#483434]" />
                                 </div>
                                 <div className="flex-1 min-w-0">
                                   <h4 className="font-bold text-slate-800 text-sm break-words">{esc.curso || 'Sem curso'}</h4>
@@ -2247,7 +2247,7 @@ export default function CandidatoDetalhes() {
                 <CardHeader className="flex flex-row items-center justify-between border-b pb-4">
                   <div>
                     <CardTitle className="flex items-center gap-2">
-                      <Scale className="w-5 h-5 text-[#1D1347]" />
+                      <Scale className="w-5 h-5 text-[#483434]" />
                       Processos Jurídicos e Documentais
                     </CardTitle>
                     <p className="text-xs text-muted-foreground mt-1">Gestão de antecedentes e documentação legal</p>
@@ -2272,7 +2272,7 @@ export default function CandidatoDetalhes() {
                     >
                       <FileText className="w-4 h-4" /> <span className="sm:inline">Importar XLS</span>
                     </Button>
-                    <Button size="sm" onClick={abrirNovoProcesso} className="bg-[#1D1347] hover:bg-[#25155A] gap-2 w-full sm:w-auto">
+                    <Button size="sm" onClick={abrirNovoProcesso} className="bg-[#483434] hover:bg-[#3A2828] gap-2 w-full sm:w-auto">
                       <Plus className="w-4 h-4" /> <span className="sm:inline">Novo Processo</span>
                     </Button>
                   </div>
@@ -2320,7 +2320,7 @@ export default function CandidatoDetalhes() {
                               </td>
                               <td className="px-3 py-2 text-right">
                                 <div className="flex items-center justify-end gap-0.5">
-                                  <Button size="icon" variant="ghost" title="Visualizar Detalhes" onClick={() => abrirVisualizarProcesso(p)} className="h-7 w-7 text-[#1D1347]">
+                                  <Button size="icon" variant="ghost" title="Visualizar Detalhes" onClick={() => abrirVisualizarProcesso(p)} className="h-7 w-7 text-[#483434]">
                                     <Eye className="w-3.5 h-3.5" />
                                   </Button>
                                   <Button size="icon" variant="ghost" title="Imprimir" onClick={() => imprimirProcesso(p)} className="h-7 w-7 text-slate-400">
@@ -2381,7 +2381,7 @@ export default function CandidatoDetalhes() {
                               ID: #{p.id}
                             </div>
                             <div className="flex gap-1">
-                              <Button size="sm" variant="outline" onClick={() => abrirVisualizarProcesso(p)} className="h-8 px-2 text-[#1D1347] border-[#1D1347]/20">
+                              <Button size="sm" variant="outline" onClick={() => abrirVisualizarProcesso(p)} className="h-8 px-2 text-[#483434] border-[#483434]/20">
                                 <Eye className="w-3.5 h-3.5 mr-1" /> Detalhes
                               </Button>
                               <Button size="icon" variant="ghost" onClick={() => abrirEditarProcesso(p)} className="h-8 w-8 text-blue-500">
@@ -2409,7 +2409,7 @@ export default function CandidatoDetalhes() {
                   <Card>
                     <CardHeader>
                       <CardTitle className="flex items-center gap-2">
-                        <Briefcase className="w-5 h-5 text-[#1D1347]" />
+                        <Briefcase className="w-5 h-5 text-[#483434]" />
                         Candidaturas ({candidato.candidaturas.length})
                       </CardTitle>
                     </CardHeader>
@@ -2420,7 +2420,7 @@ export default function CandidatoDetalhes() {
                             <div className="flex-1 min-w-0">
                               <Link
                                 to={`/ats/vagas/${c.vaga_id}`}
-                                className="font-medium text-sm text-[#1D1347] hover:underline truncate block"
+                                className="font-medium text-sm text-[#483434] hover:underline truncate block"
                               >
                                 {c.titulo || c.vaga_titulo || `Vaga #${c.vaga_id}`}
                               </Link>
@@ -2477,7 +2477,7 @@ export default function CandidatoDetalhes() {
                                   <span className="font-medium text-sm">{h.etapa_destino || '-'}</span>
                                 </div>
                                 {h.vaga_id && (
-                                  <Link to={`/ats/vagas/${h.vaga_id}`} className="text-xs text-[#1D1347] hover:underline">
+                                  <Link to={`/ats/vagas/${h.vaga_id}`} className="text-xs text-[#483434] hover:underline">
                                     {h.vaga_titulo || `Vaga #${h.vaga_id}`}
                                   </Link>
                                 )}
@@ -2534,7 +2534,7 @@ export default function CandidatoDetalhes() {
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Vaga Atual</p>
                     <Link
                       to={`/ats/vagas/${candidato.vaga_id}`}
-                      className="font-medium text-sm flex items-center gap-1.5 text-[#1D1347] hover:underline"
+                      className="font-medium text-sm flex items-center gap-1.5 text-[#483434] hover:underline"
                     >
                       <Briefcase className="w-3.5 h-3.5" />
                       {candidato.vaga_titulo}
@@ -2634,7 +2634,7 @@ export default function CandidatoDetalhes() {
             <Button
               onClick={salvarEdicao}
               disabled={saving}
-              className="gap-2 bg-[#1D1347] hover:bg-[#130A33] text-white h-9"
+              className="gap-2 bg-[#483434] hover:bg-[#483434] text-white h-9"
             >
               <CheckCircle2 className="w-4 h-4" />
               {saving ? 'Salvando...' : 'Salvar'}
@@ -2649,7 +2649,7 @@ export default function CandidatoDetalhes() {
       <DialogContent className="sm:max-w-6xl max-h-[90vh] overflow-y-auto">
         <DialogHeader className="border-b pb-4 mb-2">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-[#1D1347]/10 flex items-center justify-center text-[#1D1347]">
+            <div className="w-10 h-10 rounded-full bg-[#483434]/10 flex items-center justify-center text-[#483434]">
               <Scale className="w-5 h-5" />
             </div>
             <div>
@@ -2663,32 +2663,32 @@ export default function CandidatoDetalhes() {
         
         <Tabs defaultValue="identificacao" className="w-full mt-2">
           <TabsList className="bg-slate-100/50 p-1 rounded-xl w-full grid grid-cols-3 md:grid-cols-6 h-auto gap-1 border border-slate-200/60 shadow-sm">
-            <TabsTrigger value="identificacao" className="data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
+            <TabsTrigger value="identificacao" className="data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
               <Fingerprint className="w-4 h-4" />
               <span className="hidden sm:inline">Identificação</span>
               <span className="sm:hidden">Iden.</span>
             </TabsTrigger>
-            <TabsTrigger value="orgao" className="data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
+            <TabsTrigger value="orgao" className="data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
               <Building2 className="w-4 h-4" />
               <span className="hidden sm:inline">Órgão/Local</span>
               <span className="sm:hidden">Local</span>
             </TabsTrigger>
-            <TabsTrigger value="assunto" className="data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
+            <TabsTrigger value="assunto" className="data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
               <Scale className="w-4 h-4" />
               <span className="hidden sm:inline">Assunto</span>
               <span className="sm:hidden">Assun.</span>
             </TabsTrigger>
-            <TabsTrigger value="datas" className="data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
+            <TabsTrigger value="datas" className="data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
               <Calendar className="w-4 h-4" />
               <span className="hidden sm:inline">Datas/Valores</span>
               <span className="sm:hidden">Datas</span>
             </TabsTrigger>
-            <TabsTrigger value="partes" className="data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
+            <TabsTrigger value="partes" className="data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
               <Users className="w-4 h-4" />
               <span className="hidden sm:inline">Partes/Adv.</span>
               <span className="sm:hidden">Partes</span>
             </TabsTrigger>
-            <TabsTrigger value="movimentacao" className="data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
+            <TabsTrigger value="movimentacao" className="data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-sm py-2.5 gap-2 rounded-lg transition-all">
               <Activity className="w-4 h-4" />
               <span className="hidden sm:inline">Movimentação</span>
               <span className="sm:hidden">Movim.</span>
@@ -2814,7 +2814,7 @@ export default function CandidatoDetalhes() {
           <Button variant="outline" onClick={() => setProcessoDialogOpen(false)} className="px-6">
             Cancelar
           </Button>
-          <Button onClick={salvarProcesso} className="bg-[#1D1347] hover:bg-[#25155A] gap-2 px-8 shadow-md">
+          <Button onClick={salvarProcesso} className="bg-[#483434] hover:bg-[#3A2828] gap-2 px-8 shadow-md">
             <FileCheck className="w-4 h-4" />
             {processoEditando ? 'Atualizar Processo' : 'Salvar Novo Processo'}
           </Button>
@@ -2825,7 +2825,7 @@ export default function CandidatoDetalhes() {
         <DialogContent className="sm:max-w-6xl max-h-[90vh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2 text-xl">
-              <Scale className="w-6 h-6 text-[#1D1347]" />
+              <Scale className="w-6 h-6 text-[#483434]" />
               Detalhes do Processo Jurídico
             </DialogTitle>
           </DialogHeader>

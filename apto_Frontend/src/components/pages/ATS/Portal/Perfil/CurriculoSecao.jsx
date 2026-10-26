@@ -16,7 +16,7 @@ export function CurriculoSecao({ candidato, salvando, onSalvar }) {
     <Card className="border-slate-200 shadow-sm">
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
-          <FileCheck className="w-5 h-5 text-[#1D1347]" />
+          <FileCheck className="w-5 h-5 text-[#483434]" />
           Currículo / Link Profissional
         </CardTitle>
       </CardHeader>
@@ -34,7 +34,7 @@ export function CurriculoSecao({ candidato, salvando, onSalvar }) {
               />
             </div>
           </div>
-          <Button type="submit" className="md:mt-7 bg-[#1D1347] hover:bg-[#25155A]" disabled={salvando}>
+          <Button type="submit" className="md:mt-7 bg-[#483434] hover:bg-[#3A2828]" disabled={salvando}>
             {salvando ? 'Salvando...' : 'Atualizar Link'}
           </Button>
         </form>
@@ -42,7 +42,7 @@ export function CurriculoSecao({ candidato, salvando, onSalvar }) {
         {candidato?.curriculo_url && (
           <div className="mt-4 p-4 bg-slate-50 rounded-xl flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center text-[#1D1347]">
+              <div className="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center text-[#483434]">
                 <Download className="w-5 h-5" />
               </div>
               <div>
@@ -54,7 +54,7 @@ export function CurriculoSecao({ candidato, salvando, onSalvar }) {
               href={candidato.curriculo_url} 
               target="_blank" 
               rel="noreferrer" 
-              className="text-xs font-bold text-[#1D1347] hover:underline flex items-center gap-1"
+              className="text-xs font-bold text-[#483434] hover:underline flex items-center gap-1"
             >
               Visualizar <ExternalLink size={12} />
             </a>

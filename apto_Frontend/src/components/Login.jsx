@@ -44,7 +44,7 @@ export default function Login() {
   return (
     <div className="min-h-screen flex overflow-hidden bg-white">
       {/* VERSÃO MOBILE - Cor sólida com logo */}
-      <div className="lg:hidden w-full bg-gradient-to-br from-[#1D1347] to-[#130A33] relative overflow-hidden flex flex-col min-h-screen">
+      <div className="lg:hidden w-full bg-gradient-to-br from-[#483434] to-[#483434] relative overflow-hidden flex flex-col min-h-screen">
         {/* Conteúdo Mobile */}
         <div className="relative z-10 flex flex-col justify-center h-full pt-8 pb-12 px-6">
           {/* Logo e Branding */}
@@ -61,8 +61,8 @@ export default function Login() {
           {/* Protocolo Mobile - Sem card branco */}
           <div className="w-full max-w-sm mx-auto space-y-5">
             <div className="text-center mb-5">
-              <h2 className="text-2xl font-bold text-[#F5F3FF] mb-0.5">Bem-vindo(a)</h2>
-              <p className="text-[#F5F3FF]/70 text-xs">Acesse sua conta</p>
+              <h2 className="text-2xl font-bold text-[#FFF3E4] mb-0.5">Bem-vindo(a)</h2>
+              <p className="text-[#FFF3E4]/70 text-xs">Acesse sua conta</p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-4">
@@ -80,7 +80,7 @@ export default function Login() {
               )}
 
               <div className="space-y-2">
-                <Label htmlFor="email" className="block text-xs font-semibold text-[#F5F3FF]">Email</Label>
+                <Label htmlFor="email" className="block text-xs font-semibold text-[#FFF3E4]">Email</Label>
                 <Input
                   id="email"
                   name="email"
@@ -89,12 +89,12 @@ export default function Login() {
                   onChange={handleChange}
                   required
                   placeholder="seu@email.com"
-                  className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] placeholder-slate-300 focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                  className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] placeholder-slate-300 focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                 />
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="senha" className="block text-xs font-semibold text-[#F5F3FF]">Senha</Label>
+                <Label htmlFor="senha" className="block text-xs font-semibold text-[#FFF3E4]">Senha</Label>
                 <Input
                   id="senha"
                   name="senha"
@@ -103,14 +103,14 @@ export default function Login() {
                   onChange={handleChange}
                   required
                   placeholder="Sua senha"
-                  className="w-full px-4 py-2.5 rounded-lg bg-[#F5F3FF]/10 border border-[#F5F3FF]/30 text-[#F5F3FF] placeholder-slate-300 focus:border-[#B4FD10] focus:ring-2 focus:ring-[#B4FD10]/20 transition-all text-sm"
+                  className="w-full px-4 py-2.5 rounded-lg bg-[#FFF3E4]/10 border border-[#FFF3E4]/30 text-[#FFF3E4] placeholder-slate-300 focus:border-[#EED6C4] focus:ring-2 focus:ring-[#EED6C4]/20 transition-all text-sm"
                 />
               </div>
 
               <Button
                 type="submit"
                 disabled={loading}
-                className="w-full py-2.5 bg-[#F5F3FF] hover:bg-[#EDE9FE] text-[#1D1347] font-semibold rounded-lg transition-all shadow-lg text-sm"
+                className="w-full py-2.5 bg-[#FFF3E4] hover:bg-[#FFF3E4] text-[#483434] font-semibold rounded-lg transition-all shadow-lg text-sm"
               >
                 {loading ? (
                   <>
@@ -124,16 +124,16 @@ export default function Login() {
 
               <div className="flex items-center justify-between text-xs">
                 <label className="flex items-center gap-2 cursor-pointer">
-                  <input type="checkbox" className="w-3.5 h-3.5 rounded border-[#F5F3FF]/30 bg-[#F5F3FF]/10" />
-                  <span className="text-[#F5F3FF]/80">Lembrar</span>
+                  <input type="checkbox" className="w-3.5 h-3.5 rounded border-[#FFF3E4]/30 bg-[#FFF3E4]/10" />
+                  <span className="text-[#FFF3E4]/80">Lembrar</span>
                 </label>
-                <a href="#" className="text-[#B4FD10] hover:text-[#CCFF00] font-medium">Recuperar</a>
+                <a href="#" className="text-[#EED6C4] hover:text-[#FFF3E4] font-medium">Recuperar</a>
               </div>
             </form>
 
-            <div className="text-center pt-4 border-t border-[#F5F3FF]/20">
-              <p className="text-xs text-[#F5F3FF]/70">
-                Não tem uma conta? <a href="#" className="text-[#B4FD10] hover:text-[#CCFF00] font-semibold">Contate admin</a>
+            <div className="text-center pt-4 border-t border-[#FFF3E4]/20">
+              <p className="text-xs text-[#FFF3E4]/70">
+                Não tem uma conta? <a href="#" className="text-[#EED6C4] hover:text-[#FFF3E4] font-semibold">Contate admin</a>
               </p>
             </div>
           </div>
@@ -141,7 +141,7 @@ export default function Login() {
       </div>
 
       {/* LADO ESQUERDO - Desktop com cor sólida e logo */}
-      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-[#1D1347] via-[#2A1869] to-[#130A33] relative overflow-hidden items-center justify-center">
+      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-[#483434] via-[#483434] to-[#483434] relative overflow-hidden items-center justify-center">
         {/* Conteúdo do lado esquerdo - Apenas o sol grande */}
         <div className="relative z-10">
           <img
@@ -186,7 +186,7 @@ export default function Login() {
                   onChange={handleChange}
                   required
                   placeholder="seu@email.com"
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#1D1347] focus:ring-2 focus:ring-[#1D1347]/10 transition-all"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#483434] focus:ring-2 focus:ring-[#483434]/10 transition-all"
                 />
               </div>
 
@@ -200,14 +200,14 @@ export default function Login() {
                   onChange={handleChange}
                   required
                   placeholder="Sua senha"
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#1D1347] focus:ring-2 focus:ring-[#1D1347]/10 transition-all"
+                  className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#483434] focus:ring-2 focus:ring-[#483434]/10 transition-all"
                 />
               </div>
 
               <Button
                 type="submit"
                 disabled={loading}
-                className="w-full py-3 bg-gradient-to-r from-[#1D1347] to-[#7D4FD5] hover:from-[#2B1B6D] hover:to-[#9333EA] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg"
+                className="w-full py-3 bg-gradient-to-r from-[#483434] to-[#6B4F4F] hover:from-[#483434] hover:to-[#6B4F4F] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg"
               >
                 {loading ? (
                   <>
@@ -224,7 +224,7 @@ export default function Login() {
                   <input type="checkbox" className="w-4 h-4 rounded border-gray-300" />
                   <span className="text-gray-600">Lembrar minha conta</span>
                 </label>
-                <a href="#" className="text-[#1D1347] hover:text-[#130A33] font-medium">Recuperar senha</a>
+                <a href="#" className="text-[#483434] hover:text-[#483434] font-medium">Recuperar senha</a>
               </div>
             </form>
           </div>
@@ -232,7 +232,7 @@ export default function Login() {
           <div className="mt-8 text-center">
             <p className="text-sm text-gray-600">
               Não tem uma conta?{' '}
-              <a href="#" className="text-[#1D1347] hover:text-[#130A33] font-semibold">Entre em contato com o administrador</a>
+              <a href="#" className="text-[#483434] hover:text-[#483434] font-semibold">Entre em contato com o administrador</a>
             </p>
           </div>
 

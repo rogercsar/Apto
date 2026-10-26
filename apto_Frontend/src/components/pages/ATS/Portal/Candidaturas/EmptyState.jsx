@@ -9,7 +9,7 @@ export function EmptyState({ message = 'Nenhuma candidatura encontrada' }) {
       </div>
       <h3 className="text-xl font-black text-slate-800 mb-2">Nada por aqui ainda</h3>
       <p className="text-slate-400 font-medium max-w-xs mx-auto leading-relaxed">{message}</p>
-      <Link to="/vagas" className="inline-flex items-center gap-2 mt-8 text-[#1D1347] font-black hover:underline group">
+      <Link to="/vagas" className="inline-flex items-center gap-2 mt-8 text-[#483434] font-black hover:underline group">
         Explorar novas oportunidades
         <ArrowLeft className="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform" />
       </Link>

@@ -19,9 +19,9 @@ export function CompetenciasSecao({ candidato }) {
         ) : (
           <div className="flex flex-wrap gap-2">
             {competencias.map((comp, index) => (
-              <Badge key={index} variant="secondary" className="px-4 py-2 rounded-xl text-sm font-bold bg-[#1D1347]/10 text-[#1D1347] border border-[#1D1347]/20">
+              <Badge key={index} variant="secondary" className="px-4 py-2 rounded-xl text-sm font-bold bg-[#483434]/10 text-[#483434] border border-[#483434]/20">
                 {comp.nome} 
-                <span className="ml-2 px-2 py-0.5 rounded-md bg-white/50 text-[#1D1347] text-[10px] uppercase tracking-wider">
+                <span className="ml-2 px-2 py-0.5 rounded-md bg-white/50 text-[#483434] text-[10px] uppercase tracking-wider">
                   {comp.nivel}
                 </span>
               </Badge>

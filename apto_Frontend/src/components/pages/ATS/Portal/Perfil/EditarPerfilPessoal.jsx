@@ -410,7 +410,7 @@ export function EditarPerfilPessoal({ candidato, salvando, onCancelar, onSalvar 
             <Button 
               type="submit" 
               disabled={salvando}
-              className="bg-[#1D1347] hover:bg-[#25155A] rounded-xl h-11 px-8 font-bold gap-2"
+              className="bg-[#483434] hover:bg-[#3A2828] rounded-xl h-11 px-8 font-bold gap-2"
             >
               <Save className="w-4 h-4" />
               {salvando ? 'Salvando...' : 'Salvar Alterações'}

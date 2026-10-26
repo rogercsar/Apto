@@ -143,7 +143,7 @@ const SERVICES = [
         title: 'Planejamento Estratégico',
         description: 'Estruturação do direcionamento estratégico da empresa, conectando propósito, metas, pessoas e processos para crescimento sustentável.',
         icon: Compass,
-        color: 'text-[#1D1347] bg-[#1D1347]/10 border-[#1D1347]/20'
+        color: 'text-[#483434] bg-[#483434]/10 border-[#483434]/20'
     },
     {
         id: 'recrutamento-selecao',
@@ -151,7 +151,7 @@ const SERVICES = [
         title: 'Recrutamento & Seleção',
         description: 'Processos de atração de talentos estruturados, com foco em aderência comportamental, técnica e cultural, garantindo contratações mais assertivas e sustentáveis.',
         icon: UserPlus,
-        color: 'text-[#B4FD10] bg-[#B4FD10]/10 border-[#B4FD10]/20'
+        color: 'text-[#EED6C4] bg-[#EED6C4]/10 border-[#EED6C4]/20'
     },
     {
         id: 'palestras-treinamentos',
@@ -183,7 +183,7 @@ const SERVICES = [
         title: 'Avaliação de Performance',
         description: 'Implantação de avaliação voltados à performance, desenvolvimento e meritocracia, alinhados às estratégias e metas do negócio.',
         icon: TrendingUp,
-        color: 'text-[#1D1347] bg-[#1D1347]/10 border-[#1D1347]/20'
+        color: 'text-[#483434] bg-[#483434]/10 border-[#483434]/20'
     },
     {
         id: 'portal-cursos',
@@ -199,7 +199,7 @@ const SERVICES = [
         title: 'Mentoria de Carreira',
         description: 'Apoiar líderes, profissionais e empresas no desenvolvimento de competências estratégicas, tomada de decisão e estruturação de práticas de gestão mais eficientes.',
         icon: Award,
-        color: 'text-[#B4FD10] bg-[#B4FD10]/10 border-[#B4FD10]/20'
+        color: 'text-[#EED6C4] bg-[#EED6C4]/10 border-[#EED6C4]/20'
     },
     {
         id: 'avaliacao-psicologica',
@@ -263,7 +263,7 @@ const SERVICES = [
         title: 'BPO para Recursos Humanos',
         description: 'Apoiar empresas na gestão estratégica de pessoas, oferecendo suporte especializado em processos de RH, desenvolvimento organizacional e estruturação de práticas.',
         icon: Briefcase,
-        color: 'text-[#1D1347] bg-[#1D1347]/10 border-[#1D1347]/20'
+        color: 'text-[#483434] bg-[#483434]/10 border-[#483434]/20'
     }
 ];
 
@@ -276,8 +276,8 @@ const FOUNDERS = [
         phoneClean: '5565999657930',
         initials: 'TR',
         photo: thayPhoto,
-        gradient: 'from-[#1D1347] via-[#4F6354] to-[#3B4D40]',
-        textColor: 'text-[#F5F3FF]',
+        gradient: 'from-[#483434] via-[#523A3A] to-[#3A2828]',
+        textColor: 'text-[#FFF3E4]',
         expertise: [
             'Conselheira Suplente da ABRH/MT',
             'Associada BPW',
@@ -297,8 +297,8 @@ const FOUNDERS = [
         phoneClean: '5565981168635',
         initials: 'EV',
         photo: elianePhoto,
-        gradient: 'from-[#B4FD10] via-[#B28D78] to-[#98715C]',
-        textColor: 'text-[#1D1347]',
+        gradient: 'from-[#EED6C4] via-[#D8BEAB] to-[#6B4F4F]',
+        textColor: 'text-[#483434]',
         expertise: [
             'Graduada em Ciências Contábeis',
             'Pós Graduada em Controladoria e Finanças',
@@ -324,7 +324,7 @@ const Navbar = () => {
     }, []);
 
     return (
-        <nav className="bg-[#1D1347] border-b border-[#2A1869] sticky top-0 z-50 h-16 md:h-20 flex items-center shadow-md backdrop-blur-md bg-opacity-95">
+        <nav className="bg-[#483434] border-b border-[#483434] sticky top-0 z-50 h-16 md:h-20 flex items-center shadow-md backdrop-blur-md bg-opacity-95">
             <div className="max-w-7xl w-full mx-auto px-4 flex justify-between items-center">
                 <div className="flex items-center gap-8">
                     <Link to="/para-empresas" onClick={() => window.scrollTo({top: 0, behavior: 'smooth'})} className="flex items-center gap-2">
@@ -338,9 +338,9 @@ const Navbar = () => {
                     </Link>
 
                     <ul className="hidden md:flex items-center gap-6 font-semibold text-white/85">
-                        <li><Link to="/vagas" className="hover:text-[#F5F3FF] transition duration-200">Todas as Vagas</Link></li>
-                        <li><Link to="/para-empresas" className="text-white border-b-2 border-[#B4FD10] pb-1 hover:text-[#F5F3FF] transition duration-200">Para Empresas</Link></li>
-                        <li><a href="#" className="hover:text-[#F5F3FF] transition duration-200">Blog</a></li>
+                        <li><Link to="/vagas" className="hover:text-[#FFF3E4] transition duration-200">Todas as Vagas</Link></li>
+                        <li><Link to="/para-empresas" className="text-white border-b-2 border-[#EED6C4] pb-1 hover:text-[#FFF3E4] transition duration-200">Para Empresas</Link></li>
+                        <li><a href="#" className="hover:text-[#FFF3E4] transition duration-200">Blog</a></li>
                     </ul>
                 </div>
 
@@ -349,7 +349,7 @@ const Navbar = () => {
                     {isLogged ? (
                         <Button
                             onClick={() => navigate('/portal-candidato')}
-                            className="bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-bold px-6 rounded-xl transition duration-300 flex items-center gap-2"
+                            className="bg-[#EED6C4] hover:bg-[#dfc5b2] text-[#483434] font-bold px-6 rounded-xl transition duration-300 flex items-center gap-2"
                         >
                             <UserCircle className="w-5 h-5" />
                             Acessar Perfil
@@ -357,7 +357,7 @@ const Navbar = () => {
                     ) : (
                         <>
                             <Button variant="ghost" onClick={() => navigate('/portal-candidato/login')} className="font-bold text-white hover:bg-white/10 hover:text-white transition">Entrar</Button>
-                            <Button onClick={() => navigate('/portal-candidato/registro')} className="bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-bold px-6 rounded-xl transition duration-300 transform active:scale-95 shadow-md">Cadastre-se</Button>
+                            <Button onClick={() => navigate('/portal-candidato/registro')} className="bg-[#EED6C4] hover:bg-[#dfc5b2] text-[#483434] font-bold px-6 rounded-xl transition duration-300 transform active:scale-95 shadow-md">Cadastre-se</Button>
                         </>
                     )}
                 </div>
@@ -483,29 +483,29 @@ const PortalEmpresas = () => {
     };
 
     return (
-        <div className="min-h-screen bg-slate-50 flex flex-col font-sans selection:bg-[#1D1347]/20">
+        <div className="min-h-screen bg-slate-50 flex flex-col font-sans selection:bg-[#483434]/20">
             <Navbar />
 
             {/* Hero Section */}
-            <header className="bg-gradient-to-br from-[#1D1347] via-[#25155A] to-[#243026] text-white relative overflow-hidden pt-20 pb-28 md:pt-32 md:pb-40">
+            <header className="bg-gradient-to-br from-[#483434] via-[#3A2828] to-[#3A2828] text-white relative overflow-hidden pt-20 pb-28 md:pt-32 md:pb-40">
                 {/* Animated floating orbs */}
-                <div className="absolute top-0 right-0 w-[550px] h-[550px] bg-[#B4FD10]/15 rounded-full blur-[120px] -mr-40 -mt-40 pointer-events-none animate-pulse" style={{ animationDuration: '6s' }}></div>
-                <div className="absolute bottom-0 left-0 w-[450px] h-[450px] bg-[#F5F3FF]/5 rounded-full blur-[90px] -ml-20 -mb-20 pointer-events-none animate-pulse" style={{ animationDuration: '8s', animationDelay: '2s' }}></div>
+                <div className="absolute top-0 right-0 w-[550px] h-[550px] bg-[#EED6C4]/15 rounded-full blur-[120px] -mr-40 -mt-40 pointer-events-none animate-pulse" style={{ animationDuration: '6s' }}></div>
+                <div className="absolute bottom-0 left-0 w-[450px] h-[450px] bg-[#FFF3E4]/5 rounded-full blur-[90px] -ml-20 -mb-20 pointer-events-none animate-pulse" style={{ animationDuration: '8s', animationDelay: '2s' }}></div>
                 <div className="absolute top-1/2 left-1/3 w-[200px] h-[200px] bg-white/3 rounded-full blur-[60px] pointer-events-none animate-bounce" style={{ animationDuration: '10s' }}></div>
 
                 <div className="max-w-7xl mx-auto px-4 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12">
                     <div className="lg:w-3/5 space-y-6 text-center lg:text-left">
-                        <Badge className="bg-white/10 text-[#F5F3FF] hover:bg-white/20 border-white/20 mb-4 px-4 py-1.5 text-xs tracking-widest uppercase font-black animate-pulse" style={{ animationDuration: '3s' }}>
+                        <Badge className="bg-white/10 text-[#FFF3E4] hover:bg-white/20 border-white/20 mb-4 px-4 py-1.5 text-xs tracking-widest uppercase font-black animate-pulse" style={{ animationDuration: '3s' }}>
                             Solução B2B
                         </Badge>
                         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight drop-shadow-md">
-                            Contrate os <span className="text-[#B4FD10]">melhores talentos</span> para o seu negócio.
+                            Contrate os <span className="text-[#EED6C4]">melhores talentos</span> para o seu negócio.
                         </h1>
                         <p className="text-lg md:text-xl font-medium opacity-90 leading-relaxed max-w-2xl">
                             A SkillSet oferece a tecnologia, inteligência e o networking que faltavam para impulsionar seus processos seletivos e construir equipes de alta performance.
                         </p>
                         <div className="pt-6 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                            <Button className="h-14 px-8 bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-black rounded-xl text-lg transition-transform active:scale-95 shadow-xl shadow-[#B4FD10]/20" onClick={scrollToContact}>
+                            <Button className="h-14 px-8 bg-[#6B4F4F] hover:bg-[#483434] text-white font-black rounded-xl text-lg transition-transform active:scale-95 shadow-xl shadow-[#EED6C4]/20" onClick={scrollToContact}>
                                 Falar com um Especialista
                             </Button>
                             <Button className="h-14 px-8 bg-transparent border-2 border-white/30 hover:bg-white/10 text-white hover:text-white font-bold rounded-xl text-lg backdrop-blur-md transition-all shadow-none" onClick={scrollToServices}>
@@ -517,16 +517,16 @@ const PortalEmpresas = () => {
                     {/* Metric Cards - 3D dynamic effect */}
                     <div className="lg:w-2/5 w-full max-w-md">
                         <div className="relative">
-                            <div className="absolute inset-0 bg-gradient-to-tr from-[#B4FD10]/20 to-transparent rounded-3xl blur-2xl translate-x-4 translate-y-4"></div>
+                            <div className="absolute inset-0 bg-gradient-to-tr from-[#EED6C4]/20 to-transparent rounded-3xl blur-2xl translate-x-4 translate-y-4"></div>
                             <Card className="bg-white/10 backdrop-blur-xl border-white/25 rounded-3xl p-8 relative overflow-hidden shadow-2xl">
                                 <div className="space-y-6">
                                     <Reveal direction="right" delay={100}>
                                     <div className="flex items-center gap-5 border-b border-white/10 pb-6 hover:translate-x-2 transition-transform duration-300">
-                                        <div className="w-12 h-12 rounded-xl bg-[#B4FD10]/20 flex items-center justify-center text-[#B4FD10] shadow-inner">
+                                        <div className="w-12 h-12 rounded-xl bg-[#EED6C4]/20 flex items-center justify-center text-[#EED6C4] shadow-inner">
                                             <Users size={24} />
                                         </div>
                                         <div>
-                                            <p className="text-[#F5F3FF] text-xs uppercase tracking-widest font-black">Banco Qualificado</p>
+                                            <p className="text-[#FFF3E4] text-xs uppercase tracking-widest font-black">Banco Qualificado</p>
                                             <p className="text-white font-black text-xl md:text-2xl mt-0.5">
                                                 <CountUp prefix="+" target={5000} duration={2000} /> profissionais
                                             </p>
@@ -569,34 +569,34 @@ const PortalEmpresas = () => {
             {/* Seção Nossa Jornada / História (New!) */}
             <section className="py-24 bg-white relative overflow-hidden">
                 {/* decorative bg lines */}
-                <div className="absolute inset-0 pointer-events-none opacity-[0.03]" style={{ backgroundImage: 'repeating-linear-gradient(90deg,#1D1347 0,#1D1347 1px,transparent 1px,transparent 60px)' }}></div>
+                <div className="absolute inset-0 pointer-events-none opacity-[0.03]" style={{ backgroundImage: 'repeating-linear-gradient(90deg,#483434 0,#483434 1px,transparent 1px,transparent 60px)' }}></div>
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                         <Reveal direction="left" className="lg:col-span-5 space-y-6">
-                            <Badge className="bg-[#1D1347]/10 text-[#1D1347] hover:bg-[#1D1347]/20 border-none font-bold px-4 py-1">
+                            <Badge className="bg-[#483434]/10 text-[#483434] hover:bg-[#483434]/20 border-none font-bold px-4 py-1">
                                 Nossa Jornada
                             </Badge>
                             <h2 className="text-3xl md:text-5xl font-black text-slate-800 leading-tight">
-                                Transformando gestão de pessoas em <span className="text-[#1D1347]">soluções reais</span>
+                                Transformando gestão de pessoas em <span className="text-[#483434]">soluções reais</span>
                             </h2>
-                            <p className="text-[#1D1347] font-black text-xl leading-relaxed border-l-4 border-[#B4FD10] pl-4 italic">
+                            <p className="text-[#483434] font-black text-xl leading-relaxed border-l-4 border-[#EED6C4] pl-4 italic">
                                 "Uma amizade construída no colegial que se transformou em propósito compartilhado de impactar pessoas de forma positiva."
                             </p>
                             <div className="pt-4 flex gap-8">
-                                <div className="text-center bg-[#F5F3FF] rounded-2xl p-4 min-w-[120px] hover:scale-105 transition-transform duration-300 cursor-default">
-                                    <p className="text-[#1D1347] font-black text-3xl">2024</p>
+                                <div className="text-center bg-[#FFF3E4] rounded-2xl p-4 min-w-[120px] hover:scale-105 transition-transform duration-300 cursor-default">
+                                    <p className="text-[#483434] font-black text-3xl">2024</p>
                                     <p className="text-slate-600 font-bold text-xs uppercase mt-1">Fundação</p>
                                 </div>
-                                <div className="text-center bg-[#1D1347]/10 rounded-2xl p-4 min-w-[120px] hover:scale-105 transition-transform duration-300 cursor-default">
-                                    <p className="text-[#1D1347] font-black text-3xl">2</p>
+                                <div className="text-center bg-[#483434]/10 rounded-2xl p-4 min-w-[120px] hover:scale-105 transition-transform duration-300 cursor-default">
+                                    <p className="text-[#483434] font-black text-3xl">2</p>
                                     <p className="text-slate-600 font-bold text-xs uppercase mt-1">Sócias</p>
                                 </div>
                             </div>
                         </Reveal>
 
-                        <Reveal direction="right" delay={150} className="lg:col-span-7 bg-[#1D1347]/5 rounded-[3rem] p-8 md:p-12 border border-[#1D1347]/10 shadow-sm space-y-6 hover:shadow-md transition-shadow duration-500">
+                        <Reveal direction="right" delay={150} className="lg:col-span-7 bg-[#483434]/5 rounded-[3rem] p-8 md:p-12 border border-[#483434]/10 shadow-sm space-y-6 hover:shadow-md transition-shadow duration-500">
                             <h3 className="text-2xl font-black text-slate-800 flex items-center gap-2">
-                                <Sparkles className="text-[#B4FD10]" /> Nossa História
+                                <Sparkles className="text-[#EED6C4]" /> Nossa História
                             </h3>
                             <p className="text-slate-600 font-medium leading-relaxed">
                                 A SKILLSET Consultoria nasce de uma amizade construída ainda no colegial, quando duas jovens já compartilhavam o sonho de impactar pessoas de forma positiva. Apesar de terem seguido caminhos diferentes em suas escolhas de formação e carreira, o propósito comum sempre permaneceu vivo. Em 2019, ao trabalharem juntas pela primeira vez, perceberam na prática o quanto suas competências se complementavam, unindo visão estratégica, sensibilidade humana, método e foco em resultados.
@@ -614,7 +614,7 @@ const PortalEmpresas = () => {
                 <div className="max-w-7xl mx-auto px-4">
                     <Reveal>
                         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                            <Badge className="bg-[#B4FD10]/20 text-[#8E6D5B] border-none font-bold px-4 py-1">
+                            <Badge className="bg-[#EED6C4]/20 text-[#483434] border-none font-bold px-4 py-1">
                                 Nosso Propósito
                             </Badge>
                             <h2 className="text-3xl md:text-5xl font-black text-slate-800 leading-tight">
@@ -628,8 +628,8 @@ const PortalEmpresas = () => {
                         <Reveal delay={0} direction="up">
                             <Card className="bg-white border-none shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 p-8 rounded-[2.5rem] flex flex-col justify-between group h-full">
                                 <div>
-                                    <div className="w-16 h-16 rounded-2xl bg-[#1D1347]/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-[#1D1347]/20 transition-all duration-300">
-                                        <Compass className="text-[#1D1347] w-8 h-8" />
+                                    <div className="w-16 h-16 rounded-2xl bg-[#483434]/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-[#483434]/20 transition-all duration-300">
+                                        <Compass className="text-[#483434] w-8 h-8" />
                                     </div>
                                     <h3 className="text-2xl font-black text-slate-800 mb-4">Nossa Missão</h3>
                                     <p className="text-slate-600 font-medium leading-relaxed">
@@ -643,8 +643,8 @@ const PortalEmpresas = () => {
                         <Reveal delay={150} direction="up">
                             <Card className="bg-white border-none shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 p-8 rounded-[2.5rem] flex flex-col justify-between group h-full">
                                 <div>
-                                    <div className="w-16 h-16 rounded-2xl bg-[#B4FD10]/15 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-[#B4FD10]/25 transition-all duration-300">
-                                        <Eye className="text-[#B4FD10] w-8 h-8" />
+                                    <div className="w-16 h-16 rounded-2xl bg-[#EED6C4]/15 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-[#EED6C4]/25 transition-all duration-300">
+                                        <Eye className="text-[#EED6C4] w-8 h-8" />
                                     </div>
                                     <h3 className="text-2xl font-black text-slate-800 mb-4">Nossa Visão</h3>
                                     <p className="text-slate-600 font-medium leading-relaxed">
@@ -656,12 +656,12 @@ const PortalEmpresas = () => {
 
                         {/* Valores */}
                         <Reveal delay={300} direction="up">
-                            <Card className="bg-[#1D1347] text-white border-none shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 p-8 rounded-[2.5rem] flex flex-col justify-between relative overflow-hidden group h-full">
+                            <Card className="bg-[#483434] text-white border-none shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 p-8 rounded-[2.5rem] flex flex-col justify-between relative overflow-hidden group h-full">
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full blur-xl -mr-10 -mt-10"></div>
                                 <div className="absolute bottom-0 left-0 w-24 h-24 bg-white/3 rounded-full blur-xl -ml-8 -mb-8"></div>
                                 <div className="relative z-10">
                                     <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-white/20 transition-all duration-300">
-                                        <Sparkles className="text-[#B4FD10] w-8 h-8" />
+                                        <Sparkles className="text-[#EED6C4] w-8 h-8" />
                                     </div>
                                     <h3 className="text-2xl font-black text-white mb-6">Nossos Valores</h3>
                                     <ul className="space-y-3.5">
@@ -673,8 +673,8 @@ const PortalEmpresas = () => {
                                             'Personalização responsável',
                                             'Inovação aplicável'
                                         ].map((valor, idx) => (
-                                            <li key={idx} className="flex items-center gap-3 font-semibold text-[#F5F3FF] text-sm group/item">
-                                                <CheckCircle2 className="text-[#B4FD10] w-5 h-5 flex-shrink-0 group-hover/item:scale-110 transition-transform" />
+                                            <li key={idx} className="flex items-center gap-3 font-semibold text-[#FFF3E4] text-sm group/item">
+                                                <CheckCircle2 className="text-[#EED6C4] w-5 h-5 flex-shrink-0 group-hover/item:scale-110 transition-transform" />
                                                 {valor}
                                             </li>
                                         ))}
@@ -690,7 +690,7 @@ const PortalEmpresas = () => {
             <section id="solucoes" className="py-24 bg-white relative">
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                        <Badge className="bg-[#1D1347]/10 text-[#1D1347] border-none font-bold px-4 py-1">
+                        <Badge className="bg-[#483434]/10 text-[#483434] border-none font-bold px-4 py-1">
                             Nossas Soluções
                         </Badge>
                         <h2 className="text-3xl md:text-5xl font-black text-slate-800 leading-tight">
@@ -715,7 +715,7 @@ const PortalEmpresas = () => {
                                     key={tab.id}
                                     onClick={() => setActiveTab(tab.id)}
                                     className={`px-5 py-2.5 rounded-xl font-bold text-sm transition-all duration-300 ${activeTab === tab.id
-                                        ? 'bg-[#1D1347] text-white shadow-md'
+                                        ? 'bg-[#483434] text-white shadow-md'
                                         : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200/60'
                                         }`}
                                 >
@@ -732,7 +732,7 @@ const PortalEmpresas = () => {
                                 placeholder="Buscar soluções..."
                                 value={searchTerm}
                                 onChange={e => setSearchTerm(e.target.value)}
-                                className="pl-12 pr-4 h-12 w-full bg-white rounded-xl border-slate-200 focus-visible:ring-[#1D1347] font-semibold text-slate-700"
+                                className="pl-12 pr-4 h-12 w-full bg-white rounded-xl border-slate-200 focus-visible:ring-[#483434] font-semibold text-slate-700"
                             />
                         </div>
                     </div>
@@ -747,13 +747,13 @@ const PortalEmpresas = () => {
                                 return (
                                     <Reveal key={service.id} direction={dir} delay={Math.min((sIdx % 4) * 80, 240)}>
                                         <div
-                                            className="bg-white border-2 border-[#1D1347]/25 hover:border-[#1D1347] shadow-md hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 p-6 rounded-2xl flex flex-col justify-between group h-full"
+                                            className="bg-white border-2 border-[#483434]/25 hover:border-[#483434] shadow-md hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 p-6 rounded-2xl flex flex-col justify-between group h-full"
                                         >
                                             <div className="space-y-4">
                                                 <div className={`w-12 h-12 rounded-xl flex items-center justify-center border-2 ${service.color} group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300`}>
                                                     <IconComponent className="w-6 h-6" />
                                                 </div>
-                                                <h3 className="text-lg font-black text-slate-800 leading-snug group-hover:text-[#1D1347] transition-colors">
+                                                <h3 className="text-lg font-black text-slate-800 leading-snug group-hover:text-[#483434] transition-colors">
                                                     {service.title}
                                                 </h3>
                                                 <p className="text-slate-600 font-medium text-xs leading-relaxed">
@@ -761,7 +761,7 @@ const PortalEmpresas = () => {
                                                 </p>
                                             </div>
                                             {/* green accent bar on bottom */}
-                                            <div className="mt-4 h-0.5 w-0 bg-[#1D1347] rounded group-hover:w-full transition-all duration-500"></div>
+                                            <div className="mt-4 h-0.5 w-0 bg-[#483434] rounded group-hover:w-full transition-all duration-500"></div>
                                         </div>
                                     </Reveal>
                                 );
@@ -776,9 +776,9 @@ const PortalEmpresas = () => {
                     )}
 
                     {/* Banner de customização */}
-                    <div className="mt-16 bg-gradient-to-r from-[#1D1347] to-[#25155A] rounded-[2.5rem] p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 shadow-xl">
+                    <div className="mt-16 bg-gradient-to-r from-[#483434] to-[#3A2828] rounded-[2.5rem] p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 shadow-xl">
                         <div className="space-y-2 text-center md:text-left">
-                            <h3 className="text-2xl md:text-3xl font-black text-[#F5F3FF]">
+                            <h3 className="text-2xl md:text-3xl font-black text-[#FFF3E4]">
                                 Cada serviço é customizado para sua realidade organizacional
                             </h3>
                             <p className="text-white/80 font-semibold text-sm">
@@ -786,7 +786,7 @@ const PortalEmpresas = () => {
                             </p>
                         </div>
                         <Button
-                            className="bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-black h-14 px-8 rounded-xl text-lg flex items-center gap-2 transform active:scale-95 shadow-lg shadow-[#B4FD10]/20 flex-shrink-0"
+                            className="bg-[#6B4F4F] hover:bg-[#483434] text-white font-black h-14 px-8 rounded-xl text-lg flex items-center gap-2 transform active:scale-95 shadow-lg shadow-[#EED6C4]/20 flex-shrink-0"
                             onClick={scrollToContact}
                         >
                             Conheça Mais Detalhes <ArrowRight size={18} />
@@ -798,13 +798,13 @@ const PortalEmpresas = () => {
             {/* Seção Sócias Fundadoras */}
             <section className="py-24 bg-slate-50 relative overflow-hidden">
                 {/* decorative circles */}
-                <div className="absolute -top-32 -right-32 w-96 h-96 bg-[#1D1347]/5 rounded-full pointer-events-none"></div>
-                <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-[#B4FD10]/8 rounded-full pointer-events-none"></div>
+                <div className="absolute -top-32 -right-32 w-96 h-96 bg-[#483434]/5 rounded-full pointer-events-none"></div>
+                <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-[#EED6C4]/8 rounded-full pointer-events-none"></div>
 
                 <div className="max-w-7xl mx-auto px-4">
                     <Reveal>
                         <div className="text-center max-w-3xl mx-auto mb-20 space-y-3">
-                            <Badge className="bg-[#1D1347]/10 text-[#1D1347] border-none font-bold px-4 py-1">
+                            <Badge className="bg-[#483434]/10 text-[#483434] border-none font-bold px-4 py-1">
                                 Quem Somos
                             </Badge>
                             <h2 className="text-3xl md:text-5xl font-black text-slate-800 leading-tight">
@@ -837,7 +837,7 @@ const PortalEmpresas = () => {
 
                                             {/* name overlay on photo */}
                                             <div className="absolute bottom-0 left-0 right-0 p-6">
-                                                <Badge className="bg-[#7D4FD5] text-white font-black border-none text-xs px-3 mb-2">
+                                                <Badge className="bg-[#6B4F4F] text-white font-black border-none text-xs px-3 mb-2">
                                                     {founder.role}
                                                 </Badge>
                                                 <h3 className="text-2xl font-black text-white drop-shadow-md">{founder.name}</h3>
@@ -853,7 +853,7 @@ const PortalEmpresas = () => {
 
                                             {/* decorative top-right dot */}
                                             <div className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm flex items-center justify-center">
-                                                <Star size={14} className="text-[#B4FD10]" />
+                                                <Star size={14} className="text-[#EED6C4]" />
                                             </div>
                                         </div>
 
@@ -862,7 +862,7 @@ const PortalEmpresas = () => {
                                             <div className="space-y-6">
                                                 <div>
                                                     <p className="text-xs font-black text-slate-400 uppercase tracking-widest mb-4 flex items-center gap-2">
-                                                        <span className="inline-block w-6 h-0.5 bg-[#B4FD10] rounded"></span>
+                                                        <span className="inline-block w-6 h-0.5 bg-[#EED6C4] rounded"></span>
                                                         Formação & Expertise
                                                     </p>
                                                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -871,7 +871,7 @@ const PortalEmpresas = () => {
                                                                 key={idx}
                                                                 className="flex items-start gap-2 text-slate-700 font-medium text-sm leading-relaxed group/item"
                                                             >
-                                                                <span className="mt-1.5 w-2 h-2 rounded-full bg-[#B4FD10] flex-shrink-0 group-hover/item:scale-125 transition-transform"></span>
+                                                                <span className="mt-1.5 w-2 h-2 rounded-full bg-[#EED6C4] flex-shrink-0 group-hover/item:scale-125 transition-transform"></span>
                                                                 <span>{item}</span>
                                                             </li>
                                                         ))}
@@ -885,7 +885,7 @@ const PortalEmpresas = () => {
                                                     href={`https://wa.me/${founder.phoneClean}?text=Olá%20${encodeURIComponent(founder.name)},%20vim%20pelo%20portal%20da%20SkillSet%20e%20gostaria%20de%20conversar%20sobre%20as%20soluções%20B2B%20para%20minha%20empresa.`}
                                                     target="_blank"
                                                     rel="noopener noreferrer"
-                                                    className="inline-flex items-center gap-2.5 bg-[#1D1347] hover:bg-[#25155A] text-white px-7 py-3.5 rounded-xl font-black text-sm transition-all active:scale-95 shadow-md shadow-[#1D1347]/15 hover:shadow-lg hover:-translate-y-0.5"
+                                                    className="inline-flex items-center gap-2.5 bg-[#483434] hover:bg-[#3A2828] text-white px-7 py-3.5 rounded-xl font-black text-sm transition-all active:scale-95 shadow-md shadow-[#483434]/15 hover:shadow-lg hover:-translate-y-0.5"
                                                 >
                                                     <MessageSquare size={16} /> Falar com {founder.name.split(' ')[0]} no WhatsApp
                                                 </a>
@@ -901,40 +901,40 @@ const PortalEmpresas = () => {
             </section>
 
             {/* Contador Estatístico de Destaque — números animados */}
-            <section className="bg-gradient-to-r from-[#1D1347] to-[#243026] text-white py-20 relative overflow-hidden">
-                <div className="absolute inset-0 pointer-events-none opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 20% 50%, #B4FD10 0%, transparent 50%), radial-gradient(circle at 80% 50%, #F5F3FF 0%, transparent 40%)' }}></div>
+            <section className="bg-gradient-to-r from-[#483434] to-[#3A2828] text-white py-20 relative overflow-hidden">
+                <div className="absolute inset-0 pointer-events-none opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 20% 50%, #EED6C4 0%, transparent 50%), radial-gradient(circle at 80% 50%, #FFF3E4 0%, transparent 40%)' }}></div>
                 {/* Linha decorativa animada */}
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#B4FD10]/60 to-transparent"></div>
+                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#EED6C4]/60 to-transparent"></div>
                 <div className="max-w-7xl mx-auto px-4 relative">
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-4 text-center">
 
                         <Reveal direction="far-left" delay={0}>
                             <div className="space-y-3 group cursor-default py-4">
-                                <p className="text-[#B4FD10] text-6xl md:text-7xl font-black tabular-nums group-hover:scale-110 transition-transform duration-300">
+                                <p className="text-[#EED6C4] text-6xl md:text-7xl font-black tabular-nums group-hover:scale-110 transition-transform duration-300">
                                     2024
                                 </p>
                                 <p className="text-white/80 font-bold uppercase tracking-widest text-xs md:text-sm">Ano de Fundação</p>
-                                <div className="mx-auto h-0.5 w-0 bg-[#B4FD10] group-hover:w-16 transition-all duration-500 rounded"></div>
+                                <div className="mx-auto h-0.5 w-0 bg-[#EED6C4] group-hover:w-16 transition-all duration-500 rounded"></div>
                             </div>
                         </Reveal>
 
                         <Reveal direction="up" delay={200}>
                             <div className="space-y-3 border-y md:border-y-0 md:border-x border-white/10 py-8 md:py-4 group cursor-default">
-                                <p className="text-[#B4FD10] text-6xl md:text-7xl font-black tabular-nums group-hover:scale-110 transition-transform duration-300">
+                                <p className="text-[#EED6C4] text-6xl md:text-7xl font-black tabular-nums group-hover:scale-110 transition-transform duration-300">
                                     <CountUp target={2} duration={1200} />
                                 </p>
                                 <p className="text-white/80 font-bold uppercase tracking-widest text-xs md:text-sm">Sócias Fundadoras</p>
-                                <div className="mx-auto h-0.5 w-0 bg-[#B4FD10] group-hover:w-16 transition-all duration-500 rounded"></div>
+                                <div className="mx-auto h-0.5 w-0 bg-[#EED6C4] group-hover:w-16 transition-all duration-500 rounded"></div>
                             </div>
                         </Reveal>
 
                         <Reveal direction="far-right" delay={0}>
                             <div className="space-y-3 group cursor-default py-4">
-                                <p className="text-[#B4FD10] text-6xl md:text-7xl font-black tabular-nums group-hover:scale-110 transition-transform duration-300">
+                                <p className="text-[#EED6C4] text-6xl md:text-7xl font-black tabular-nums group-hover:scale-110 transition-transform duration-300">
                                     <CountUp target={16} duration={1500} />
                                 </p>
                                 <p className="text-white/80 font-bold uppercase tracking-widest text-xs md:text-sm">Serviços Oferecidos</p>
-                                <div className="mx-auto h-0.5 w-0 bg-[#B4FD10] group-hover:w-16 transition-all duration-500 rounded"></div>
+                                <div className="mx-auto h-0.5 w-0 bg-[#EED6C4] group-hover:w-16 transition-all duration-500 rounded"></div>
                             </div>
                         </Reveal>
 
@@ -945,7 +945,7 @@ const PortalEmpresas = () => {
             {/* Contact / Lead Generation Section */}
             <section id="contato" className="py-24 bg-white relative">
                 <div className="max-w-7xl mx-auto px-4">
-                    <div className="bg-[#1D1347] rounded-[3rem] p-8 md:p-16 relative overflow-hidden shadow-2xl">
+                    <div className="bg-[#483434] rounded-[3rem] p-8 md:p-16 relative overflow-hidden shadow-2xl">
                         <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-white/[0.03] rounded-full -mr-[200px] -mt-[200px] pointer-events-none"></div>
                         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-black/[0.05] rounded-full -ml-20 -mb-20 pointer-events-none"></div>
 
@@ -953,7 +953,7 @@ const PortalEmpresas = () => {
                             {/* Dados corporativos do contato */}
                             <div className="lg:col-span-5 text-white space-y-8 flex flex-col justify-center">
                                 <div>
-                                    <Badge className="bg-[#B4FD10]/30 text-[#F5F3FF] border-none font-bold px-3 py-1 mb-4 uppercase tracking-wider">
+                                    <Badge className="bg-[#EED6C4]/30 text-[#FFF3E4] border-none font-bold px-3 py-1 mb-4 uppercase tracking-wider">
                                         Vamos Conversar?
                                     </Badge>
                                     <h2 className="text-3xl md:text-5xl font-black leading-tight mb-4">
@@ -969,7 +969,7 @@ const PortalEmpresas = () => {
                                         href="mailto:comercial@skillsetconsultoria.com"
                                         className="flex items-center gap-4 hover:translate-x-1.5 transition-transform group"
                                     >
-                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#B4FD10] group-hover:bg-[#B4FD10] group-hover:text-[#1D1347] transition-colors">
+                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#EED6C4] group-hover:bg-[#EED6C4] group-hover:text-[#483434] transition-colors">
                                             <Mail size={20} />
                                         </div>
                                         <div>
@@ -979,16 +979,16 @@ const PortalEmpresas = () => {
                                     </a>
 
                                     <div className="flex items-start gap-4">
-                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#B4FD10] mt-1">
+                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#EED6C4] mt-1">
                                             <Phone size={20} />
                                         </div>
                                         <div className="space-y-1">
                                             <p className="text-white/50 text-xs font-black uppercase tracking-widest">WhatsApp</p>
                                             <p className="text-white font-bold text-sm md:text-md">
-                                                <a href="https://wa.me/5565999657930" target="_blank" rel="noopener noreferrer" className="hover:text-[#B4FD10] transition">(65) 99965-7930</a>
+                                                <a href="https://wa.me/5565999657930" target="_blank" rel="noopener noreferrer" className="hover:text-[#EED6C4] transition">(65) 99965-7930</a>
                                             </p>
                                             <p className="text-white font-bold text-sm md:text-md">
-                                                <a href="https://wa.me/5565981168635" target="_blank" rel="noopener noreferrer" className="hover:text-[#B4FD10] transition">(65) 98116-8635</a>
+                                                <a href="https://wa.me/5565981168635" target="_blank" rel="noopener noreferrer" className="hover:text-[#EED6C4] transition">(65) 98116-8635</a>
                                             </p>
                                         </div>
                                     </div>
@@ -999,7 +999,7 @@ const PortalEmpresas = () => {
                                         rel="noopener noreferrer"
                                         className="flex items-start gap-4 hover:translate-x-1.5 transition-transform group"
                                     >
-                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#B4FD10] group-hover:bg-[#B4FD10] group-hover:text-[#1D1347] transition-colors mt-1">
+                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#EED6C4] group-hover:bg-[#EED6C4] group-hover:text-[#483434] transition-colors mt-1">
                                             <MapPin size={20} />
                                         </div>
                                         <div>
@@ -1031,21 +1031,21 @@ const PortalEmpresas = () => {
                                             <div className="space-y-4">
                                                 <div className="space-y-2">
                                                     <label className="text-xs font-black text-slate-400 uppercase tracking-widest pl-1">Seu Nome *</label>
-                                                    <Input required name="nome" value={formData.nome} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#1D1347] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="Nome Completo" />
+                                                    <Input required name="nome" value={formData.nome} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#483434] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="Nome Completo" />
                                                 </div>
                                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                                     <div className="space-y-2">
                                                         <label className="text-xs font-black text-slate-400 uppercase tracking-widest pl-1">Seu E-mail *</label>
-                                                        <Input required type="email" name="email" value={formData.email} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#1D1347] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="voce@empresa.com" />
+                                                        <Input required type="email" name="email" value={formData.email} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#483434] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="voce@empresa.com" />
                                                     </div>
                                                     <div className="space-y-2">
                                                         <label className="text-xs font-black text-slate-400 uppercase tracking-widest pl-1">Seu Telefone</label>
-                                                        <Input name="telefone" value={formData.telefone} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#1D1347] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="(00) 00000-0000" />
+                                                        <Input name="telefone" value={formData.telefone} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#483434] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="(00) 00000-0000" />
                                                     </div>
                                                 </div>
                                                 <div className="space-y-2">
                                                     <label className="text-xs font-black text-slate-400 uppercase tracking-widest pl-1">Sua Empresa</label>
-                                                    <Input name="empresa" value={formData.empresa} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#1D1347] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="Nome da sua organização" />
+                                                    <Input name="empresa" value={formData.empresa} onChange={handleChange} className="h-12 rounded-xl bg-slate-50 border-slate-200 focus-visible:ring-[#483434] font-semibold text-slate-700 placeholder:text-slate-300" placeholder="Nome da sua organização" />
                                                 </div>
                                                 <div className="space-y-2">
                                                     <label className="text-xs font-black text-slate-400 uppercase tracking-widest pl-1">Sua Mensagem *</label>
@@ -1054,14 +1054,14 @@ const PortalEmpresas = () => {
                                                         name="mensagem"
                                                         value={formData.mensagem}
                                                         onChange={handleChange}
-                                                        className="w-full min-h-[120px] p-4 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#1D1347] focus:border-transparent font-semibold text-slate-700 text-sm resize-none placeholder:text-slate-300"
+                                                        className="w-full min-h-[120px] p-4 rounded-xl bg-slate-50 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#483434] focus:border-transparent font-semibold text-slate-700 text-sm resize-none placeholder:text-slate-300"
                                                         placeholder="Como a Apto pode ajudar a transformar sua gestão de pessoas e recrutamento?"
                                                     />
                                                 </div>
                                             </div>
                                             <Button
                                                 disabled={isSubmitting}
-                                                className="w-full h-14 bg-[#1D1347] hover:bg-[#25155A] text-white font-black rounded-xl text-lg transition-all active:scale-98 shadow-lg shadow-[#1D1347]/20 flex items-center justify-center gap-2"
+                                                className="w-full h-14 bg-[#483434] hover:bg-[#3A2828] text-white font-black rounded-xl text-lg transition-all active:scale-98 shadow-lg shadow-[#483434]/20 flex items-center justify-center gap-2"
                                             >
                                                 {isSubmitting ? 'Enviando...' : (
                                                     <>Enviar Mensagem <Send size={18} /></>
@@ -1077,7 +1077,7 @@ const PortalEmpresas = () => {
             </section>
 
             {/* Footer */}
-            <footer className="bg-[#1D1347] pt-20 pb-10 text-[#F5F3FF]/70 border-t border-[#4D6152]">
+            <footer className="bg-[#483434] pt-20 pb-10 text-[#FFF3E4]/70 border-t border-[#6B4F4F]">
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
                         <div className="space-y-6">
@@ -1117,18 +1117,18 @@ const PortalEmpresas = () => {
                             <h4 className="text-white font-black uppercase tracking-wider text-xs mb-6 pl-0.5">Contato</h4>
                             <ul className="space-y-4 text-sm font-semibold text-white/85">
                                 <li className="flex items-center gap-2">
-                                    <Mail size={16} className="text-[#B4FD10]" />
+                                    <Mail size={16} className="text-[#EED6C4]" />
                                     <a href="mailto:comercial@skillsetconsultoria.com" className="hover:text-white transition">comercial@skillsetconsultoria.com</a>
                                 </li>
                                 <li className="flex items-start gap-2">
-                                    <Phone size={16} className="text-[#B4FD10] flex-shrink-0 mt-0.5" />
+                                    <Phone size={16} className="text-[#EED6C4] flex-shrink-0 mt-0.5" />
                                     <div className="flex flex-col gap-1">
                                         <a href="https://wa.me/5565999657930" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">(65) 99965-7930 (WhatsApp)</a>
                                         <a href="https://wa.me/5565981168635" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">(65) 98116-8635 (WhatsApp)</a>
                                     </div>
                                 </li>
                                 <li className="flex items-start gap-2">
-                                    <MapPin size={16} className="text-[#B4FD10] flex-shrink-0 mt-0.5" />
+                                    <MapPin size={16} className="text-[#EED6C4] flex-shrink-0 mt-0.5" />
                                     <span>Rua Marechal Deodoro, 834, Centro, Amambai - MS</span>
                                 </li>
                             </ul>

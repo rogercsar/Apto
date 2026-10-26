@@ -9,7 +9,7 @@ export default function SinteseTab({ stats }) {
     <Card className="border-none shadow-sm">
       <CardHeader className="bg-white border-b">
         <CardTitle className="text-lg flex items-center gap-2">
-          <Shield className="w-5 h-5 text-[#1D1347]" />
+          <Shield className="w-5 h-5 text-[#483434]" />
           Síntese e Mapeamento de Perfil
         </CardTitle>
       </CardHeader>
@@ -18,7 +18,7 @@ export default function SinteseTab({ stats }) {
           <div className="p-8 border-r border-b md:border-b-0 space-y-6">
             <div>
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2">Estilo Predominante</p>
-              <h2 className="text-3xl font-black text-[#130A33] leading-tight">{stats.estilo}</h2>
+              <h2 className="text-3xl font-black text-[#483434] leading-tight">{stats.estilo}</h2>
             </div>
             
             <div className="space-y-4 pt-4">
@@ -56,7 +56,7 @@ export default function SinteseTab({ stats }) {
 
           <div className="p-8 bg-slate-50/50 space-y-6">
             <div className="p-6 bg-white rounded-xl border border-slate-200 shadow-sm">
-              <p className="text-xs font-black text-[#1D1347] uppercase tracking-widest mb-3">Ambiente Favorável</p>
+              <p className="text-xs font-black text-[#483434] uppercase tracking-widest mb-3">Ambiente Favorável</p>
               <p className="text-slate-600 text-sm leading-relaxed font-medium italic">
                 {stats.predominante.key === 'D' ? "Ambientes competitivos, com autonomia e desafios constantes." :
                  stats.predominante.key === 'I' ? "Ambientes dinâmicos, com muita interação social e sem rotinas rígidas." :

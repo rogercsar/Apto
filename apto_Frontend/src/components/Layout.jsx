@@ -100,7 +100,7 @@ export default function Layout({ children }) {
         sidebarCollapsed ? 'md:w-20' : 'md:w-64'
       } bg-white border-r border-slate-200 shadow-sm z-20`}>
         {/* Header do Sidebar */}
-        <div className={`flex items-center justify-between h-20 px-4 border-b border-white/10 bg-[#130A33] ${
+        <div className={`flex items-center justify-between h-20 px-4 border-b border-white/10 bg-[#483434] ${
           sidebarCollapsed ? 'flex-col gap-2' : ''
         }`}>
             <img src="/logo-white.png" alt="Apto" className={`object-contain transition-all duration-300 ${sidebarCollapsed ? 'w-12 h-12' : 'w-48 h-16'}`} />
@@ -124,12 +124,12 @@ export default function Layout({ children }) {
                 to={item.href}
                 className={`flex items-center gap-3 px-3 py-3 rounded-xl mx-2 transition-all duration-200 ${
                   isActive
-                    ? 'bg-[#1D1347] text-white shadow-md'
-                    : 'text-slate-700 hover:bg-[#1D1347]/10 hover:text-[#1D1347]'
+                    ? 'bg-[#483434] text-white shadow-md'
+                    : 'text-slate-700 hover:bg-[#483434]/10 hover:text-[#483434]'
                 }`}
                 title={sidebarCollapsed ? item.name : ''}
               >
-                <item.icon className={`h-5 w-5 flex-shrink-0 transition-colors ${isActive ? 'text-white' : 'text-slate-400 group-hover:text-[#1D1347]'}`} />
+                <item.icon className={`h-5 w-5 flex-shrink-0 transition-colors ${isActive ? 'text-white' : 'text-slate-400 group-hover:text-[#483434]'}`} />
                 {!sidebarCollapsed && (
                   <span className="text-sm font-semibold tracking-wide">{item.name}</span>
                 )}
@@ -140,10 +140,10 @@ export default function Layout({ children }) {
 
         {/* Footer do Sidebar */}
         <div className={`border-t border-slate-100 p-4 ${sidebarCollapsed ? 'flex flex-col items-center gap-2' : ''} bg-slate-50/50`}>
-          <div className={`text-[10px] uppercase tracking-wider text-[#1D1347]/40 font-bold ${sidebarCollapsed ? 'hidden' : 'block'}`}>
+          <div className={`text-[10px] uppercase tracking-wider text-[#483434]/40 font-bold ${sidebarCollapsed ? 'hidden' : 'block'}`}>
             Conectado como
           </div>
-          <div className={`text-xs font-bold text-[#1D1347] ${sidebarCollapsed ? 'hidden' : 'block'} truncate`}>
+          <div className={`text-xs font-bold text-[#483434] ${sidebarCollapsed ? 'hidden' : 'block'} truncate`}>
             {user?.nome}
           </div>
         </div>
@@ -171,7 +171,7 @@ export default function Layout({ children }) {
                   <SheetTitle className="sr-only">Menu de navegação</SheetTitle>
                   <div className="flex flex-col h-full">
                     {/* Mobile Sidebar Header */}
-                    <div className="flex items-center gap-3 h-20 px-4 border-b border-white/10 bg-[#130A33]">
+                    <div className="flex items-center gap-3 h-20 px-4 border-b border-white/10 bg-[#483434]">
                       <img src="/logo-white.png" alt="Apto" className="w-48 h-16 object-contain" />
                     </div>
 
@@ -186,8 +186,8 @@ export default function Layout({ children }) {
                             onClick={() => setSidebarOpen(false)}
                             className={`flex items-center gap-3 px-3 py-3 rounded-xl transition-all ${
                               isActive
-                                ? 'bg-[#1D1347] text-white shadow-md'
-                                : 'text-slate-700 hover:bg-[#1D1347]/5 hover:text-[#1D1347]'
+                                ? 'bg-[#483434] text-white shadow-md'
+                                : 'text-slate-700 hover:bg-[#483434]/5 hover:text-[#483434]'
                             }`}
                           >
                             <item.icon className={`h-5 w-5 ${isActive ? 'text-white' : 'text-slate-400'}`} />
@@ -201,7 +201,7 @@ export default function Layout({ children }) {
               </Sheet>
 
               {/* Logo Mobile */}
-              <div className="flex md:hidden items-center gap-2 bg-[#1D1347] p-1.5 rounded-lg">
+              <div className="flex md:hidden items-center gap-2 bg-[#483434] p-1.5 rounded-lg">
                 <img src="/logo-white.png" alt="Apto" className="w-36 h-12 object-contain" />
               </div>
             </div>
@@ -224,7 +224,7 @@ export default function Layout({ children }) {
                 <DropdownMenuTrigger asChild>
                   <Button 
                     variant="ghost" 
-                    className="h-10 w-10 rounded-full p-0 bg-gradient-to-br from-[#1D1347] to-[#130A33] hover:from-[#2B1B6D] hover:to-[#2A1869]"
+                    className="h-10 w-10 rounded-full p-0 bg-gradient-to-br from-[#483434] to-[#483434] hover:from-[#483434] hover:to-[#483434]"
                   >
                     <span className="text-sm font-medium text-white">
                       {user?.nome ? getInitials(user.nome) : 'U'}
@@ -237,7 +237,7 @@ export default function Layout({ children }) {
                       <p className="text-sm font-semibold text-gray-900">{user?.nome}</p>
                       <p className="text-xs text-gray-500">{user?.email}</p>
                       <div className="flex items-center gap-2 pt-2">
-                        <span className="px-2 py-1 bg-[#F5F3FF] text-[#1D1347] text-xs rounded-full font-medium">
+                        <span className="px-2 py-1 bg-[#FFF3E4] text-[#483434] text-xs rounded-full font-medium">
                           {user?.tipo_usuario}
                         </span>
                       </div>

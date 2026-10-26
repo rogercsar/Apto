@@ -87,7 +87,7 @@ const STATUS_COLORS = {
   PROPOSTA: 'bg-green-100 text-green-800',
   APROVADO: 'bg-green-100 text-green-800',
   REPROVADO: 'bg-red-100 text-red-800',
-  CONTRATADO: 'bg-[#1D1347]/10 text-[#1D1347]',
+  CONTRATADO: 'bg-[#483434]/10 text-[#483434]',
   CANCELADO: 'bg-gray-100 text-gray-800',
   EM_ANALISE: 'bg-yellow-100 text-yellow-800',
   ADMISSAO: 'bg-green-100 text-green-800',
@@ -363,15 +363,15 @@ function SimplifiedCandidaturaCard({ candidatura, onView }) {
 
   return (
     <div 
-      className="group bg-white rounded-2xl p-4 border border-slate-100 hover:border-[#1D1347]/30 hover:shadow-lg hover:shadow-[#1D1347]/5 transition-all cursor-pointer flex items-center justify-between"
+      className="group bg-white rounded-2xl p-4 border border-slate-100 hover:border-[#483434]/30 hover:shadow-lg hover:shadow-[#483434]/5 transition-all cursor-pointer flex items-center justify-between"
       onClick={() => onView(candidatura)}
     >
       <div className="flex items-center gap-4 min-w-0">
-        <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-[#1D1347] shrink-0 group-hover:bg-[#1D1347] group-hover:text-white transition-all">
+        <div className="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-[#483434] shrink-0 group-hover:bg-[#483434] group-hover:text-white transition-all">
           <Briefcase className="w-6 h-6" />
         </div>
         <div className="min-w-0">
-          <h4 className="font-bold text-slate-800 truncate leading-tight group-hover:text-[#1D1347] transition-colors">{candidatura.vaga_titulo || 'Vaga'}</h4>
+          <h4 className="font-bold text-slate-800 truncate leading-tight group-hover:text-[#483434] transition-colors">{candidatura.vaga_titulo || 'Vaga'}</h4>
           <div className="flex items-center gap-2">
             <p className="text-xs text-slate-400 font-medium truncate uppercase tracking-wider">{candidatura.empresa_nome || 'Empresa'}</p>
             {candidatura.salario_ofertado && (
@@ -388,7 +388,7 @@ function SimplifiedCandidaturaCard({ candidatura, onView }) {
         <Badge className={`text-[10px] font-black uppercase tracking-widest px-2.5 py-1 ${STATUS_COLORS[candidatura.status] || 'bg-slate-100'}`}>
           {STATUS_LABELS[candidatura.status] || candidatura.status}
         </Badge>
-        <ArrowRight className="w-4 h-4 text-slate-300 group-hover:text-[#1D1347] group-hover:translate-x-1 transition-all" />
+        <ArrowRight className="w-4 h-4 text-slate-300 group-hover:text-[#483434] group-hover:translate-x-1 transition-all" />
       </div>
     </div>
   )
@@ -420,15 +420,15 @@ function ProfileStrengthCard({ candidato, onEdit }) {
       <CardContent className="p-6">
         <div className="flex items-center justify-between mb-6">
            <h3 className="font-black text-slate-800 flex items-center gap-2">
-              <TrendingUp className="w-5 h-5 text-[#1D1347]" />
+              <TrendingUp className="w-5 h-5 text-[#483434]" />
               Força do Perfil
            </h3>
-           <span className="text-xl font-black text-[#1D1347]">{strength}%</span>
+           <span className="text-xl font-black text-[#483434]">{strength}%</span>
         </div>
         
         <div className="w-full h-3 bg-slate-50 rounded-full overflow-hidden mb-6 border border-slate-100 shadow-inner">
           <div 
-            className="h-full bg-gradient-to-r from-[#1D1347] to-[#86efac] transition-all duration-1000 ease-out"
+            className="h-full bg-gradient-to-r from-[#483434] to-[#86efac] transition-all duration-1000 ease-out"
             style={{ width: `${strength}%` }}
           />
         </div>
@@ -442,7 +442,7 @@ function ProfileStrengthCard({ candidato, onEdit }) {
         <Button 
           variant="outline" 
           onClick={onEdit}
-          className="w-full border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347] hover:text-white rounded-xl font-black text-sm h-11 transition-all"
+          className="w-full border-[#483434] text-[#483434] hover:bg-[#483434] hover:text-white rounded-xl font-black text-sm h-11 transition-all"
         >
           {strength < 100 ? "Completar Agora" : "Revisar Perfil"}
         </Button>
@@ -454,20 +454,20 @@ function ProfileStrengthCard({ candidato, onEdit }) {
 function RecommendedJobCard({ job, onNavigate }) {
   return (
     <div 
-      className="group bg-white rounded-2xl p-4 border border-slate-100 hover:border-[#B4FD10]/30 hover:shadow-lg transition-all cursor-pointer space-y-3"
+      className="group bg-white rounded-2xl p-4 border border-slate-100 hover:border-[#EED6C4]/30 hover:shadow-lg transition-all cursor-pointer space-y-3"
       onClick={() => onNavigate(job.id)}
     >
       <div className="flex items-start justify-between gap-3">
-        <div className="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-[#B4FD10]/10 group-hover:text-[#B4FD10] transition-all">
+        <div className="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-[#EED6C4]/10 group-hover:text-[#EED6C4] transition-all">
           <Building2 className="w-5 h-5" />
         </div>
-        <Badge variant="secondary" className="bg-[#1D1347]/5 text-[#1D1347] border-none text-[9px] font-black uppercase tracking-widest">
+        <Badge variant="secondary" className="bg-[#483434]/5 text-[#483434] border-none text-[9px] font-black uppercase tracking-widest">
           {job.mode || 'Remoto'}
         </Badge>
       </div>
       
       <div>
-        <h4 className="font-bold text-slate-800 text-sm line-clamp-1 group-hover:text-[#B4FD10] transition-colors">{job.title}</h4>
+        <h4 className="font-bold text-slate-800 text-sm line-clamp-1 group-hover:text-[#EED6C4] transition-colors">{job.title}</h4>
         <div className="flex items-center gap-1.5 mt-1">
           <MapPin className="w-3 h-3 text-slate-300" />
           <p className="text-[11px] text-slate-400 font-medium truncate capitalize">{job.location}</p>
@@ -491,20 +491,20 @@ function CareerTipCard() {
   const tip = tips[Math.floor(Math.random() * tips.length)];
 
   return (
-    <Card className="rounded-[2.5rem] border-0 bg-gradient-to-br from-[#1D1347] via-[#1D1347] to-[#25155A] text-white overflow-hidden relative group shadow-xl shadow-[#1D1347]/20">
-      <div className="absolute top-0 right-0 w-32 h-32 bg-[#B4FD10]/30 rounded-full blur-3xl -mr-12 -mt-12 group-hover:bg-[#B4FD10]/40 transition-all duration-700" />
+    <Card className="rounded-[2.5rem] border-0 bg-gradient-to-br from-[#483434] via-[#483434] to-[#3A2828] text-white overflow-hidden relative group shadow-xl shadow-[#483434]/20">
+      <div className="absolute top-0 right-0 w-32 h-32 bg-[#EED6C4]/30 rounded-full blur-3xl -mr-12 -mt-12 group-hover:bg-[#EED6C4]/40 transition-all duration-700" />
       <div className="absolute bottom-0 left-0 w-24 h-24 bg-white/5 rounded-full blur-2xl -ml-12 -mb-12" />
       
       <CardContent className="p-8 relative z-10">
-        <div className="w-12 h-12 rounded-2xl bg-white/10 backdrop-blur-md flex items-center justify-center text-[#B4FD10] mb-6 shadow-lg">
-          <Star className="w-6 h-6 fill-[#B4FD10]/20" />
+        <div className="w-12 h-12 rounded-2xl bg-white/10 backdrop-blur-md flex items-center justify-center text-[#EED6C4] mb-6 shadow-lg">
+          <Star className="w-6 h-6 fill-[#EED6C4]/20" />
         </div>
         <h4 className="font-black text-white text-xl mb-3 tracking-tight">{tip.title}</h4>
         <p className="text-white/80 text-sm font-medium leading-relaxed">{tip.desc}</p>
         
-        <div className="mt-8 flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-[#B4FD10]/80 group-hover:text-[#B4FD10] transition-colors">
+        <div className="mt-8 flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-[#EED6C4]/80 group-hover:text-[#EED6C4] transition-colors">
           <span>Dica do dia</span>
-          <div className="h-[1px] w-8 bg-[#B4FD10]/30 group-hover:w-12 transition-all" />
+          <div className="h-[1px] w-8 bg-[#EED6C4]/30 group-hover:w-12 transition-all" />
         </div>
       </CardContent>
     </Card>
@@ -521,7 +521,7 @@ function Dashboard({ candidato, stats, candidaturas, onViewVaga }) {
   return (
     <div className="space-y-6 animate-in fade-in duration-500">
       <div>
-        <h1 className="text-4xl font-black tracking-tight text-slate-800">Bem-vindo, <span className="text-[#1D1347]">{candidato?.nome?.split(' ')[0] || 'Candidato'}</span>!</h1>
+        <h1 className="text-4xl font-black tracking-tight text-slate-800">Bem-vindo, <span className="text-[#483434]">{candidato?.nome?.split(' ')[0] || 'Candidato'}</span>!</h1>
         <p className="text-slate-500 font-medium mt-1 text-lg">Seu resumo de carreira e novas oportunidades em um só lugar.</p>
       </div>
 
@@ -539,7 +539,7 @@ function Dashboard({ candidato, stats, candidaturas, onViewVaga }) {
             <CardHeader className="py-6 px-8 border-b border-slate-50">
               <div className="flex items-center justify-between">
                 <CardTitle className="text-xl font-black text-slate-800 flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-[#1D1347]/10 flex items-center justify-center text-[#1D1347]">
+                  <div className="w-10 h-10 rounded-xl bg-[#483434]/10 flex items-center justify-center text-[#483434]">
                     <FileCheck className="w-5 h-5" />
                   </div>
                   Resumo de Candidaturas
@@ -547,7 +547,7 @@ function Dashboard({ candidato, stats, candidaturas, onViewVaga }) {
                 <Button 
                   variant="ghost" 
                   size="sm" 
-                  className="text-[#1D1347] font-black hover:bg-[#1D1347]/5"
+                  className="text-[#483434] font-black hover:bg-[#483434]/5"
                   onClick={() => navigate('/portal-candidato/candidaturas')}
                 >
                   Ver Todas
@@ -576,14 +576,14 @@ function Dashboard({ candidato, stats, candidaturas, onViewVaga }) {
           <div className="space-y-4">
              <div className="flex items-center justify-between px-2">
                 <h3 className="text-xl font-black text-slate-800 flex items-center gap-3">
-                   <div className="w-10 h-10 rounded-xl bg-[#B4FD10]/10 flex items-center justify-center text-[#B4FD10]">
+                   <div className="w-10 h-10 rounded-xl bg-[#EED6C4]/10 flex items-center justify-center text-[#EED6C4]">
                       <Zap className="w-5 h-5" />
                    </div>
                    Vagas Recomendadas
                 </h3>
                 <Button 
                   variant="link" 
-                  className="text-slate-400 font-bold hover:text-[#1D1347]"
+                  className="text-slate-400 font-bold hover:text-[#483434]"
                   onClick={() => navigate('/vagas')}
                 >
                   Explorar Mais
@@ -624,7 +624,7 @@ function Dashboard({ candidato, stats, candidaturas, onViewVaga }) {
                       <div key={i} className="flex gap-4 relative last:pb-0 pb-6 before:absolute before:left-2 before:top-6 before:bottom-0 before:w-[1px] before:bg-slate-100 last:before:hidden">
                         <div className={`w-4 h-4 rounded-full mt-1 shrink-0 z-10 border-2 border-white shadow-sm ${STATUS_COLORS[cand.status]?.split(' ')[0] || 'bg-slate-200'}`} />
                         <div className="space-y-1">
-                          <p className="text-xs font-bold text-slate-800 leading-tight">Candidatura em <span className="text-[#1D1347]">{cand.vaga_nome}</span> foi atualizada</p>
+                          <p className="text-xs font-bold text-slate-800 leading-tight">Candidatura em <span className="text-[#483434]">{cand.vaga_nome}</span> foi atualizada</p>
                           <p className="text-[10px] text-slate-400 font-medium uppercase tracking-wider">{new Date(cand.data_inscricao).toLocaleDateString('pt-BR')}</p>
                         </div>
                       </div>
@@ -669,10 +669,10 @@ function PerfilPessoal({
     <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500 pb-8">
       <div className="flex items-center justify-between pb-2 border-b">
         <div>
-          <h1 className="text-4xl font-black tracking-tight text-slate-800">Meu <span className="text-[#1D1347]">Perfil</span></h1>
+          <h1 className="text-4xl font-black tracking-tight text-slate-800">Meu <span className="text-[#483434]">Perfil</span></h1>
           <p className="text-slate-500 font-medium mt-1">Gerencie suas informações pessoais e profissionais em um só lugar.</p>
         </div>
-        <Button className="gap-2 bg-[#1D1347] hover:bg-[#1D1347]/90 h-12 px-6 rounded-xl shadow-lg shadow-[#1D1347]/20 transition-all active:scale-95" onClick={onEditar}>
+        <Button className="gap-2 bg-[#483434] hover:bg-[#483434]/90 h-12 px-6 rounded-xl shadow-lg shadow-[#483434]/20 transition-all active:scale-95" onClick={onEditar}>
           <Edit className="w-4 h-4" />
           Editar Perfil Completo
         </Button>
@@ -683,7 +683,7 @@ function PerfilPessoal({
           <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden">
             <CardHeader className="bg-slate-50/80 border-b border-slate-100 py-6">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <UserCircle className="w-5 h-5 text-[#1D1347]" />
+                <UserCircle className="w-5 h-5 text-[#483434]" />
                 Dados Pessoais
               </CardTitle>
             </CardHeader>
@@ -701,7 +701,7 @@ function PerfilPessoal({
           <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden">
             <CardHeader className="bg-slate-50/80 border-b border-slate-100 py-6">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <Briefcase className="w-5 h-5 text-[#B4FD10]" />
+                <Briefcase className="w-5 h-5 text-[#EED6C4]" />
                 Caminho Profissional
               </CardTitle>
             </CardHeader>
@@ -738,7 +738,7 @@ function PerfilPessoal({
         </div>
 
         <div className="space-y-6">
-          <Card className="rounded-3xl border-0 shadow-xl shadow-[#1D1347]/10 overflow-hidden bg-gradient-to-br from-[#1D1347] to-[#25155A] text-white">
+          <Card className="rounded-3xl border-0 shadow-xl shadow-[#483434]/10 overflow-hidden bg-gradient-to-br from-[#483434] to-[#3A2828] text-white">
             <CardContent className="p-6 space-y-6">
               <div className="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center">
                 <Star className="w-8 h-8 text-white" />
@@ -751,7 +751,7 @@ function PerfilPessoal({
               </div>
               <Button 
                 onClick={() => navigate('/portal-candidato/curriculo')}
-                className="w-full bg-white text-[#1D1347] hover:bg-white/90 font-black rounded-xl h-12 shadow-lg"
+                className="w-full bg-white text-[#483434] hover:bg-white/90 font-black rounded-xl h-12 shadow-lg"
               >
                 Acessar Editor Completo
               </Button>
@@ -761,14 +761,14 @@ function PerfilPessoal({
           <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden">
             <CardHeader className="bg-slate-50/80 border-b border-slate-100 py-6">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <Mail className="w-5 h-5 text-[#1D1347]" />
+                <Mail className="w-5 h-5 text-[#483434]" />
                 Contato e Redes
               </CardTitle>
             </CardHeader>
             <CardContent className="p-6 space-y-6">
               <div className="space-y-4">
                 <div className="flex items-center gap-3 p-4 bg-slate-50 rounded-2xl border border-slate-100">
-                  <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-[#1D1347] shadow-sm">
+                  <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-[#483434] shadow-sm">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -777,7 +777,7 @@ function PerfilPessoal({
                   </div>
                 </div>
                 <div className="flex items-center gap-3 p-4 bg-slate-50 rounded-2xl border border-slate-100">
-                  <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-[#1D1347] shadow-sm">
+                  <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-[#483434] shadow-sm">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
@@ -883,14 +883,14 @@ function EditarPerfilPessoal({ candidato, salvando, onCancelar, onSalvar, feedba
     <form onSubmit={handleSubmit} className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500 pb-12">
       <div className="flex items-center justify-between border-b pb-4">
         <div>
-          <h1 className="text-3xl font-black text-slate-800">Editar Perfil <span className="text-[#1D1347]">Completo</span></h1>
+          <h1 className="text-3xl font-black text-slate-800">Editar Perfil <span className="text-[#483434]">Completo</span></h1>
           <p className="text-slate-500 font-medium mt-1">Atualize todas as suas informações em um único formulário.</p>
         </div>
         <div className="flex gap-3">
             <Button type="button" variant="outline" onClick={onCancelar} disabled={salvando} className="rounded-xl h-11">
               Cancelar
             </Button>
-            <Button type="submit" className="gap-2 bg-[#1D1347] hover:bg-[#1D1347]/90 rounded-xl h-11 px-8 shadow-lg shadow-[#1D1347]/20" disabled={salvando}>
+            <Button type="submit" className="gap-2 bg-[#483434] hover:bg-[#483434]/90 rounded-xl h-11 px-8 shadow-lg shadow-[#483434]/20" disabled={salvando}>
               <Save className="w-4 h-4" />
               {salvando ? 'Salvando...' : 'Salvar Tudo'}
             </Button>
@@ -909,7 +909,7 @@ function EditarPerfilPessoal({ candidato, salvando, onCancelar, onSalvar, feedba
             <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40">
                 <CardHeader className="py-6 border-b border-slate-100 bg-slate-50/50">
                     <CardTitle className="text-lg font-black flex items-center gap-2">
-                        <UserCircle className="w-5 h-5 text-[#1D1347]" />
+                        <UserCircle className="w-5 h-5 text-[#483434]" />
                         Dados Pessoais
                     </CardTitle>
                 </CardHeader>
@@ -952,7 +952,7 @@ function EditarPerfilPessoal({ candidato, salvando, onCancelar, onSalvar, feedba
             <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40">
                 <CardHeader className="py-6 border-b border-slate-100 bg-slate-50/50">
                     <CardTitle className="text-lg font-black flex items-center gap-2">
-                        <Briefcase className="w-5 h-5 text-[#B4FD10]" />
+                        <Briefcase className="w-5 h-5 text-[#EED6C4]" />
                         Preferências Profissionais
                     </CardTitle>
                 </CardHeader>
@@ -1012,7 +1012,7 @@ function EditarPerfilPessoal({ candidato, salvando, onCancelar, onSalvar, feedba
             <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40">
                 <CardHeader className="py-6 border-b border-slate-100 bg-slate-50/50">
                     <CardTitle className="text-lg font-black flex items-center gap-2">
-                        <Mail className="w-5 h-5 text-[#1D1347]" />
+                        <Mail className="w-5 h-5 text-[#483434]" />
                         Contato e Portfólio
                     </CardTitle>
                 </CardHeader>
@@ -1081,7 +1081,7 @@ function Candidaturas({ candidaturas, stats, onViewVaga }) {
     <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500 pb-8">
       <div className="flex items-center justify-between pb-2 border-b">
         <div>
-          <h1 className="text-4xl font-black tracking-tight text-slate-800">Minhas <span className="text-[#1D1347]">Candidaturas</span></h1>
+          <h1 className="text-4xl font-black tracking-tight text-slate-800">Minhas <span className="text-[#483434]">Candidaturas</span></h1>
           <p className="text-slate-500 font-medium mt-1">Acompanhe e gerencie o status de todas as suas participações em processos seletivos.</p>
         </div>
       </div>
@@ -1098,16 +1098,16 @@ function Candidaturas({ candidaturas, stats, onViewVaga }) {
           <Tabs defaultValue="todas" className="w-full">
             <div className="flex items-center justify-between mb-6 overflow-x-auto pb-2 scrollbar-hide">
                 <TabsList className="bg-slate-100/50 p-1.5 rounded-2xl h-auto border border-slate-100 shadow-inner">
-                    <TabsTrigger value="todas" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-md transition-all">
+                    <TabsTrigger value="todas" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-md transition-all">
                         Todas <Badge variant="secondary" className="ml-2 bg-slate-200 text-slate-600 border-none px-2">{candidaturas.length}</Badge>
                     </TabsTrigger>
-                    <TabsTrigger value="em-progresso" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-md transition-all">
+                    <TabsTrigger value="em-progresso" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-md transition-all">
                         Em Progresso <Badge variant="secondary" className="ml-2 bg-slate-200 text-slate-600 border-none px-2">{stats.em_progresso}</Badge>
                     </TabsTrigger>
-                    <TabsTrigger value="aprovadas" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-md transition-all">
+                    <TabsTrigger value="aprovadas" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-md transition-all">
                         Aprovadas <Badge variant="secondary" className="ml-2 bg-slate-200 text-slate-600 border-none px-2">{stats.aprovadas}</Badge>
                     </TabsTrigger>
-                    <TabsTrigger value="reprovadas" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#1D1347] data-[state=active]:shadow-md transition-all">
+                    <TabsTrigger value="reprovadas" className="rounded-xl px-6 py-3 font-bold text-sm data-[state=active]:bg-white data-[state=active]:text-[#483434] data-[state=active]:shadow-md transition-all">
                         Reprovadas <Badge variant="secondary" className="ml-2 bg-slate-200 text-slate-600 border-none px-2">{stats.reprovadas}</Badge>
                     </TabsTrigger>
                 </TabsList>
@@ -1248,7 +1248,7 @@ function Sidebar({ isOpen, currentPage, onPageChange, onSidebarToggle, candidato
       } fixed lg:relative lg:translate-x-0 z-50 w-64 h-screen bg-card border-r transition-transform duration-300 flex flex-col overflow-y-auto`}>
         
         <div className="p-6 border-b hidden lg:flex flex-col">
-          <h2 className="text-2xl font-bold text-[#1D1347]">Candidato</h2>
+          <h2 className="text-2xl font-bold text-[#483434]">Candidato</h2>
           <p className="text-sm text-muted-foreground mt-1 truncate">{candidato?.nome || 'Portal'}</p>
         </div>
 
@@ -1267,7 +1267,7 @@ function Sidebar({ isOpen, currentPage, onPageChange, onSidebarToggle, candidato
                 }}
                 className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200 ${
                   isActive
-                    ? 'bg-[#1D1347] text-white shadow-lg shadow-[#1D1347]/20 translate-x-1'
+                    ? 'bg-[#483434] text-white shadow-lg shadow-[#483434]/20 translate-x-1'
                     : 'text-muted-foreground hover:bg-muted hover:text-foreground'
                 }`}
               >
@@ -1309,8 +1309,8 @@ function InfoRow({ label, value }) {
 
 function StatCard({ title, value, icon: Icon, color = "primary" }) {
   const colorMap = {
-    primary: "bg-[#1D1347]/10 text-[#1D1347] border-[#1D1347]/20",
-    emerald: "bg-[#1D1347]/10 text-[#1D1347] border-[#1D1347]/20",
+    primary: "bg-[#483434]/10 text-[#483434] border-[#483434]/20",
+    emerald: "bg-[#483434]/10 text-[#483434] border-[#483434]/20",
     blue: "bg-blue-50 text-blue-600 border-blue-100",
     orange: "bg-orange-50 text-orange-600 border-orange-100",
     red: "bg-red-50 text-red-600 border-red-100",
@@ -1321,7 +1321,7 @@ function StatCard({ title, value, icon: Icon, color = "primary" }) {
       <CardContent className="p-6">
         <div className="flex items-center justify-between">
           <div className="space-y-2">
-            <p className="text-[11px] uppercase tracking-[0.2em] font-black text-slate-400 group-hover:text-[#1D1347] transition-colors">{title}</p>
+            <p className="text-[11px] uppercase tracking-[0.2em] font-black text-slate-400 group-hover:text-[#483434] transition-colors">{title}</p>
             <p className="text-4xl font-black text-slate-800 tracking-tight">{value}</p>
           </div>
           <div className={`w-16 h-16 rounded-[1.25rem] flex items-center justify-center transition-all group-hover:scale-110 group-hover:rotate-3 duration-300 shadow-lg ${colorMap[color] || colorMap.primary}`}>
@@ -1337,8 +1337,8 @@ function StatCard({ title, value, icon: Icon, color = "primary" }) {
   const statusColor = STATUS_COLORS[candidatura.status] || 'bg-slate-100 text-slate-800';
   
   return (
-    <div className="group bg-white border border-slate-100 rounded-3xl p-6 hover:shadow-xl hover:shadow-slate-200/60 hover:border-[#1D1347]/20 transition-all duration-500 relative overflow-hidden active:scale-[0.99]">
-      <div className="absolute top-0 left-0 w-1.5 h-full bg-slate-50 group-hover:bg-[#1D1347] transition-all duration-500" />
+    <div className="group bg-white border border-slate-100 rounded-3xl p-6 hover:shadow-xl hover:shadow-slate-200/60 hover:border-[#483434]/20 transition-all duration-500 relative overflow-hidden active:scale-[0.99]">
+      <div className="absolute top-0 left-0 w-1.5 h-full bg-slate-50 group-hover:bg-[#483434] transition-all duration-500" />
       
       <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
         <div className="flex-1 space-y-4">
@@ -1348,12 +1348,12 @@ function StatCard({ title, value, icon: Icon, color = "primary" }) {
                   {STATUS_LABELS[candidatura.status] || candidatura.status}
                 </Badge>
                 {candidatura.score_match && (
-                   <Badge className="bg-[#1D1347]/10 text-[#1D1347] border-0 px-3 py-1 text-[10px] font-black uppercase tracking-widest rounded-lg">
+                   <Badge className="bg-[#483434]/10 text-[#483434] border-0 px-3 py-1 text-[10px] font-black uppercase tracking-widest rounded-lg">
                       {Math.round(candidatura.score_match)}% Match
                    </Badge>
                 )}
              </div>
-             <h3 className="font-black text-2xl text-slate-800 group-hover:text-[#1D1347] transition-colors leading-tight">
+             <h3 className="font-black text-2xl text-slate-800 group-hover:text-[#483434] transition-colors leading-tight">
                {candidatura.vaga_titulo || 'Vaga sem título'}
              </h3>
           </div>
@@ -1361,7 +1361,7 @@ function StatCard({ title, value, icon: Icon, color = "primary" }) {
           <div className="flex flex-wrap items-center gap-y-4 gap-x-8 text-sm font-bold text-slate-500">
             {candidatura.empresa_nome && (
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-[#1D1347]/10 group-hover:text-[#1D1347] transition-all">
+                <div className="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-[#483434]/10 group-hover:text-[#483434] transition-all">
                   <Building2 className="w-5 h-5" />
                 </div>
                 <span>{candidatura.empresa_nome}</span>
@@ -1404,7 +1404,7 @@ function StatCard({ title, value, icon: Icon, color = "primary" }) {
         
         <div className="flex items-center gap-4 w-full lg:w-auto shrink-0">
           <Button 
-            className="flex-1 lg:flex-none h-14 px-10 bg-[#1D1347] hover:bg-[#1D1347]/90 text-white font-black rounded-2xl shadow-xl shadow-[#1D1347]/20 transition-all gap-3 active:scale-95"
+            className="flex-1 lg:flex-none h-14 px-10 bg-[#483434] hover:bg-[#483434]/90 text-white font-black rounded-2xl shadow-xl shadow-[#483434]/20 transition-all gap-3 active:scale-95"
             onClick={() => onView(candidatura)}
           >
             <Eye className="w-5 h-5" />
@@ -1424,7 +1424,7 @@ function EmptyState({ message = 'Nenhuma candidatura encontrada' }) {
       </div>
       <h3 className="text-xl font-black text-slate-800 mb-2">Nada por aqui ainda</h3>
       <p className="text-slate-400 font-medium max-w-xs mx-auto leading-relaxed">{message}</p>
-      <Link to="/vagas" className="inline-flex items-center gap-2 mt-8 text-[#1D1347] font-black hover:underline group">
+      <Link to="/vagas" className="inline-flex items-center gap-2 mt-8 text-[#483434] font-black hover:underline group">
         Explorar novas oportunidades
         <ArrowLeft className="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform" />
       </Link>
@@ -1517,7 +1517,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
 
   if (loading) return <div className="p-12 flex justify-center"><Loader2 className="animate-spin w-8 h-8 text-muted-foreground delay-150 duration-500 ease-in-out" /></div>;
 
-  const JobInfoCard = ({ icon: Icon, title, content, prose = false, iconColor = "text-[#1D1347]" }) => (
+  const JobInfoCard = ({ icon: Icon, title, content, prose = false, iconColor = "text-[#483434]" }) => (
     <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden">
       <CardHeader className="bg-slate-50/80 border-b border-slate-100 py-6">
         <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
@@ -1541,7 +1541,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
     <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-500 pb-12">
       <div className="flex items-center justify-between pb-2 border-b">
         <div>
-          <h1 className="text-4xl font-black tracking-tight text-slate-800">Detalhes da <span className="text-[#1D1347]">Vaga</span></h1>
+          <h1 className="text-4xl font-black tracking-tight text-slate-800">Detalhes da <span className="text-[#483434]">Vaga</span></h1>
           <p className="text-slate-500 font-medium mt-1">Acompanhe o status e as informações da oportunidade selecionada.</p>
         </div>
         <Button variant="outline" onClick={onBack} className="gap-2 border-slate-200 h-12 px-6 rounded-xl hover:bg-slate-100 transition-all font-bold">
@@ -1555,7 +1555,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
           <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden">
             <CardHeader className="bg-slate-50/80 border-b border-slate-100 py-6">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <Briefcase className="w-5 h-5 text-[#1D1347]" />
+                <Briefcase className="w-5 h-5 text-[#483434]" />
                 Informações Principais
               </CardTitle>
             </CardHeader>
@@ -1563,7 +1563,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
               <div>
                 <h1 className="text-3xl font-black text-slate-800 mb-4">{job?.title || candidatura.vaga_titulo}</h1>
                 <div className="flex flex-wrap items-center gap-4">
-                  <Badge className="bg-[#1D1347]/10 text-[#1D1347] border-0 px-4 py-1.5 font-bold rounded-lg hover:bg-[#1D1347]/20">
+                  <Badge className="bg-[#483434]/10 text-[#483434] border-0 px-4 py-1.5 font-bold rounded-lg hover:bg-[#483434]/20">
                     {job?.area || candidatura.area || 'Oportunidade'}
                   </Badge>
                   {job?.type && (
@@ -1599,7 +1599,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                 </div>
                 <div className="text-center md:border-r border-slate-200 last:border-0">
                   <p className="text-[10px] uppercase font-black text-slate-400 mb-1">Match</p>
-                  <p className="font-black text-[#1D1347]">{candidatura.score_match ? `${Math.round(candidatura.score_match)}%` : '85%'}</p>
+                  <p className="font-black text-[#483434]">{candidatura.score_match ? `${Math.round(candidatura.score_match)}%` : '85%'}</p>
                 </div>
                 <div className="text-center last:border-0">
                   <p className="text-[10px] uppercase font-black text-slate-400 mb-1">Inscritos</p>
@@ -1638,15 +1638,15 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
             <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden">
               <CardHeader className="bg-slate-50/80 border-b border-slate-100 py-6">
                 <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                  <Star className="w-5 h-5 text-[#B4FD10]" />
+                  <Star className="w-5 h-5 text-[#EED6C4]" />
                   Benefícios Skillset
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {(Array.isArray(job.benefits) ? job.benefits : []).map((b, i) => (
-                    <div key={i} className="flex items-center gap-3 p-4 bg-slate-50 rounded-2xl border border-slate-100 text-slate-700 font-bold group hover:bg-[#B4FD10]/5 hover:border-[#B4FD10]/20 transition-all">
-                      <div className="w-2 h-2 rounded-full bg-[#B4FD10] group-hover:scale-125 transition-transform" />
+                    <div key={i} className="flex items-center gap-3 p-4 bg-slate-50 rounded-2xl border border-slate-100 text-slate-700 font-bold group hover:bg-[#EED6C4]/5 hover:border-[#EED6C4]/20 transition-all">
+                      <div className="w-2 h-2 rounded-full bg-[#EED6C4] group-hover:scale-125 transition-transform" />
                       {String(b).replace(/^•\s*/, '')}
                     </div>
                   ))}
@@ -1657,10 +1657,10 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
         </div>
 
         <div className="space-y-8">
-          <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden border-2 border-[#1D1347]/10">
-            <CardHeader className="bg-slate-50/80 border-b border-[#1D1347]/10 py-6">
+          <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden border-2 border-[#483434]/10">
+            <CardHeader className="bg-slate-50/80 border-b border-[#483434]/10 py-6">
               <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                <Zap className="w-5 h-5 text-[#1D1347]" />
+                <Zap className="w-5 h-5 text-[#483434]" />
                 Sua Candidatura
               </CardTitle>
             </CardHeader>
@@ -1675,7 +1675,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                <div className="pt-6 border-t border-slate-100 space-y-4">
                  <div className="flex items-center justify-between">
                    <p className="text-[10px] uppercase font-black text-slate-400">Etapa Atual</p>
-                   <p className="font-bold text-[#1D1347]">{candidatura.etapa_atual_nome || 'Triagem'}</p>
+                   <p className="font-bold text-[#483434]">{candidatura.etapa_atual_nome || 'Triagem'}</p>
                  </div>
                  <div className="flex items-center justify-between">
                     <p className="text-[10px] uppercase font-black text-slate-400">Data de Inscrição</p>
@@ -1683,8 +1683,8 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                  </div>
                </div>
 
-               <div className="p-4 bg-[#1D1347]/5 rounded-2xl border border-[#1D1347]/10 text-center">
-                 <p className="text-xs font-medium text-[#1D1347]">Você está entre os 10% melhores candidatos para esta vaga!</p>
+               <div className="p-4 bg-[#483434]/5 rounded-2xl border border-[#483434]/10 text-center">
+                 <p className="text-xs font-medium text-[#483434]">Você está entre os 10% melhores candidatos para esta vaga!</p>
                </div>
             </CardContent>
           </Card>
@@ -1693,7 +1693,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
             <Card className="rounded-3xl border-slate-100 shadow-xl shadow-slate-200/40 overflow-hidden">
               <CardHeader className="bg-slate-50/80 border-b border-slate-100 py-6">
                 <CardTitle className="text-lg font-black flex items-center gap-2 text-slate-800">
-                  <Award className="w-5 h-5 text-[#1D1347]" />
+                  <Award className="w-5 h-5 text-[#483434]" />
                   Destaques do Perfil
                 </CardTitle>
               </CardHeader>
@@ -1703,7 +1703,7 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
                     <h4 className="text-[10px] uppercase tracking-widest font-black text-slate-400 mb-4">Conhecimentos Técnicos</h4>
                     <div className="flex flex-wrap gap-2">
                       {job.tags.map(t => (
-                        <Badge key={t.id || t.nome || t} variant="secondary" className="bg-slate-50 hover:bg-[#1D1347]/10 hover:text-[#1D1347] text-slate-700 font-bold px-3 py-1.5 border-0 transition-all rounded-lg">
+                        <Badge key={t.id || t.nome || t} variant="secondary" className="bg-slate-50 hover:bg-[#483434]/10 hover:text-[#483434] text-slate-700 font-bold px-3 py-1.5 border-0 transition-all rounded-lg">
                           {t.nome || t}
                         </Badge>
                       ))}
@@ -1748,8 +1748,8 @@ function DetalhesVagaCandidatura({ candidatura, onBack }) {
             </Card>
           )}
 
-          <div className="bg-[#1D1347]/10 rounded-[2.5rem] p-10 border-2 border-dashed border-[#1D1347]/20 text-center space-y-4">
-            <div className="w-16 h-16 bg-[#1D1347] rounded-3xl flex items-center justify-center mx-auto mb-6 shadow-xl shadow-[#1D1347]/30">
+          <div className="bg-[#483434]/10 rounded-[2.5rem] p-10 border-2 border-dashed border-[#483434]/20 text-center space-y-4">
+            <div className="w-16 h-16 bg-[#483434] rounded-3xl flex items-center justify-center mx-auto mb-6 shadow-xl shadow-[#483434]/30">
               <CheckCircle2 className="w-8 h-8 text-white" />
             </div>
             <p className="text-slate-600 font-bold leading-relaxed">Fique atento ao seu email para atualizações sobre o processo!</p>
@@ -1772,7 +1772,7 @@ function CurriculoSecao({ candidato, salvando, onSalvar }) {
     <Card className="border-slate-200 shadow-sm">
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
-          <FileCheck className="w-5 h-5 text-[#1D1347]" />
+          <FileCheck className="w-5 h-5 text-[#483434]" />
           Currículo / Link Profissional
         </CardTitle>
       </CardHeader>
@@ -1790,7 +1790,7 @@ function CurriculoSecao({ candidato, salvando, onSalvar }) {
                 />
             </div>
           </div>
-          <Button type="submit" className="md:mt-7 bg-[#1D1347] hover:bg-[#25155A]" disabled={salvando}>
+          <Button type="submit" className="md:mt-7 bg-[#483434] hover:bg-[#3A2828]" disabled={salvando}>
             {salvando ? 'Salvando...' : 'Atualizar Link'}
           </Button>
         </form>
@@ -1798,7 +1798,7 @@ function CurriculoSecao({ candidato, salvando, onSalvar }) {
         {candidato?.curriculo_url && (
             <div className="mt-4 p-4 bg-slate-50 rounded-xl flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center text-[#1D1347]">
+                    <div className="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center text-[#483434]">
                         <Download className="w-5 h-5" />
                     </div>
                     <div>
@@ -1810,7 +1810,7 @@ function CurriculoSecao({ candidato, salvando, onSalvar }) {
                     href={candidato.curriculo_url} 
                     target="_blank" 
                     rel="noreferrer" 
-                    className="text-xs font-bold text-[#1D1347] hover:underline flex items-center gap-1"
+                    className="text-xs font-bold text-[#483434] hover:underline flex items-center gap-1"
                 >
                     Visualizar <ExternalLink size={12} />
                 </a>
@@ -1856,7 +1856,7 @@ function ExperienciasSecao({ candidato, salvando, editando, onEditar, onCancelar
       <Card className="border-slate-200 shadow-lg">
         <CardHeader className="flex flex-row items-center justify-between border-b pb-4">
           <CardTitle>Gerenciar Experiências</CardTitle>
-          <Button type="button" variant="outline" size="sm" onClick={handleAdd} className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10">
+          <Button type="button" variant="outline" size="sm" onClick={handleAdd} className="gap-2 border-[#483434] text-[#483434] hover:bg-[#483434]/10">
             <Plus className="w-4 h-4" /> Add Experiência
           </Button>
         </CardHeader>
@@ -1895,7 +1895,7 @@ function ExperienciasSecao({ candidato, salvando, editando, onEditar, onCancelar
                         id={`atual-${index}`} 
                         checked={exp.atual} 
                         onChange={(e) => handleChange(index, 'atual', e.target.checked)} 
-                        className="rounded border-slate-300 text-[#1D1347] focus:ring-[#1D1347]"
+                        className="rounded border-slate-300 text-[#483434] focus:ring-[#483434]"
                       />
                       <label htmlFor={`atual-${index}`} className="text-xs font-bold text-slate-500 cursor-pointer">Trabalho atualmente aqui</label>
                     </div>
@@ -1904,7 +1904,7 @@ function ExperienciasSecao({ candidato, salvando, editando, onEditar, onCancelar
                 <div className="space-y-2 pt-2">
                   <label className="text-sm font-bold text-slate-700">Descrição das Atividades</label>
                   <textarea 
-                    className="w-full min-h-[120px] p-4 border rounded-xl text-sm focus:ring-2 focus:ring-[#1D1347] focus:border-transparent outline-none bg-white transition-all shadow-inner"
+                    className="w-full min-h-[120px] p-4 border rounded-xl text-sm focus:ring-2 focus:ring-[#483434] focus:border-transparent outline-none bg-white transition-all shadow-inner"
                     value={exp.descricao}
                     onChange={(e) => handleChange(index, 'descricao', e.target.value)}
                     placeholder="Descreva suas principais responsabilidades, tecnologias utilizadas e conquistas..."
@@ -1917,13 +1917,13 @@ function ExperienciasSecao({ candidato, salvando, editando, onEditar, onCancelar
               <div className="text-center py-12 bg-slate-50 rounded-3xl border-2 border-dashed border-slate-200">
                 <Briefcase className="w-12 h-12 text-slate-300 mx-auto mb-4" />
                 <p className="text-slate-400 font-medium">Nenhuma experiência profissional informada.</p>
-                <Button type="button" variant="link" onClick={handleAdd} className="text-[#1D1347] font-bold">Adicionar agora</Button>
+                <Button type="button" variant="link" onClick={handleAdd} className="text-[#483434] font-bold">Adicionar agora</Button>
               </div>
             )}
 
             <div className="flex justify-end gap-3 pt-6 border-t mt-8">
               <Button type="button" variant="outline" onClick={onCancelar} disabled={salvando} className="rounded-xl h-11 px-6">Cancelar</Button>
-              <Button type="submit" disabled={salvando} className="bg-[#1D1347] hover:bg-[#25155A] rounded-xl h-11 px-8 font-bold">
+              <Button type="submit" disabled={salvando} className="bg-[#483434] hover:bg-[#3A2828] rounded-xl h-11 px-8 font-bold">
                 {salvando ? 'Salvando...' : 'Confirmar Alterações'}
               </Button>
             </div>
@@ -1937,12 +1937,12 @@ function ExperienciasSecao({ candidato, salvando, editando, onEditar, onCancelar
     <Card className="border-slate-200 shadow-sm transition-all hover:shadow-md">
       <CardHeader className="flex flex-row items-center justify-between">
         <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-[#1D1347]/10 flex items-center justify-center">
-                <Briefcase className="w-5 h-5 text-[#1D1347]" />
+            <div className="w-10 h-10 rounded-full bg-[#483434]/10 flex items-center justify-center">
+                <Briefcase className="w-5 h-5 text-[#483434]" />
             </div>
             <CardTitle>Experiência Profissional</CardTitle>
         </div>
-        <Button variant="outline" size="sm" onClick={onEditar} className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10 rounded-lg">
+        <Button variant="outline" size="sm" onClick={onEditar} className="gap-2 border-[#483434] text-[#483434] hover:bg-[#483434]/10 rounded-lg">
           <Edit className="w-4 h-4" /> Editar
         </Button>
       </CardHeader>
@@ -1953,7 +1953,7 @@ function ExperienciasSecao({ candidato, salvando, editando, onEditar, onCancelar
           <div className="space-y-8 py-2">
             {experiencias.map((exp, index) => (
               <div key={index} className="relative pl-10 before:content-[''] before:absolute before:left-[19px] before:top-2 before:bottom-0 before:w-[2px] before:bg-slate-100 last:before:hidden">
-                <div className="absolute left-0 top-0 w-10 h-10 rounded-full bg-white border-2 border-slate-100 flex items-center justify-center z-10 shadow-sm group-hover:border-[#1D1347] transition-colors">
+                <div className="absolute left-0 top-0 w-10 h-10 rounded-full bg-white border-2 border-slate-100 flex items-center justify-center z-10 shadow-sm group-hover:border-[#483434] transition-colors">
                   <Building2 className="w-4 h-4 text-slate-400" />
                 </div>
                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-2">
@@ -1962,7 +1962,7 @@ function ExperienciasSecao({ candidato, salvando, editando, onEditar, onCancelar
                     {exp.data_inicio ? exp.data_inicio.split('-')[0] : ''} — {exp.atual ? 'Presente' : (exp.data_fim ? exp.data_fim.split('-')[0] : '')}
                   </Badge>
                 </div>
-                <p className="text-[#1D1347] font-black text-sm flex items-center gap-2 mb-4">
+                <p className="text-[#483434] font-black text-sm flex items-center gap-2 mb-4">
                   {exp.empresa}
                 </p>
                 {exp.descricao && (
@@ -2014,7 +2014,7 @@ function EscolaridadeSecao({ candidato, salvando, editando, onEditar, onCancelar
       <Card className="border-slate-200 shadow-lg">
         <CardHeader className="flex flex-row items-center justify-between border-b pb-4">
           <CardTitle>Gerenciar Formação</CardTitle>
-          <Button type="button" variant="outline" size="sm" onClick={handleAdd} className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10 rounded-lg">
+          <Button type="button" variant="outline" size="sm" onClick={handleAdd} className="gap-2 border-[#483434] text-[#483434] hover:bg-[#483434]/10 rounded-lg">
             <Plus className="w-4 h-4" /> Add Formação
           </Button>
         </CardHeader>
@@ -2043,7 +2043,7 @@ function EscolaridadeSecao({ candidato, salvando, editando, onEditar, onCancelar
                   <div className="space-y-2">
                     <label className="text-sm font-bold text-slate-700">Nível</label>
                     <select 
-                      className="w-full h-11 px-4 border rounded-xl text-sm focus:ring-2 focus:ring-[#1D1347] focus:border-transparent outline-none bg-white font-medium"
+                      className="w-full h-11 px-4 border rounded-xl text-sm focus:ring-2 focus:ring-[#483434] focus:border-transparent outline-none bg-white font-medium"
                       value={esc.nivel} 
                       onChange={(e) => handleChange(index, 'nivel', e.target.value)}
                       required
@@ -2076,13 +2076,13 @@ function EscolaridadeSecao({ candidato, salvando, editando, onEditar, onCancelar
               <div className="text-center py-12 bg-slate-50 rounded-3xl border-2 border-dashed border-slate-200">
                 <GraduationCap className="w-12 h-12 text-slate-300 mx-auto mb-4" />
                 <p className="text-slate-400 font-medium">Nenhuma formação acadêmica informada.</p>
-                <Button type="button" variant="link" onClick={handleAdd} className="text-[#1D1347] font-bold">Adicionar agora</Button>
+                <Button type="button" variant="link" onClick={handleAdd} className="text-[#483434] font-bold">Adicionar agora</Button>
               </div>
             )}
 
             <div className="flex justify-end gap-3 pt-6 border-t mt-8">
               <Button type="button" variant="outline" onClick={onCancelar} disabled={salvando} className="rounded-xl h-11 px-6">Cancelar</Button>
-              <Button type="submit" disabled={salvando} className="bg-[#1D1347] hover:bg-[#25155A] rounded-xl h-11 px-8 font-bold">
+              <Button type="submit" disabled={salvando} className="bg-[#483434] hover:bg-[#3A2828] rounded-xl h-11 px-8 font-bold">
                 {salvando ? 'Salvando...' : 'Confirmar Alterações'}
               </Button>
             </div>
@@ -2096,12 +2096,12 @@ function EscolaridadeSecao({ candidato, salvando, editando, onEditar, onCancelar
     <Card className="border-slate-200 shadow-sm transition-all hover:shadow-md">
       <CardHeader className="flex flex-row items-center justify-between">
         <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-[#1D1347]/10 flex items-center justify-center">
-                <GraduationCap className="w-5 h-5 text-[#1D1347]" />
+            <div className="w-10 h-10 rounded-full bg-[#483434]/10 flex items-center justify-center">
+                <GraduationCap className="w-5 h-5 text-[#483434]" />
             </div>
             <CardTitle>Formação Acadêmica</CardTitle>
         </div>
-        <Button variant="outline" size="sm" onClick={onEditar} className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/10 rounded-lg">
+        <Button variant="outline" size="sm" onClick={onEditar} className="gap-2 border-[#483434] text-[#483434] hover:bg-[#483434]/10 rounded-lg">
           <Edit className="w-4 h-4" /> Editar
         </Button>
       </CardHeader>
@@ -2111,17 +2111,17 @@ function EscolaridadeSecao({ candidato, salvando, editando, onEditar, onCancelar
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-2">
             {escolaridade.map((esc, index) => (
-              <div key={index} className="p-6 border rounded-2xl bg-white flex gap-5 hover:border-[#1D1347]/30 hover:shadow-lg hover:shadow-slate-100 transition-all group">
-                <div className="w-12 h-12 rounded-2xl bg-slate-50 flex items-center justify-center flex-shrink-0 group-hover:bg-[#1D1347]/10 transition-colors">
-                  <GraduationCap className="w-6 h-6 text-[#1D1347]" />
+              <div key={index} className="p-6 border rounded-2xl bg-white flex gap-5 hover:border-[#483434]/30 hover:shadow-lg hover:shadow-slate-100 transition-all group">
+                <div className="w-12 h-12 rounded-2xl bg-slate-50 flex items-center justify-center flex-shrink-0 group-hover:bg-[#483434]/10 transition-colors">
+                  <GraduationCap className="w-6 h-6 text-[#483434]" />
                 </div>
                 <div className="space-y-1.5 flex-1">
                   <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-black text-slate-800 leading-tight group-hover:text-[#1D1347] transition-colors">{esc.curso}</h3>
+                    <h3 className="font-black text-slate-800 leading-tight group-hover:text-[#483434] transition-colors">{esc.curso}</h3>
                   </div>
                   <p className="text-xs text-slate-500 font-black uppercase tracking-widest">{esc.instituicao}</p>
                   <div className="flex flex-wrap items-center gap-3 mt-3">
-                    <Badge variant="outline" className="border-[#1D1347]/20 text-[#1D1347] font-black text-[9px] uppercase px-2 py-0.5">{esc.nivel}</Badge>
+                    <Badge variant="outline" className="border-[#483434]/20 text-[#483434] font-black text-[9px] uppercase px-2 py-0.5">{esc.nivel}</Badge>
                     <p className="text-[10px] text-slate-400 font-bold flex items-center gap-1.5">
                         <CalendarIcon size={12} />
                         {esc.data_inicio ? esc.data_inicio.split('-')[0] : ''} — {esc.data_fim ? esc.data_fim.split('-')[0] : 'Atual'}

@@ -34,8 +34,8 @@ export function CandidaturaCard({ candidatura, onView }) {
     'Empresa'
   
   return (
-    <div className="group bg-white border border-slate-200 rounded-xl p-4 md:p-5 shadow-sm hover:shadow-md hover:border-[#1D1347]/30 transition-all duration-300 relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-1 h-full bg-slate-200 group-hover:bg-[#1D1347] transition-all duration-300" />
+    <div className="group bg-white border border-slate-200 rounded-xl p-4 md:p-5 shadow-sm hover:shadow-md hover:border-[#483434]/30 transition-all duration-300 relative overflow-hidden">
+      <div className="absolute top-0 left-0 w-1 h-full bg-slate-200 group-hover:bg-[#483434] transition-all duration-300" />
       
       <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 md:gap-5">
         <div className="flex-1 space-y-3">
@@ -45,12 +45,12 @@ export function CandidaturaCard({ candidatura, onView }) {
                 {STATUS_LABELS[rawStatus] || (isVagaClosed ? 'Vaga Encerrada' : rawStatus)}
               </Badge>
               {candidatura.score_match && !isVagaClosed && (
-                <Badge className="bg-[#1D1347]/10 text-[#1D1347] border-0 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest rounded-md">
+                <Badge className="bg-[#483434]/10 text-[#483434] border-0 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest rounded-md">
                   {Math.round(candidatura.score_match)}% Match
                 </Badge>
               )}
             </div>
-            <h3 className="font-black text-lg md:text-xl text-slate-800 group-hover:text-[#1D1347] transition-colors leading-tight">
+            <h3 className="font-black text-lg md:text-xl text-slate-800 group-hover:text-[#483434] transition-colors leading-tight">
               {vagaTitulo}
             </h3>
           </div>
@@ -58,7 +58,7 @@ export function CandidaturaCard({ candidatura, onView }) {
           <div className="flex flex-wrap items-center gap-y-2.5 gap-x-4 md:gap-x-6 text-xs md:text-sm font-bold text-slate-500">
             {empresaNome !== 'Empresa' && empresaNome && (
               <div className="flex items-center gap-2.5">
-                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-[#1D1347]/10 group-hover:text-[#1D1347] transition-all">
+                <div className="w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-[#483434]/10 group-hover:text-[#483434] transition-all">
                   <Building2 className="w-4 h-4" />
                 </div>
                 <span className="line-clamp-1">{empresaNome}</span>
@@ -101,7 +101,7 @@ export function CandidaturaCard({ candidatura, onView }) {
         
         <div className="flex items-center gap-3 w-full lg:w-auto shrink-0">
           <Button 
-            className="flex-1 lg:flex-none h-11 px-5 md:px-6 bg-[#1D1347] hover:bg-[#1D1347]/90 text-white font-bold rounded-xl shadow-md shadow-[#1D1347]/20 transition-all gap-2 text-sm"
+            className="flex-1 lg:flex-none h-11 px-5 md:px-6 bg-[#483434] hover:bg-[#483434]/90 text-white font-bold rounded-xl shadow-md shadow-[#483434]/20 transition-all gap-2 text-sm"
             onClick={() => onView(candidatura)}
           >
             <Eye className="w-4 h-4" />

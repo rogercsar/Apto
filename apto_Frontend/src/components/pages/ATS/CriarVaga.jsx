@@ -807,7 +807,7 @@ export default function CriarVaga() {
                   type="button"
                   size="sm"
                   onClick={handleAddBeneficio}
-                  className="bg-[#1D1347] hover:bg-[#25155A] text-white shrink-0"
+                  className="bg-[#483434] hover:bg-[#3A2828] text-white shrink-0"
                 >
                   <Plus className="w-4 h-4" />
                 </Button>
@@ -940,7 +940,7 @@ export default function CriarVaga() {
                 type="button"
                 size="sm"
                 onClick={handleAddSoftSkill}
-                className="bg-[#1D1347] hover:bg-[#25155A] text-white shrink-0"
+                className="bg-[#483434] hover:bg-[#3A2828] text-white shrink-0"
               >
                 <Plus className="w-4 h-4" />
               </Button>
@@ -1056,7 +1056,7 @@ export default function CriarVaga() {
       </div>
 
       {/* Stepper */}
-      <Card className="border-0 shadow-sm bg-gradient-to-r from-[#1D1347]/5 to-[#130A33]/5">
+      <Card className="border-0 shadow-sm bg-gradient-to-r from-[#483434]/5 to-[#483434]/5">
         <CardContent className="pt-6 pb-6">
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3">
             {visibleSteps.map((step) => {
@@ -1070,16 +1070,16 @@ export default function CriarVaga() {
                   onClick={() => setCurrentStep(step.id)}
                   className={`flex flex-col items-center gap-2 p-3 rounded-lg transition-all duration-200 ${
                     isActive
-                      ? 'bg-white border-2 border-[#1D1347] shadow-md'
+                      ? 'bg-white border-2 border-[#483434] shadow-md'
                       : isCompleted
                       ? 'bg-green-50 border-2 border-green-300 hover:shadow-md'
-                      : 'bg-white border-2 border-gray-200 hover:border-[#1D1347]/30 hover:shadow-sm'
+                      : 'bg-white border-2 border-gray-200 hover:border-[#483434]/30 hover:shadow-sm'
                   }`}
                   title={step.title}
                 >
                   <div className={`flex items-center justify-center w-8 h-8 rounded-full transition-colors ${
                     isActive
-                      ? 'bg-[#1D1347] text-white'
+                      ? 'bg-[#483434] text-white'
                       : isCompleted
                       ? 'bg-green-400 text-white'
                       : 'bg-gray-100 text-gray-600'
@@ -1092,7 +1092,7 @@ export default function CriarVaga() {
                   </div>
                   <span className={`text-xs font-medium text-center leading-tight ${
                     isActive
-                      ? 'text-[#1D1347]'
+                      ? 'text-[#483434]'
                       : 'text-gray-600'
                   }`}>
                     {step.title}
@@ -1106,13 +1106,13 @@ export default function CriarVaga() {
 
       {/* Form Content */}
       <Card className="border-0 shadow-md">
-        <CardHeader className="bg-gradient-to-r from-[#1D1347]/10 to-[#130A33]/10 border-b border-[#1D1347]/10">
+        <CardHeader className="bg-gradient-to-r from-[#483434]/10 to-[#483434]/10 border-b border-[#483434]/10">
           <div className="flex items-center gap-3">
             {STEPS.find(s => s.id === currentStep)?.icon && React.createElement(STEPS.find(s => s.id === currentStep).icon, {
-              className: 'w-6 h-6 text-[#1D1347]'
+              className: 'w-6 h-6 text-[#483434]'
             })}
             <div>
-              <CardTitle className="text-[#130A33]">
+              <CardTitle className="text-[#483434]">
                 {currentStep}. {STEPS.find(s => s.id === currentStep)?.title}
               </CardTitle>
               <p className="text-sm text-gray-500 mt-1">
@@ -1147,7 +1147,7 @@ export default function CriarVaga() {
             variant="outline" 
             onClick={() => handleSave(false)} 
             disabled={saving}
-            className="gap-2 border-[#1D1347] text-[#1D1347] hover:bg-[#1D1347]/5"
+            className="gap-2 border-[#483434] text-[#483434] hover:bg-[#483434]/5"
           >
             <Save className="w-4 h-4" />
             {saving ? 'Salvando...' : 'Salvar'}
@@ -1157,7 +1157,7 @@ export default function CriarVaga() {
             <Button 
               onClick={() => handleSave(true)} 
               disabled={saving}
-              className="gap-2 bg-[#1D1347] hover:bg-[#130A33]"
+              className="gap-2 bg-[#483434] hover:bg-[#483434]"
             >
               {saving ? 'Salvando...' : 'Próximo'}
               <ArrowRight className="w-4 h-4" />
@@ -1234,7 +1234,7 @@ export default function CriarVaga() {
                       key={`${canalResponsavel}-${itemId}`}
                       type="button"
                       className={`w-full text-left p-3 border-b last:border-b-0 transition-colors ${
-                        isSelected ? 'bg-[#1D1347]/10' : 'hover:bg-muted/40'
+                        isSelected ? 'bg-[#483434]/10' : 'hover:bg-muted/40'
                       }`}
                       onClick={() => setSelecionadoResponsavelModal({ tipo: canalResponsavel, id: itemId })}
                     >

@@ -29,7 +29,7 @@ export const STATUS_COLORS = {
   PROPOSTA: 'bg-green-100 text-green-800',
   APROVADO: 'bg-green-100 text-green-800',
   REPROVADO: 'bg-red-100 text-red-800',
-  CONTRATADO: 'bg-[#1D1347]/10 text-[#1D1347]',
+  CONTRATADO: 'bg-[#483434]/10 text-[#483434]',
   CANCELADO: 'bg-gray-100 text-gray-800',
   EM_ANALISE: 'bg-yellow-100 text-yellow-800',
   ADMISSAO: 'bg-green-100 text-green-800',
