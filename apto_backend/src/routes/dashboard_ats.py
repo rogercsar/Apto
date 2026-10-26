@@ -58,6 +58,7 @@ def apenas_ats_users(f):
     def decorated_function(*args, **kwargs):
         usuario = obter_usuario_do_token()
         if not usuario or usuario.tipo_usuario not in [
+            TipoUsuarioEnum.SUPERADMIN,
             TipoUsuarioEnum.ADMIN,
             TipoUsuarioEnum.ADMINISTRADOR_ATS,
             TipoUsuarioEnum.ANALISTA,
@@ -93,6 +94,7 @@ def dashboard_geral():
             return jsonify({'erro': 'Usuário não identificado'}), 401
 
         if usuario.tipo_usuario not in [
+            TipoUsuarioEnum.SUPERADMIN,
             TipoUsuarioEnum.ADMIN,
             TipoUsuarioEnum.ADMINISTRADOR_ATS,
             TipoUsuarioEnum.ANALISTA,
@@ -750,6 +752,7 @@ def exportar_dashboard():
             return jsonify({'erro': 'Usuário não identificado'}), 401
 
         if usuario.tipo_usuario not in [
+            TipoUsuarioEnum.SUPERADMIN,
             TipoUsuarioEnum.ADMIN,
             TipoUsuarioEnum.ADMINISTRADOR_ATS,
             TipoUsuarioEnum.ANALISTA,
