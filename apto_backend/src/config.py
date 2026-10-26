@@ -59,7 +59,7 @@ class Config:
     # Converter string de origens em lista
     _cors_raw = os.environ.get(
         'CORS_ORIGINS',
-        'https://app.apto.com.br,https://apto.com.br,https://app.skillsetconsultoria.com,https://api.skillsetconsultoria.com,http://localhost:5000,http://localhost:5173,http://localhost:5174,http://127.0.0.1:5173'
+        'https://aptoportal.netlify.app,https://app.apto.com.br,https://apto.com.br,https://app.skillsetconsultoria.com,https://api.skillsetconsultoria.com,http://localhost:5000,http://localhost:5173,http://localhost:5174,http://127.0.0.1:5173'
     )
     CORS_ORIGINS = [origin.strip() for origin in _cors_raw.split(',') if origin.strip()]
     # ⚠️ IMPORTANTE: Não use "*" em produção!
