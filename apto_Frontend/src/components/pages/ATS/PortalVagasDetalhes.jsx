@@ -74,7 +74,7 @@ const Navbar = ({ job }) => {
                     ) : (
                         <>
                             <Button variant="ghost" onClick={handleLoginRedirect} className="font-bold text-white hover:bg-white/10 hover:text-white">Entrar</Button>
-                            <Button onClick={handleRegistroRedirect} className="bg-[#B4FD10] hover:bg-[#B48E79] text-[#2D2622] font-bold px-6 rounded-xl">Cadastre-se</Button>
+                            <Button onClick={handleRegistroRedirect} className="bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-bold px-6 rounded-xl">Cadastre-se</Button>
                         </>
                     )}
                 </div>

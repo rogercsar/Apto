@@ -83,7 +83,7 @@ function PerfilPessoal({
             Importar PDF
           </Button>
           <Button
-            className="gap-2 bg-[#B4FD10] hover:bg-[#B48E79] text-[#2D2622] h-11 px-5 rounded-xl shadow-sm transition-all font-bold"
+            className="gap-2 bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white h-11 px-5 rounded-xl shadow-sm transition-all font-bold"
             onClick={handleEditar}
           >
             <Edit className="w-4 h-4" />

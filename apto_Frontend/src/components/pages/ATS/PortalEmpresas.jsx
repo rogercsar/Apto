@@ -298,7 +298,7 @@ const FOUNDERS = [
         initials: 'EV',
         photo: elianePhoto,
         gradient: 'from-[#B4FD10] via-[#B28D78] to-[#98715C]',
-        textColor: 'text-[#2D2622]',
+        textColor: 'text-[#1D1347]',
         expertise: [
             'Graduada em Ciências Contábeis',
             'Pós Graduada em Controladoria e Finanças',
@@ -349,7 +349,7 @@ const Navbar = () => {
                     {isLogged ? (
                         <Button
                             onClick={() => navigate('/portal-candidato')}
-                            className="bg-[#B4FD10] hover:bg-[#B48E79] text-[#2D2622] font-bold px-6 rounded-xl transition duration-300 flex items-center gap-2"
+                            className="bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-bold px-6 rounded-xl transition duration-300 flex items-center gap-2"
                         >
                             <UserCircle className="w-5 h-5" />
                             Acessar Perfil
@@ -357,7 +357,7 @@ const Navbar = () => {
                     ) : (
                         <>
                             <Button variant="ghost" onClick={() => navigate('/portal-candidato/login')} className="font-bold text-white hover:bg-white/10 hover:text-white transition">Entrar</Button>
-                            <Button onClick={() => navigate('/portal-candidato/registro')} className="bg-[#B4FD10] hover:bg-[#B48E79] text-[#2D2622] font-bold px-6 rounded-xl transition duration-300 transform active:scale-95 shadow-md">Cadastre-se</Button>
+                            <Button onClick={() => navigate('/portal-candidato/registro')} className="bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-bold px-6 rounded-xl transition duration-300 transform active:scale-95 shadow-md">Cadastre-se</Button>
                         </>
                     )}
                 </div>
@@ -505,7 +505,7 @@ const PortalEmpresas = () => {
                             A SkillSet oferece a tecnologia, inteligência e o networking que faltavam para impulsionar seus processos seletivos e construir equipes de alta performance.
                         </p>
                         <div className="pt-6 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                            <Button className="h-14 px-8 bg-[#B4FD10] hover:bg-[#B48E79] text-[#2D2622] font-black rounded-xl text-lg transition-transform active:scale-95 shadow-xl shadow-[#B4FD10]/20" onClick={scrollToContact}>
+                            <Button className="h-14 px-8 bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-black rounded-xl text-lg transition-transform active:scale-95 shadow-xl shadow-[#B4FD10]/20" onClick={scrollToContact}>
                                 Falar com um Especialista
                             </Button>
                             <Button className="h-14 px-8 bg-transparent border-2 border-white/30 hover:bg-white/10 text-white hover:text-white font-bold rounded-xl text-lg backdrop-blur-md transition-all shadow-none" onClick={scrollToServices}>
@@ -584,7 +584,7 @@ const PortalEmpresas = () => {
                             </p>
                             <div className="pt-4 flex gap-8">
                                 <div className="text-center bg-[#F5F3FF] rounded-2xl p-4 min-w-[120px] hover:scale-105 transition-transform duration-300 cursor-default">
-                                    <p className="text-[#2D2622] font-black text-3xl">2024</p>
+                                    <p className="text-[#1D1347] font-black text-3xl">2024</p>
                                     <p className="text-slate-600 font-bold text-xs uppercase mt-1">Fundação</p>
                                 </div>
                                 <div className="text-center bg-[#1D1347]/10 rounded-2xl p-4 min-w-[120px] hover:scale-105 transition-transform duration-300 cursor-default">
@@ -786,7 +786,7 @@ const PortalEmpresas = () => {
                             </p>
                         </div>
                         <Button
-                            className="bg-[#B4FD10] hover:bg-[#B48E79] text-[#2D2622] font-black h-14 px-8 rounded-xl text-lg flex items-center gap-2 transform active:scale-95 shadow-lg shadow-[#B4FD10]/20 flex-shrink-0"
+                            className="bg-[#7D4FD5] hover:bg-[#6D3EC5] text-white font-black h-14 px-8 rounded-xl text-lg flex items-center gap-2 transform active:scale-95 shadow-lg shadow-[#B4FD10]/20 flex-shrink-0"
                             onClick={scrollToContact}
                         >
                             Conheça Mais Detalhes <ArrowRight size={18} />
@@ -837,7 +837,7 @@ const PortalEmpresas = () => {
 
                                             {/* name overlay on photo */}
                                             <div className="absolute bottom-0 left-0 right-0 p-6">
-                                                <Badge className="bg-[#B4FD10] text-[#2D2622] font-black border-none text-xs px-3 mb-2">
+                                                <Badge className="bg-[#7D4FD5] text-white font-black border-none text-xs px-3 mb-2">
                                                     {founder.role}
                                                 </Badge>
                                                 <h3 className="text-2xl font-black text-white drop-shadow-md">{founder.name}</h3>
@@ -969,7 +969,7 @@ const PortalEmpresas = () => {
                                         href="mailto:comercial@skillsetconsultoria.com"
                                         className="flex items-center gap-4 hover:translate-x-1.5 transition-transform group"
                                     >
-                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#B4FD10] group-hover:bg-[#B4FD10] group-hover:text-[#2D2622] transition-colors">
+                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#B4FD10] group-hover:bg-[#B4FD10] group-hover:text-[#1D1347] transition-colors">
                                             <Mail size={20} />
                                         </div>
                                         <div>
@@ -999,7 +999,7 @@ const PortalEmpresas = () => {
                                         rel="noopener noreferrer"
                                         className="flex items-start gap-4 hover:translate-x-1.5 transition-transform group"
                                     >
-                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#B4FD10] group-hover:bg-[#B4FD10] group-hover:text-[#2D2622] transition-colors mt-1">
+                                        <div className="w-11 h-11 rounded-lg bg-white/10 flex items-center justify-center text-[#B4FD10] group-hover:bg-[#B4FD10] group-hover:text-[#1D1347] transition-colors mt-1">
                                             <MapPin size={20} />
                                         </div>
                                         <div>

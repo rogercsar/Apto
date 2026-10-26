@@ -83,7 +83,7 @@ export default function AvisoPrivacidade() {
             <Badge className="bg-white/15 text-white hover:bg-white/20 border-white/20 px-3 py-1 text-xs uppercase tracking-wider font-bold">
               Conforme LGPD (Lei 13.709/2018)
             </Badge>
-            <Badge className="bg-[#B4FD10] text-[#2D2622] hover:bg-[#B48E79] border-none px-3 py-1 text-xs font-black">
+            <Badge className="bg-[#7D4FD5] text-white hover:bg-[#6D3EC5] border-none px-3 py-1 text-xs font-black">
               Versão 1.0 • Vigência: 01/07/2026
             </Badge>
           </div>
