@@ -3,6 +3,7 @@ Configuração centralizada da aplicação - src/config.py
 Lê TODAS as configurações de variáveis de ambiente (OBRIGATÓRIO)
 """
 import os
+import urllib.parse
 from datetime import timedelta
 from dotenv import load_dotenv
 
@@ -44,13 +45,23 @@ class Config:
                 "Use DATABASE_URL ou defina DB_USER, DB_PASS, DB_HOST, DB_NAME"
             )
         
-        DATABASE_URL = f"postgresql+pg8000://{DB_USER}:{DB_PASS}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+        encoded_pass = urllib.parse.quote_plus(DB_PASS)
+        DATABASE_URL = f"postgresql+pg8000://{DB_USER}:{encoded_pass}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
     else:
         # Auto-normalizar para pg8000 se o usuário colar postgresql:// ou postgres://
         if DATABASE_URL.startswith('postgres://'):
             DATABASE_URL = DATABASE_URL.replace('postgres://', 'postgresql+pg8000://', 1)
         elif DATABASE_URL.startswith('postgresql://') and '+pg8000' not in DATABASE_URL and '+psycopg' not in DATABASE_URL:
             DATABASE_URL = DATABASE_URL.replace('postgresql://', 'postgresql+pg8000://', 1)
+            
+        # Codificar caracteres especiais na senha (ex: @ ou !) caso haja múltiplos @ na URL
+        if '://' in DATABASE_URL and DATABASE_URL.split('://', 1)[1].count('@') > 1:
+            prefix, rest = DATABASE_URL.split('://', 1)
+            creds, host_part = rest.rsplit('@', 1)
+            if ':' in creds:
+                user, password = creds.split(':', 1)
+                encoded_password = urllib.parse.quote_plus(urllib.parse.unquote_plus(password))
+                DATABASE_URL = f"{prefix}://{user}:{encoded_password}@{host_part}"
     
     # SQLAlchemy database URI (para Flask-SQLAlchemy)
     SQLALCHEMY_DATABASE_URI = DATABASE_URL
