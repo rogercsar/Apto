@@ -139,11 +139,11 @@ export default function Layout({ children }) {
         </nav>
 
         {/* Footer do Sidebar */}
-        <div className={`border-t border-slate-100 p-4 ${sidebarCollapsed ? 'flex flex-col items-center gap-2' : ''} bg-slate-50/50`}>
-          <div className={`text-[10px] uppercase tracking-wider text-[#483434]/40 font-bold ${sidebarCollapsed ? 'hidden' : 'block'}`}>
+        <div className="border-t border-slate-100 p-4 text-center flex flex-col items-center justify-center bg-slate-50/50">
+          <div className={`text-[10px] uppercase tracking-wider text-[#483434]/50 font-bold ${sidebarCollapsed ? 'hidden' : 'block'}`}>
             Conectado como
           </div>
-          <div className={`text-xs font-bold text-[#483434] ${sidebarCollapsed ? 'hidden' : 'block'} truncate`}>
+          <div className={`text-xs font-bold text-[#483434] ${sidebarCollapsed ? 'hidden' : 'block'} truncate w-full`} title={user?.nome}>
             {user?.nome}
           </div>
         </div>
