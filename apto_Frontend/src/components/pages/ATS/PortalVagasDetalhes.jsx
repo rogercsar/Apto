@@ -47,9 +47,9 @@ const Navbar = ({ job }) => {
                     <Link to="/" className="flex items-center gap-2">
                         <div className="h-10 md:h-11 w-[165px] md:w-[190px] overflow-hidden flex items-center">
                             <img
-                                src={logoSkillset}
+                                src="/logo-white.png"
                                 alt="Apto"
-                                className="w-full h-full object-cover object-center"
+                                className="w-full h-full object-contain object-left"
                             />
                         </div>
                     </Link>
@@ -884,12 +884,12 @@ const PortalVagasDetalhes = () => {
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
                         <div className="space-y-6">
-                            <div className="h-10 w-[170px] overflow-hidden">
-                                <a href="/" rel="noopener noreferrer" title="Apto">
+                            <div className="h-10 w-[170px] overflow-hidden flex items-center">
+                                <a href="/" rel="noopener noreferrer" title="Apto" className="block w-full h-full">
                                     <img
-                                        src={logoSkillset}
+                                        src="/logo-white.png"
                                         alt="Apto Tecnologia e Recrutamento"
-                                        className="w-full h-full object-cover object-center"
+                                        className="w-full h-full object-contain object-left"
                                     />
                                 </a>
                             </div>

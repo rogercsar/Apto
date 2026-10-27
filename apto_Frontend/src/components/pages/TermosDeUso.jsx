@@ -46,7 +46,7 @@ export default function TermosDeUso() {
             </Button>
             <Link to="/vagas" className="flex items-center gap-2">
               <div className="h-10 md:h-11 w-[150px] md:w-[170px] overflow-hidden flex items-center">
-                <img src={logoSkillset} alt="Apto" className="w-full h-full object-cover" />
+                <img src="/logo-white.png" alt="Apto" className="w-full h-full object-contain object-left" />
               </div>
             </Link>
           </div>

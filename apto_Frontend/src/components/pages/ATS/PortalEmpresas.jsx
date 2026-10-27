@@ -1081,11 +1081,11 @@ const PortalEmpresas = () => {
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
                         <div className="space-y-6">
-                            <div className="h-10 w-[170px] overflow-hidden">
+                            <div className="h-10 w-[170px] overflow-hidden flex items-center">
                                 <img
-                                    src={logoSkillset}
+                                    src="/logo-white.png"
                                     alt="Apto"
-                                    className="w-full h-full object-cover object-center"
+                                    className="w-full h-full object-contain object-left"
                                 />
                             </div>
                             <p className="text-sm leading-relaxed text-white/80 font-medium">
