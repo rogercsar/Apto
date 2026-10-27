@@ -17,10 +17,10 @@ function Sidebar({ isOpen, currentPage, onPageChange, onSidebarToggle, candidato
 
       <aside className={`${
         isOpen ? 'translate-x-0' : '-translate-x-full'
-      } fixed lg:relative lg:translate-x-0 z-50 w-64 h-screen bg-card border-r transition-transform duration-300 flex flex-col overflow-y-auto`}>
+      } fixed lg:sticky lg:top-0 lg:translate-x-0 z-50 w-64 h-screen shrink-0 bg-card border-r transition-transform duration-300 flex flex-col [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden`}>
         
-        <div className="px-4 py-4 lg:px-5 lg:py-5 border-b flex flex-col items-center text-center gap-2 bg-gradient-to-br from-[#483434] to-[#483434] text-white">
-          <img src="/logo-white.png" alt="Apto" className="w-32 h-10 object-contain" />
+        <div className="px-4 py-4 lg:px-5 lg:py-5 border-b flex flex-col items-center justify-center text-center gap-2 bg-gradient-to-br from-[#483434] to-[#483434] text-white shrink-0">
+          <img src="/logo-white.png" alt="Apto" className="w-32 h-10 object-contain mx-auto" />
           <div className="w-full">
             <p className="text-sm font-bold truncate">{candidato?.nome || 'Portal do Candidato'}</p>
             <p className="text-xs text-white/80 font-medium truncate">Área do Candidato</p>

@@ -96,26 +96,38 @@ export default function Layout({ children }) {
 
   return (
     <div className="flex min-h-screen bg-gray-50">
-      <div className={`hidden md:flex md:flex-col transition-all duration-300 ${
+      {/* Sidebar FIXA na lateral esquerda */}
+      <aside className={`hidden md:flex md:flex-col sticky top-0 h-screen shrink-0 transition-all duration-300 ${
         sidebarCollapsed ? 'md:w-20' : 'md:w-64'
-      } bg-white border-r border-slate-200 shadow-sm z-20`}>
+      } bg-white border-r border-slate-200 shadow-sm z-30`}>
         {/* Header do Sidebar */}
-        <div className={`flex items-center justify-between h-20 px-4 border-b border-white/10 bg-[#483434] ${
-          sidebarCollapsed ? 'flex-col gap-2' : ''
+        <div className={`relative flex items-center justify-center h-20 px-4 border-b border-white/10 bg-[#483434] shrink-0 ${
+          sidebarCollapsed ? 'flex-col gap-1 py-2' : ''
         }`}>
-            <img src="/logo-white.png" alt="Apto" className={`object-contain transition-all duration-300 ${sidebarCollapsed ? 'w-10 h-10' : 'w-32 h-10'}`} />
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => setSidebarCollapsed(!sidebarCollapsed)}
-              className="h-8 w-8 p-0 text-white hover:bg-white/10"
-            >
-              <ChevronRight className={`h-4 w-4 text-white/50 transition-transform ${sidebarCollapsed ? '' : 'rotate-180'}`} />
-            </Button>
+          <div className="flex items-center justify-center flex-1 w-full">
+            <img 
+              src="/logo-white.png" 
+              alt="Apto" 
+              className={`object-contain transition-all duration-300 ${sidebarCollapsed ? 'w-10 h-10' : 'w-32 h-10'}`} 
+            />
           </div>
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => setSidebarCollapsed(!sidebarCollapsed)}
+            className={`text-white/80 hover:text-white hover:bg-white/10 ${
+              sidebarCollapsed
+                ? 'h-6 w-6 mt-0.5 p-0'
+                : 'absolute right-3 top-1/2 -translate-y-1/2 h-8 w-8 p-0'
+            }`}
+            title={sidebarCollapsed ? "Expandir menu" : "Recolher menu"}
+          >
+            <ChevronRight className={`h-4 w-4 transition-transform ${sidebarCollapsed ? '' : 'rotate-180'}`} />
+          </Button>
+        </div>
 
         {/* Navigation */}
-        <nav className="flex-1 px-2 py-6 space-y-1 overflow-y-auto">
+        <nav className="flex-1 px-2 py-6 space-y-1 overflow-y-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
           {filteredNavigation.map((item) => {
             const isActive = location.pathname === item.href
             return (
@@ -139,7 +151,7 @@ export default function Layout({ children }) {
         </nav>
 
         {/* Footer do Sidebar */}
-        <div className="border-t border-slate-100 p-4 text-center flex flex-col items-center justify-center bg-slate-50/50">
+        <div className="border-t border-slate-100 p-4 text-center flex flex-col items-center justify-center bg-slate-50/50 shrink-0">
           <div className={`text-[10px] uppercase tracking-wider text-[#483434]/50 font-bold ${sidebarCollapsed ? 'hidden' : 'block'}`}>
             Conectado como
           </div>
@@ -147,12 +159,12 @@ export default function Layout({ children }) {
             {user?.nome}
           </div>
         </div>
-      </div>
+      </aside>
 
       {/* Conteúdo Principal */}
-      <div className="flex flex-col flex-1 overflow-hidden">
+      <div className="flex flex-col flex-1 min-w-0 min-h-screen">
         {/* Header */}
-        <header className="bg-white border-b border-gray-200 shadow-sm">
+        <header className="sticky top-0 z-20 bg-white border-b border-gray-200 shadow-sm">
           <div className="flex items-center justify-between h-20 px-4 md:px-6">
             {/* Left side - Menu mobile + Logo */}
             <div className="flex items-center gap-4">
@@ -171,7 +183,7 @@ export default function Layout({ children }) {
                   <SheetTitle className="sr-only">Menu de navegação</SheetTitle>
                   <div className="flex flex-col h-full">
                     {/* Mobile Sidebar Header */}
-                    <div className="flex items-center gap-3 h-20 px-4 border-b border-white/10 bg-[#483434]">
+                    <div className="flex items-center justify-center h-20 px-4 border-b border-white/10 bg-[#483434] shrink-0">
                       <img src="/logo-white.png" alt="Apto" className="w-32 h-10 object-contain" />
                     </div>
 
@@ -260,10 +272,8 @@ export default function Layout({ children }) {
         </header>
 
         {/* Conteúdo da página */}
-        <main className="flex-1 overflow-auto">
-          <div className="p-4 md:p-6 h-full">
-            {children}
-          </div>
+        <main className="flex-1 p-4 md:p-6">
+          {children}
         </main>
       </div>
     </div>
