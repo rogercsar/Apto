@@ -113,7 +113,7 @@ const PortalVagasApply = () => {
                                 <Button
                                     onClick={handleApply}
                                     disabled={isApplying}
-                                    className="w-full py-6 text-lg bg-gradient-to-r from-[#483434] to-[#483434] hover:from-[#483434] hover:to-[#4A6B54] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
+                                    className="w-full py-6 text-lg bg-[#483434] hover:bg-[#3A2828] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
                                 >
                                     {isApplying ? <Loader2 className="animate-spin" size={20} /> : <CheckCircle size={20} />}
                                     {isApplying ? 'Processando...' : 'Confirmar Candidatura'}
@@ -126,7 +126,7 @@ const PortalVagasApply = () => {
                                 <div className="flex flex-col gap-4">
                                     <Button
                                         onClick={() => handleAuthRedirect('login')}
-                                        className="w-full py-6 text-lg bg-gradient-to-r from-[#483434] to-[#483434] hover:from-[#483434] hover:to-[#4A6B54] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
+                                        className="w-full py-6 text-lg bg-[#483434] hover:bg-[#3A2828] text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg gap-2"
                                     >
                                         <LogIn size={20} />
                                         Entrar para Candidatar-se

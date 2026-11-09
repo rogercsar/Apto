@@ -97,6 +97,24 @@ export default function DashboardATS() {
     empresa_id: empresaSelecionada?.id,
   })
 
+  const limparFiltros = () => {
+    setFiltros({
+      periodo: 'mes',
+      empresa_filial_id: '',
+      responsavel_id: '',
+      status: '',
+      area: '',
+      tipo_contrato: '',
+      estado: '',
+      cidade: '',
+      empresa_id: empresaSelecionada?.id || '',
+    })
+  }
+
+  const temFiltroAtivo = Boolean(
+    filtros.responsavel_id || filtros.area || filtros.tipo_contrato || filtros.estado || filtros.cidade || (filtros.periodo !== 'mes')
+  )
+
   useEffect(() => {
     setFiltros((prev) => ({ ...prev, empresa_id: empresaSelecionada?.id || '' }))
   }, [empresaSelecionada?.id])
@@ -267,22 +285,39 @@ export default function DashboardATS() {
         </div>
       </div>
 
-      <Card className="py-2 sm:py-2.5 gap-0 shadow-xs border-[#EED6C4]/60">
-        <CardContent className="px-3 sm:px-4 py-0 pt-0">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-8 gap-2 items-center">
+      <Card className="shadow-xs border-border/80">
+        <CardContent className="p-4 space-y-3">
+          <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 text-muted-foreground">
-              <Filter className="w-4 h-4" />
-              <span className="text-sm font-medium">Filtros</span>
+              <Filter className="w-4 h-4 text-primary" />
+              <span className="text-sm font-semibold text-foreground">Filtros de Análise</span>
+              {temFiltroAtivo && (
+                <Badge variant="secondary" className="text-xs px-2 py-0.5">
+                  Filtros ativos
+                </Badge>
+              )}
             </div>
+            {temFiltroAtivo && (
+              <Button
+                variant="ghost"
+                size="sm"
+                onClick={limparFiltros}
+                className="text-xs text-muted-foreground hover:text-foreground h-7 px-2"
+              >
+                Limpar filtros
+              </Button>
+            )}
+          </div>
 
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-2.5">
             <Select value={filtros.periodo} onValueChange={(v) => setFiltros({ ...filtros, periodo: v })}>
-              <SelectTrigger>
-                <SelectValue placeholder="Periodo" />
+              <SelectTrigger className="w-full">
+                <SelectValue placeholder="Período" />
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="hoje">Hoje</SelectItem>
                 <SelectItem value="semana">Semana</SelectItem>
-                <SelectItem value="mes">Mes</SelectItem>
+                <SelectItem value="mes">Mês</SelectItem>
                 <SelectItem value="trimestre">Trimestre</SelectItem>
                 <SelectItem value="ano">Ano</SelectItem>
               </SelectContent>
@@ -303,7 +338,7 @@ export default function DashboardATS() {
                 setFiltros({ ...filtros, empresa_id: v })
               }}
             >
-              <SelectTrigger>
+              <SelectTrigger className="w-full">
                 <SelectValue placeholder="Empresa" />
               </SelectTrigger>
               <SelectContent>
@@ -317,11 +352,11 @@ export default function DashboardATS() {
               value={filtros.responsavel_id || 'all'}
               onValueChange={(v) => setFiltros({ ...filtros, responsavel_id: v === 'all' ? '' : v })}
             >
-              <SelectTrigger>
-                <SelectValue placeholder="Responsavel" />
+              <SelectTrigger className="w-full">
+                <SelectValue placeholder="Responsável" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="all">Todos responsaveis</SelectItem>
+                <SelectItem value="all">Todos responsáveis</SelectItem>
                 {filtrosDisponiveis.responsaveis.map((r) => (
                   <SelectItem key={r.id} value={String(r.id)}>{r.nome}</SelectItem>
                 ))}
@@ -329,11 +364,11 @@ export default function DashboardATS() {
             </Select>
 
             <Select value={filtros.area || 'all'} onValueChange={(v) => setFiltros({ ...filtros, area: v === 'all' ? '' : v })}>
-              <SelectTrigger>
-                <SelectValue placeholder="Area" />
+              <SelectTrigger className="w-full">
+                <SelectValue placeholder="Área" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="all">Todas areas</SelectItem>
+                <SelectItem value="all">Todas as áreas</SelectItem>
                 {filtrosDisponiveis.areas.map((a) => (
                   <SelectItem key={a} value={a}>{a}</SelectItem>
                 ))}
@@ -344,11 +379,11 @@ export default function DashboardATS() {
               value={filtros.tipo_contrato || 'all'}
               onValueChange={(v) => setFiltros({ ...filtros, tipo_contrato: v === 'all' ? '' : v })}
             >
-              <SelectTrigger>
-                <SelectValue placeholder="Tipo contrato" />
+              <SelectTrigger className="w-full">
+                <SelectValue placeholder="Tipo de contrato" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="all">Todos contratos</SelectItem>
+                <SelectItem value="all">Todos os contratos</SelectItem>
                 {filtrosDisponiveis.tipos_contrato.map((t) => (
                   <SelectItem key={t} value={t}>{t}</SelectItem>
                 ))}
@@ -359,11 +394,11 @@ export default function DashboardATS() {
               value={filtros.estado || 'all'}
               onValueChange={(v) => setFiltros({ ...filtros, estado: v === 'all' ? '' : v, cidade: '' })}
             >
-              <SelectTrigger>
+              <SelectTrigger className="w-full">
                 <SelectValue placeholder="Estado" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="all">Todos estados</SelectItem>
+                <SelectItem value="all">Todos os estados</SelectItem>
                 {filtrosDisponiveis.estados?.map((e) => (
                   <SelectItem key={e} value={e}>{e}</SelectItem>
                 ))}
@@ -374,11 +409,11 @@ export default function DashboardATS() {
               value={filtros.cidade || 'all'}
               onValueChange={(v) => setFiltros({ ...filtros, cidade: v === 'all' ? '' : v })}
             >
-              <SelectTrigger>
+              <SelectTrigger className="w-full">
                 <SelectValue placeholder="Cidade" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="all">Todas cidades</SelectItem>
+                <SelectItem value="all">Todas as cidades</SelectItem>
                 {filtrosDisponiveis.cidades?.map((c) => (
                   <SelectItem key={c} value={c}>{c}</SelectItem>
                 ))}

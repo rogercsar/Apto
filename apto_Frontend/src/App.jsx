@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import { Suspense, lazy } from 'react'
 import { Toaster } from '@/components/ui/toaster'
+import { Toaster as SonnerToaster } from '@/components/ui/sonner'
 import { AuthProvider } from '@/contexts/AuthContext'
 import { EmpresaProvider } from '@/contexts/EmpresaContext'
 import ProtectedRoute from '@/components/ProtectedRoute'
@@ -419,6 +420,7 @@ function App() {
             </Routes>
           </Suspense>
           <Toaster />
+          <SonnerToaster richColors position="top-right" />
         </div>
       </Router>
     </EmpresaProvider>

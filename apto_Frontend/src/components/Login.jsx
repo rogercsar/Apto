@@ -26,7 +26,7 @@ export default function Login() {
     setLoading(true)
     setError('')
 
-    const result = await login(formData.email.trim().toUpperCase(), formData.senha)
+    const result = await login(formData.email.trim().toLowerCase(), formData.senha)
     if (!result.success) {
       setError(result.error)
     }

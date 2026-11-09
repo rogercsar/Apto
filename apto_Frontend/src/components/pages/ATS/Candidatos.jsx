@@ -56,8 +56,8 @@ const STATUS_COLORS = {
 }
 
 const AVATAR_COLORS = [
-  'bg-[#483434]', 'bg-[#3A2828]', 'bg-[#EED6C4]',
-  'bg-indigo-500', 'bg-violet-500', 'bg-teal-600',
+  'bg-[#483434]', 'bg-[#3A2828]', 'bg-[#6B4F4F]',
+  'bg-indigo-600', 'bg-violet-600', 'bg-teal-700',
 ]
 
 function getAvatarColor(nome = '') {
@@ -97,7 +97,7 @@ export default function Candidatos() {
   const [statusFilter, setStatusFilter] = useState('all')
   const [showAdvancedFilters, setShowAdvancedFilters] = useState(false)
   const [isImportModalOpen, setIsImportModalOpen] = useState(false)
-  
+
   // Filtros avançados
   const [emailFilter, setEmailFilter] = useState('')
   const [estadoCivilFilter, setEstadoCivilFilter] = useState('')
@@ -111,7 +111,7 @@ export default function Candidatos() {
   const [regiaoFilter, setRegiaoFilter] = useState('')
   const [regiaoInput, setRegiaoInput] = useState('')
   const [tagsDisponiveis, setTagsDisponiveis] = useState([])
-  
+
   const [candidatos, setCandidatos] = useState([])
   const [total, setTotal] = useState(0)
   const [loading, setLoading] = useState(true)
@@ -261,9 +261,9 @@ export default function Candidatos() {
         </div>
       </div>
 
-      <ImportarCandidatosModal 
-        isOpen={isImportModalOpen} 
-        onClose={() => setIsImportModalOpen(false)} 
+      <ImportarCandidatosModal
+        isOpen={isImportModalOpen}
+        onClose={() => setIsImportModalOpen(false)}
         vagaId={vagaIdFilter}
         onImportSuccess={() => loadCandidatos()}
       />
@@ -460,114 +460,114 @@ export default function Candidatos() {
         </Card>
       ) : (
         <>
-        <div className="grid gap-3 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-          {candidatos.map(c => (
-            <Link key={c.id} to={`/ats/candidatos/${c.id}`}>
-              <Card className="hover:shadow-lg transition-shadow cursor-pointer group h-full flex flex-col">
-                <CardContent className="pt-4 pb-4 flex flex-col h-full">
-                  <div className="flex flex-col items-center gap-2 mb-3">
-                    {/* Avatar */}
-                    <div className={`w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-sm ${getAvatarColor(c.nome)}`}>
-                      {getInitials(c.nome)}
+          <div className="grid gap-3 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+            {candidatos.map(c => (
+              <Link key={c.id} to={`/ats/candidatos/${c.id}`}>
+                <Card className="hover:shadow-lg transition-shadow cursor-pointer group h-full flex flex-col">
+                  <CardContent className="pt-4 pb-4 flex flex-col h-full">
+                    <div className="flex flex-col items-center gap-2 mb-3">
+                      {/* Avatar */}
+                      <div className={`w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-sm ${getAvatarColor(c.nome)}`}>
+                        {getInitials(c.nome)}
+                      </div>
+
+                      {/* Nome */}
+                      <h3 className="text-sm font-semibold text-center line-clamp-2">{c.nome}</h3>
                     </div>
-                    
-                    {/* Nome */}
-                    <h3 className="text-sm font-semibold text-center line-clamp-2">{c.nome}</h3>
-                  </div>
 
-                  {/* Status / Etapa badge */}
-                  <div className="mb-3">
-                    {(() => {
-                      const statusKey = normalizeEnumValue(c.status)
-                      const etapaNome = c.etapa_atual || c.etapa_atual_nome
-                      const statusLabel = etapaNome || STATUS_LABELS[statusKey] || formatEnumLabel(statusKey)
-                      return (
-                        <Badge className={`${STATUS_COLORS[statusKey] || 'bg-blue-100 text-blue-800'} text-xs w-full justify-center truncate`} title={statusLabel}>
-                          {statusLabel || 'Inscrito'}
-                        </Badge>
-                      )
-                    })()}
-                  </div>
-
-                  {/* Informações compactas */}
-                  <div className="flex-1 text-xs text-muted-foreground space-y-1 mb-3">
-                    {(c.cidade || c.estado) && (
-                      <div className="flex items-center gap-1 text-foreground/80 font-medium">
-                        <MapPin className="w-3 h-3 shrink-0 text-primary" />
-                        <span className="truncate">{[c.cidade, c.estado].filter(Boolean).join(' - ')}</span>
-                      </div>
-                    )}
-                    {c.email && (
-                      <div className="flex items-start gap-1">
-                        <Mail className="w-3 h-3 shrink-0 mt-0.5" />
-                        <span className="truncate">{c.email}</span>
-                      </div>
-                    )}
-                    {c.telefone && (
-                      <div className="flex items-center gap-1">
-                        <Phone className="w-3 h-3 shrink-0" />
-                        <span className="truncate">{c.telefone}</span>
-                      </div>
-                    )}
-                    {c.vaga_titulo && (
-                      <div className="flex items-start gap-1">
-                        <Briefcase className="w-3 h-3 shrink-0 mt-0.5" />
-                        <span className="truncate">{c.vaga_titulo}</span>
-                      </div>
-                    )}
-                    {c.cnh && (
-                      <div className="flex items-center gap-1">
-                        <FileText className="w-3 h-3 shrink-0" />
-                        <span className="truncate">CNH: {c.cnh}</span>
-                      </div>
-                    )}
-                    {c.disponibilidade_inicio && (
-                      <div className="flex items-center gap-1">
-                        <Clock className="w-3 h-3 shrink-0" />
-                        <span className="truncate">Disp: {c.disponibilidade_inicio}</span>
-                      </div>
-                    )}
-                  </div>
-
-                  {/* Footer com data */}
-                  {c.data_candidatura && (
-                    <div className="text-xs text-muted-foreground flex items-center gap-1 pt-2 border-t">
-                      <Calendar className="w-3 h-3 shrink-0" />
-                      {new Date(c.data_candidatura).toLocaleDateString('pt-BR')}
+                    {/* Status / Etapa badge */}
+                    <div className="mb-3">
+                      {(() => {
+                        const statusKey = normalizeEnumValue(c.status)
+                        const etapaNome = c.etapa_atual || c.etapa_atual_nome
+                        const statusLabel = etapaNome || STATUS_LABELS[statusKey] || formatEnumLabel(statusKey)
+                        return (
+                          <Badge className={`${STATUS_COLORS[statusKey] || 'bg-blue-100 text-blue-800'} text-xs w-full justify-center truncate`} title={statusLabel}>
+                            {statusLabel || 'Inscrito'}
+                          </Badge>
+                        )
+                      })()}
                     </div>
-                  )}
-                </CardContent>
-              </Card>
-            </Link>
-          ))}
-        </div>
 
-        {/* Paginação simples */}
-        <div className="flex items-center justify-between mt-4">
-          <div className="text-sm text-muted-foreground">
-            {total} candidato{total !== 1 ? 's' : ''}
+                    {/* Informações compactas */}
+                    <div className="flex-1 text-xs text-muted-foreground space-y-1 mb-3">
+                      {(c.cidade || c.estado) && (
+                        <div className="flex items-center gap-1 text-foreground/80 font-medium">
+                          <MapPin className="w-3 h-3 shrink-0 text-primary" />
+                          <span className="truncate">{[c.cidade, c.estado].filter(Boolean).join(' - ')}</span>
+                        </div>
+                      )}
+                      {c.email && (
+                        <div className="flex items-start gap-1">
+                          <Mail className="w-3 h-3 shrink-0 mt-0.5" />
+                          <span className="truncate">{c.email}</span>
+                        </div>
+                      )}
+                      {c.telefone && (
+                        <div className="flex items-center gap-1">
+                          <Phone className="w-3 h-3 shrink-0" />
+                          <span className="truncate">{c.telefone}</span>
+                        </div>
+                      )}
+                      {c.vaga_titulo && (
+                        <div className="flex items-start gap-1">
+                          <Briefcase className="w-3 h-3 shrink-0 mt-0.5" />
+                          <span className="truncate">{c.vaga_titulo}</span>
+                        </div>
+                      )}
+                      {c.cnh && (
+                        <div className="flex items-center gap-1">
+                          <FileText className="w-3 h-3 shrink-0" />
+                          <span className="truncate">CNH: {c.cnh}</span>
+                        </div>
+                      )}
+                      {c.disponibilidade_inicio && (
+                        <div className="flex items-center gap-1">
+                          <Clock className="w-3 h-3 shrink-0" />
+                          <span className="truncate">Disp: {c.disponibilidade_inicio}</span>
+                        </div>
+                      )}
+                    </div>
+
+                    {/* Footer com data */}
+                    {c.data_candidatura && (
+                      <div className="text-xs text-muted-foreground flex items-center gap-1 pt-2 border-t">
+                        <Calendar className="w-3 h-3 shrink-0" />
+                        {new Date(c.data_candidatura).toLocaleDateString('pt-BR')}
+                      </div>
+                    )}
+                  </CardContent>
+                </Card>
+              </Link>
+            ))}
           </div>
-          <div className="flex items-center gap-2">
-            <Button size="sm" variant="outline" onClick={() => setPage(p => Math.max(1, p - 1))} disabled={page <= 1}>
-              Anterior
-            </Button>
-            <div className="text-sm">Página {page} {perPage ? `- ${perPage} por página` : ''}</div>
-            <Button size="sm" variant="outline" onClick={() => setPage(p => p + 1)} disabled={page * perPage >= total}>
-              Próximo
-            </Button>
-            <Select value={String(perPage)} onValueChange={v => { setPerPage(Number(v)); setPage(1); }}>
-              <SelectTrigger className="w-[80px]">
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="10">10</SelectItem>
-                <SelectItem value="20">20</SelectItem>
-                <SelectItem value="50">50</SelectItem>
-                <SelectItem value="100">100</SelectItem>
-              </SelectContent>
-            </Select>
+
+          {/* Paginação simples */}
+          <div className="flex items-center justify-between mt-4">
+            <div className="text-sm text-muted-foreground">
+              {total} candidato{total !== 1 ? 's' : ''}
+            </div>
+            <div className="flex items-center gap-2">
+              <Button size="sm" variant="outline" onClick={() => setPage(p => Math.max(1, p - 1))} disabled={page <= 1}>
+                Anterior
+              </Button>
+              <div className="text-sm">Página {page} {perPage ? `- ${perPage} por página` : ''}</div>
+              <Button size="sm" variant="outline" onClick={() => setPage(p => p + 1)} disabled={page * perPage >= total}>
+                Próximo
+              </Button>
+              <Select value={String(perPage)} onValueChange={v => { setPerPage(Number(v)); setPage(1); }}>
+                <SelectTrigger className="w-[80px]">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="10">10</SelectItem>
+                  <SelectItem value="20">20</SelectItem>
+                  <SelectItem value="50">50</SelectItem>
+                  <SelectItem value="100">100</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
           </div>
-        </div>
         </>
       )}
     </div>

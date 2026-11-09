@@ -26,6 +26,7 @@ import {
   Cell
 } from 'recharts';
 import ApiService from '@/lib/api';
+import { toast } from 'sonner';
 
 const COLORS = ['#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#6B4F4F', '#ec4899'];
 
@@ -82,8 +83,7 @@ export default function DashboardSuperAdmin() {
       // console.log('[DashboardSuperAdmin] ✓ Todos os dados carregados com sucesso!');
 
     } catch (error) {
-      // console.error('[DashboardSuperAdmin] ✗ Erro ao carregar dados:', error);
-      alert(`Erro ao carregar dados do Super Admin Dashboard:\n\n${error.message}\n\nVerifique se:\n1. O backend está rodando\n2. Você está logado como SUPERADMIN`);
+      toast.error(`Erro ao carregar dados do Dashboard Super Admin: ${error.message || 'Erro desconhecido'}`);
     } finally {
       setLoading(false);
     }

@@ -81,7 +81,7 @@ def login():
         if not dados.get('senha'):
             return jsonify({'erro': 'Senha é obrigatória'}), 400
 
-        email = dados['email']
+        email = dados['email'].strip().lower()
         senha = dados['senha']
 
         # Fast-path cache to absorb concurrent login spikes for same credentials.

@@ -7,6 +7,7 @@ import { Label } from '@/components/ui/label'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Badge } from '@/components/ui/badge'
+import { Progress } from '@/components/ui/progress'
 import { Separator } from '@/components/ui/separator'
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import {
@@ -17,6 +18,7 @@ import {
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useEmpresa } from '@/contexts/EmpresaContext'
 import api from '@/lib/api'
+import { toast } from 'sonner'
 
 const STEPS = [
   { id: 1, title: 'Informações Básicas', icon: Briefcase },
@@ -278,7 +280,7 @@ export default function CriarVaga() {
       setForm(normalized)
     } catch (err) {
       console.error('Erro ao carregar vaga:', err)
-      alert(`Erro ao carregar vaga: ${err.message || 'Erro desconhecido'}`)
+      toast.error(`Erro ao carregar vaga: ${err.message || 'Erro desconhecido'}`)
     }
   }
 
@@ -1055,54 +1057,69 @@ export default function CriarVaga() {
         <h1 className="text-3xl font-bold">{isEditing ? 'Editar Vaga' : 'Criar Nova Vaga'}</h1>
       </div>
 
-      {/* Stepper */}
-      <Card className="border-0 shadow-sm bg-gradient-to-r from-[#483434]/5 to-[#483434]/5">
-        <CardContent className="pt-6 pb-6">
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3">
-            {visibleSteps.map((step) => {
-              const Icon = step.icon
-              const isActive = currentStep === step.id
-              const isCompleted = step.id < currentStep
-              
-              return (
-                <button
-                  key={step.id}
-                  onClick={() => setCurrentStep(step.id)}
-                  className={`flex flex-col items-center gap-2 p-3 rounded-lg transition-all duration-200 ${
-                    isActive
-                      ? 'bg-white border-2 border-[#483434] shadow-md'
-                      : isCompleted
-                      ? 'bg-green-50 border-2 border-green-300 hover:shadow-md'
-                      : 'bg-white border-2 border-gray-200 hover:border-[#483434]/30 hover:shadow-sm'
-                  }`}
-                  title={step.title}
-                >
-                  <div className={`flex items-center justify-center w-8 h-8 rounded-full transition-colors ${
-                    isActive
-                      ? 'bg-[#483434] text-white'
-                      : isCompleted
-                      ? 'bg-green-400 text-white'
-                      : 'bg-gray-100 text-gray-600'
-                  }`}>
-                    {isCompleted ? (
-                      <Check className="w-4 h-4" />
-                    ) : (
-                      <Icon className="w-4 h-4" />
-                    )}
-                  </div>
-                  <span className={`text-xs font-medium text-center leading-tight ${
-                    isActive
-                      ? 'text-[#483434]'
-                      : 'text-gray-600'
-                  }`}>
-                    {step.title}
+      {/* Stepper Moderno e Compacto */}
+      {(() => {
+        const currentStepIndex = visibleSteps.findIndex(s => s.id === currentStep)
+        const progressPercent = Math.round(((currentStepIndex + 1) / visibleSteps.length) * 100)
+        const currentStepObj = STEPS.find(s => s.id === currentStep)
+
+        return (
+          <Card className="border shadow-xs bg-white">
+            <CardContent className="p-4 space-y-3">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-[#483434] text-white">
+                    Passo {currentStepIndex + 1} de {visibleSteps.length}
                   </span>
-                </button>
-              )
-            })}
-          </div>
-        </CardContent>
-      </Card>
+                  <h2 className="text-sm font-bold text-foreground">
+                    {currentStepObj?.title}
+                  </h2>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="text-xs font-medium text-muted-foreground">Progresso</span>
+                  <Badge variant="outline" className="text-xs font-semibold">
+                    {progressPercent}%
+                  </Badge>
+                </div>
+              </div>
+
+              <Progress value={progressPercent} className="h-2 bg-slate-100" />
+
+              {/* Lista rolável de etapas para acesso rápido */}
+              <div className="flex items-center gap-2 overflow-x-auto pb-1 pt-1 [scrollbar-width:thin]">
+                {visibleSteps.map((step, idx) => {
+                  const Icon = step.icon
+                  const isActive = currentStep === step.id
+                  const isCompleted = step.id < currentStep
+
+                  return (
+                    <button
+                      key={step.id}
+                      type="button"
+                      onClick={() => setCurrentStep(step.id)}
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium shrink-0 transition-all ${
+                        isActive
+                          ? 'bg-[#483434] text-white shadow-xs'
+                          : isCompleted
+                          ? 'bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100'
+                          : 'bg-slate-50 text-slate-600 border border-slate-200 hover:bg-slate-100'
+                      }`}
+                      title={step.title}
+                    >
+                      {isCompleted ? (
+                        <Check className="w-3.5 h-3.5 text-emerald-600" />
+                      ) : (
+                        <Icon className="w-3.5 h-3.5 opacity-80" />
+                      )}
+                      <span>{idx + 1}. {step.title}</span>
+                    </button>
+                  )
+                })}
+              </div>
+            </CardContent>
+          </Card>
+        )
+      })()}
 
       {/* Form Content */}
       <Card className="border-0 shadow-md">

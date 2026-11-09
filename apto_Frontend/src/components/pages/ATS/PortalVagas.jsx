@@ -121,7 +121,7 @@ const JobCard = ({ job }) => {
 
       <div className="flex flex-wrap gap-x-4 gap-y-2 text-slate-600 text-[13px] mb-4 relative z-10">
         <p className="flex items-center gap-1.5" itemProp="jobLocation" itemScope itemType="https://schema.org/Place">
-          <MapPin className="w-3.5 h-3.5 text-[#EED6C4]" /> 
+          <MapPin className="w-3.5 h-3.5 text-[#483434]/70" /> 
           <span itemProp="address">{job.location || 'Cuiabá - MT'}</span>
         </p>
         <p className="flex items-center gap-1.5 font-bold text-[#483434]">
@@ -151,7 +151,7 @@ const JobCard = ({ job }) => {
             {job.codigo}
           </Badge>
         )}
-        <Badge variant="secondary" className="bg-[#EED6C4]/10 text-[#EED6C4] border-none capitalize px-3 py-0.5">{job.mode || 'Presencial'}</Badge>
+        <Badge variant="secondary" className="bg-[#FFF3E4] text-[#483434] border border-[#EED6C4] font-medium capitalize px-3 py-0.5">{job.mode || 'Presencial'}</Badge>
         <Badge variant="secondary" className="bg-slate-100 text-slate-600 border-none capitalize px-3 py-0.5">{job.type || 'CLT'}</Badge>
         <Badge variant="secondary" className="bg-slate-100 text-slate-600 border-none capitalize px-3 py-0.5">{job.area || 'Geral'}</Badge>
       </div>

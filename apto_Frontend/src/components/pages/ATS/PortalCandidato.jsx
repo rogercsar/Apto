@@ -12,6 +12,7 @@ import DetalhesVagaCandidatura from './Portal/DetalhesVagaCandidatura'
 import Configuracoes from './Portal/Configuracoes'
 import Sidebar from './Portal/Common/Sidebar'
 import GoogleTranslate from '@/components/GoogleTranslate'
+import { toast } from 'sonner'
 import { clearCandidatoAccessToken, clearCandidatoId, clearCandidatoRefreshToken, getCandidatoAccessToken } from '@/lib/tokenStorage'
 
 export default function PortalCandidato() {
@@ -19,7 +20,6 @@ export default function PortalCandidato() {
   const location = useLocation()
   const [loading, setLoading] = useState(true)
   const [salvando, setSalvando] = useState(false)
-  const [feedbackMsg, setFeedbackMsg] = useState(null)
   const [sidebarOpen, setSidebarOpen] = useState(true)
 
   const pathParts = location.pathname.split('/')
@@ -167,15 +167,13 @@ export default function PortalCandidato() {
   const handleSalvarPessoal = async (dadosAtualizados) => {
     try {
       setSalvando(true)
-      setFeedbackMsg(null)
       await api.updatePerfilCandidato(dadosAtualizados)
       setCandidato({ ...candidato, ...dadosAtualizados })
       setEditandoPessoal(false)
-      setFeedbackMsg({ tipo: 'sucesso', msg: 'Perfil atualizado com sucesso!' })
-      setTimeout(() => setFeedbackMsg(null), 3000)
+      toast.success('Perfil atualizado com sucesso!')
     } catch (err) {
       console.error('Erro ao salvar:', err)
-      setFeedbackMsg({ tipo: 'erro', msg: 'Erro ao salvar. Tente novamente.' })
+      toast.error('Erro ao salvar perfil. Tente novamente.')
     } finally {
       setSalvando(false)
     }
@@ -184,15 +182,13 @@ export default function PortalCandidato() {
   const handleSalvarExperiencias = async (dadosAtualizados) => {
     try {
       setSalvando(true)
-      setFeedbackMsg(null)
       await api.updatePerfilCandidato(dadosAtualizados)
       setCandidato({ ...candidato, ...dadosAtualizados })
       setEditandoExperiencias(false)
-      setFeedbackMsg({ tipo: 'sucesso', msg: 'Experiências atualizadas!' })
-      setTimeout(() => setFeedbackMsg(null), 3000)
+      toast.success('Experiências atualizadas com sucesso!')
     } catch (err) {
       console.error('Erro ao salvar:', err)
-      setFeedbackMsg({ tipo: 'erro', msg: 'Erro ao salvar.' })
+      toast.error('Erro ao salvar experiências. Tente novamente.')
     } finally {
       setSalvando(false)
     }
@@ -201,15 +197,13 @@ export default function PortalCandidato() {
   const handleSalvarEscolaridade = async (dadosAtualizados) => {
     try {
       setSalvando(true)
-      setFeedbackMsg(null)
       await api.updatePerfilCandidato(dadosAtualizados)
       setCandidato({ ...candidato, ...dadosAtualizados })
       setEditandoEscolaridade(false)
-      setFeedbackMsg({ tipo: 'sucesso', msg: 'Formação atualizada!' })
-      setTimeout(() => setFeedbackMsg(null), 3000)
+      toast.success('Formação acadêmica atualizada com sucesso!')
     } catch (err) {
       console.error('Erro ao salvar:', err)
-      setFeedbackMsg({ tipo: 'erro', msg: 'Erro ao salvar.' })
+      toast.error('Erro ao salvar formação. Tente novamente.')
     } finally {
       setSalvando(false)
     }
@@ -261,24 +255,9 @@ export default function PortalCandidato() {
         </div>
 
         <div className="flex-1 p-4 lg:p-6">
-          {feedbackMsg && (
-            <div className={`mb-6 p-4 rounded-xl border flex items-center gap-3 text-sm font-semibold animate-in fade-in slide-in-from-top-4 duration-300 ${
-              feedbackMsg.tipo === 'sucesso' ? 'bg-emerald-50 border-emerald-200 text-emerald-800' :
-              feedbackMsg.tipo === 'aviso' ? 'bg-amber-50 border-amber-200 text-amber-800' :
-              'bg-rose-50 border-rose-200 text-rose-800'
-            }`}>
-              <div className={`w-2 h-2 rounded-full ${
-                feedbackMsg.tipo === 'sucesso' ? 'bg-emerald-500' :
-                feedbackMsg.tipo === 'aviso' ? 'bg-amber-500' :
-                'bg-rose-500'
-              }`} />
-              <span className="flex-1">{feedbackMsg.msg}</span>
-              <button onClick={() => setFeedbackMsg(null)} className="text-slate-400 hover:text-slate-600 font-bold">✕</button>
-            </div>
-          )}
           <Routes>
             <Route path="/" element={<Dashboard candidato={candidato} stats={stats} candidaturas={candidaturas} onViewVaga={(c) => navigate(`/portal-candidato/candidaturas/${c.vaga_id || c.id}`)} />} />
-            <Route path="/perfil" element={<PerfilPessoal candidato={candidato} salvando={salvando} editando={editandoPessoal} editandoExperiencias={editandoExperiencias} editandoEscolaridade={editandoEscolaridade} onEditar={() => setEditandoPessoal(true)} onEditarExperiencias={() => setEditandoExperiencias(true)} onCancelarExperiencias={() => setEditandoExperiencias(false)} onEditarEscolaridade={() => setEditandoEscolaridade(true)} onCancelarEscolaridade={() => setEditandoEscolaridade(false)} onCancelar={() => setEditandoPessoal(false)} onSalvar={handleSalvarPessoal} onSalvarExperiencias={handleSalvarExperiencias} onSalvarEscolaridade={handleSalvarEscolaridade} feedbackMsg={feedbackMsg} />} />
+            <Route path="/perfil" element={<PerfilPessoal candidato={candidato} salvando={salvando} editando={editandoPessoal} editandoExperiencias={editandoExperiencias} editandoEscolaridade={editandoEscolaridade} onEditar={() => setEditandoPessoal(true)} onEditarExperiencias={() => setEditandoExperiencias(true)} onCancelarExperiencias={() => setEditandoExperiencias(false)} onEditarEscolaridade={() => setEditandoEscolaridade(true)} onCancelarEscolaridade={() => setEditandoEscolaridade(false)} onCancelar={() => setEditandoPessoal(false)} onSalvar={handleSalvarPessoal} onSalvarExperiencias={handleSalvarExperiencias} onSalvarEscolaridade={handleSalvarEscolaridade} />} />
             <Route path="/pessoal" element={<Navigate to="/portal-candidato/perfil" replace />} />
             <Route path="/profissional" element={<Navigate to="/portal-candidato/perfil" replace />} />
             <Route path="/candidaturas" element={<Candidaturas candidaturas={candidaturas} stats={stats} onViewVaga={(c) => navigate(`/portal-candidato/candidaturas/${c.vaga_id || c.id}`)} />} />

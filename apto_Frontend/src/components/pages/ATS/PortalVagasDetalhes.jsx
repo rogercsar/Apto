@@ -562,21 +562,21 @@ const PortalVagasDetalhes = () => {
                                     </p>
                                 )}
 
-                                <div className="flex flex-wrap justify-center md:justify-start items-center gap-x-6 gap-y-3 text-white/60 font-medium text-sm">
+                                <div className="flex flex-wrap justify-center md:justify-start items-center gap-x-6 gap-y-3 text-white/80 font-medium text-sm">
                                     <span className="flex items-center gap-2">
-                                        <Building2 size={16} className="text-[#483434]" />
+                                        <Building2 size={16} className="text-[#EED6C4]" />
                                         {job.razao_social || job.company || recruiterProfile?.company || 'Empresa Confidencial'}
                                     </span>
                                     <span className="flex items-center gap-2">
-                                        <MapPin size={16} className="text-[#483434]" />
+                                        <MapPin size={16} className="text-[#EED6C4]" />
                                         {job.location}
                                     </span>
                                     <span className="flex items-center gap-2">
-                                        <Calendar size={16} />
+                                        <Calendar size={16} className="text-[#EED6C4]" />
                                         {job.createdAt ? new Date(job.createdAt).toLocaleDateString('pt-BR') : '-'}
                                     </span>
                                     <span className="flex items-center gap-2 font-bold text-[#86efac]">
-                                        <DollarSign size={16} />
+                                        <DollarSign size={16} className="text-[#86efac]" />
                                         {formatSalary(job.salaryMin, job.salaryMax)}
                                     </span>
                                 </div>
@@ -651,7 +651,7 @@ const PortalVagasDetalhes = () => {
                         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                             {[
                                 { icon: Briefcase, label: "Modelo", value: job.mode, color: "text-[#483434] bg-[#483434]/5" },
-                                { icon: Plus, label: "Regime", value: job.type, color: "text-[#EED6C4] bg-[#EED6C4]/10" },
+                                { icon: Plus, label: "Regime", value: job.type, color: "text-emerald-700 bg-emerald-50" },
                                 { icon: ShieldCheck, label: "Setor", value: job.area, color: "text-sky-600 bg-sky-50" },
                                 { icon: GraduationCap, label: "Escolaridade", value: job.education || 'Não informada', color: "text-purple-600 bg-purple-50" },
                                 { icon: Clock, label: "Experiência", value: job.experience ? `${job.experience} meses` : 'Não informada', color: "text-amber-600 bg-amber-50" },
