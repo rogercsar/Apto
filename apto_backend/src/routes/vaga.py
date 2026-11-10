@@ -845,7 +845,10 @@ def listar_candidatos_com_score(usuario, vaga_id):
         return jsonify({'erro': str(e)}), 404
     except Exception as e:
         print(f"[VAGA] Erro em listar_candidatos_com_score: {str(e)}")
-        return jsonify({'erro': f'Erro ao listar candidatos: {str(e)}'}), 500@vaga_bp.route('/vagas/<int:vaga_id>/candidatos/importar', methods=['POST'])
+        return jsonify({'erro': f'Erro ao listar candidatos: {str(e)}'}), 500
+
+
+@vaga_bp.route('/vagas/<int:vaga_id>/candidatos/importar', methods=['POST'])
 @requer_autenticacao
 @apenas_admin_ou_analista
 def importar_candidatos(usuario, vaga_id):

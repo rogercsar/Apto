@@ -410,7 +410,8 @@ export default function CriarVaga() {
       }
     } catch (err) {
       console.error('❌ Erro ao salvar vaga:', err)
-      alert(`Erro ao salvar: ${err.message || 'Erro desconhecido'}`)
+      const msg = err?.data?.erro || err?.message || 'Erro desconhecido ao salvar vaga.'
+      toast.error(`Erro ao salvar: ${msg}`)
     } finally {
       setSaving(false)
     }

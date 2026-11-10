@@ -48,6 +48,7 @@ import {
   BarChart3,
 } from 'lucide-react'
 import api from '@/lib/api'
+import { toast } from 'sonner'
 import { useAuth } from '@/contexts/AuthContext'
 import { useEmpresa } from '@/contexts/EmpresaContext'
 import { formatarDataBR, toDateInputValue as toDateInput, calculateAge } from '@/utils/dateUtils'
@@ -490,7 +491,7 @@ export default function CandidatoDetalhes() {
 
   const iniciarEdicao = () => {
     if (!canEditCandidato) {
-      alert('Sem permissão para editar candidatos.')
+      toast.warning('Sem permissão para editar candidatos.')
       return
     }
     if (!candidato) return
@@ -505,12 +506,12 @@ export default function CandidatoDetalhes() {
 
   const salvarEdicao = async () => {
     if (!canSalvarCandidato) {
-      alert('Sem permissão para salvar alterações de candidato.')
+      toast.warning('Sem permissão para salvar alterações de candidato.')
       return
     }
 
     if (!formEdit.nome || !formEdit.email || !formEdit.telefone || !formEdit.data_nascimento || !formEdit.cpf) {
-      alert('Preencha os campos obrigatorios: nome, email, celular, data de nascimento e CPF.')
+      toast.warning('Preencha os campos obrigatórios: nome, email, celular, data de nascimento e CPF.')
       return
     }
 
@@ -531,6 +532,7 @@ export default function CandidatoDetalhes() {
       if (isNovo) {
         const resp = await api.createCandidato(payload)
         const novoId = resp?.candidato?.id
+        toast.success('Candidato cadastrado com sucesso!')
         if (novoId) {
           navigate(`/ats/candidatos/${novoId}`)
         } else {
@@ -540,15 +542,17 @@ export default function CandidatoDetalhes() {
       }
 
       await api.updateCandidato(id, payload)
+      toast.success('Candidato atualizado com sucesso!')
       setEditando(false)
       await loadCandidato()
     } catch (err) {
       console.error('Erro ao salvar candidato:', err)
       if (err?.status === 401 && String(err?.message || '').toLowerCase().includes('empresa')) {
-        alert('Seu usuário está sem empresa vinculada para ATS. Se for SUPERADMIN, informe o campo Empresa ID e tente novamente.')
+        toast.error('Seu usuário está sem empresa vinculada para ATS. Se for SUPERADMIN, informe o campo Empresa ID e tente novamente.')
         return
       }
-      alert(`Erro ao salvar candidato: ${err.message}`)
+      const msg = err?.data?.erro || err?.message || 'Erro desconhecido ao salvar candidato.'
+      toast.error(`Erro ao salvar candidato: ${msg}`)
     } finally {
       setSaving(false)
     }
@@ -567,9 +571,10 @@ export default function CandidatoDetalhes() {
       setNovaAnotacao('')
       const data = await api.getAnotacoesCandidato(candidato.id)
       setAnotacoes(Array.isArray(data) ? data : data?.anotacoes || [])
+      toast.success('Anotação adicionada com sucesso!')
     } catch (err) {
       console.error('Erro ao criar anotacao:', err)
-      alert(`Erro ao criar anotacao: ${err.message}`)
+      toast.error(`Erro ao criar anotação: ${err.message}`)
     } finally {
       setSavingAnotacao(false)
     }
@@ -577,44 +582,46 @@ export default function CandidatoDetalhes() {
 
   const editarAnotacao = async (anotacao) => {
     if (!canManageAnotacoes) {
-      alert('Sem permissão para gerenciar anotações.')
+      toast.warning('Sem permissão para gerenciar anotações.')
       return
     }
 
     const textoAtual = anotacao?.conteudo || ''
-    const novoTexto = window.prompt('Editar anotacao:', textoAtual)
+    const novoTexto = window.prompt('Editar anotação:', textoAtual)
     if (novoTexto === null) return
 
     try {
       await api.updateAnotacaoCandidato(candidato.id, anotacao.id, { conteudo: novoTexto })
       const data = await api.getAnotacoesCandidato(candidato.id)
       setAnotacoes(Array.isArray(data) ? data : data?.anotacoes || [])
+      toast.success('Anotação atualizada!')
     } catch (err) {
       console.error('Erro ao editar anotacao:', err)
-      alert(`Erro ao editar anotacao: ${err.message}`)
+      toast.error(`Erro ao editar anotação: ${err.message}`)
     }
   }
 
   const deletarAnotacao = async (anotacaoId) => {
     if (!canManageAnotacoes) {
-      alert('Sem permissão para gerenciar anotações.')
+      toast.warning('Sem permissão para gerenciar anotações.')
       return
     }
 
-    if (!window.confirm('Excluir esta anotacao?')) return
+    if (!window.confirm('Excluir esta anotação?')) return
     try {
       await api.deleteAnotacaoCandidato(candidato.id, anotacaoId)
       const data = await api.getAnotacoesCandidato(candidato.id)
       setAnotacoes(Array.isArray(data) ? data : data?.anotacoes || [])
+      toast.success('Anotação excluída.')
     } catch (err) {
       console.error('Erro ao excluir anotacao:', err)
-      alert(`Erro ao excluir anotacao: ${err.message}`)
+      toast.error(`Erro ao excluir anotação: ${err.message}`)
     }
   }
 
   const adicionarExperiencia = () => {
     if (!novaExperiencia.empresa || !novaExperiencia.cargo) {
-      alert('Preencha Empresa e Cargo')
+      toast.warning('Preencha Empresa e Cargo')
       return
     }
     if (editandoExperienciaIdx !== null) {
@@ -643,7 +650,7 @@ export default function CandidatoDetalhes() {
 
   const adicionarEscolaridade = () => {
     if (!novaEscolaridade.instituicao || !novaEscolaridade.curso) {
-      alert('Preencha Instituição e Curso')
+      toast.warning('Preencha Instituição e Curso')
       return
     }
     const itemToAdd = {
@@ -685,7 +692,7 @@ export default function CandidatoDetalhes() {
   const moverEtapa = async () => {
 
     if (!etapaDestino.trim() || !candidato?.id) {
-      alert('Informe a etapa de destino.')
+      toast.warning('Informe a etapa de destino.')
       return
     }
 
@@ -695,13 +702,14 @@ export default function CandidatoDetalhes() {
         resultado: resultadoEtapa,
         observacao: observacaoMover,
       })
+      toast.success('Candidato movido com sucesso!')
       setMoverDialogOpen(false)
       setEtapaDestino('')
       setObservacaoMover('')
       await loadCandidato()
     } catch (err) {
       console.error('Erro ao mover candidato:', err)
-      alert(`Erro ao mover candidato: ${err.message}`)
+      toast.error(`Erro ao mover candidato: ${err.message}`)
     }
   }
 
@@ -721,19 +729,21 @@ export default function CandidatoDetalhes() {
 
   const salvarProcesso = async () => {
     if (!formProcesso.titulo) {
-      alert('O título é obrigatório')
+      toast.warning('O título é obrigatório')
       return
     }
     try {
       if (processoEditando) {
         await api.updateProcessoJuridico(id, processoEditando.id, formProcesso)
+        toast.success('Processo jurídico atualizado!')
       } else {
         await api.createProcessoJuridico(id, formProcesso)
+        toast.success('Processo jurídico cadastrado!')
       }
       setProcessoDialogOpen(false)
       loadProcessos()
     } catch (err) {
-      alert(`Erro ao salvar processo: ${err.message}`)
+      toast.error(`Erro ao salvar processo: ${err.message}`)
     }
   }
 
@@ -813,11 +823,11 @@ export default function CandidatoDetalhes() {
     try {
       setLoadingProcessos(true)
       const res = await api.importarProcessosJuridicos(id, file)
-      alert(res.mensagem || 'Importação concluída com sucesso!')
+      toast.success(res.mensagem || 'Importação concluída com sucesso!')
       loadProcessos()
     } catch (err) {
       console.error('Erro na importação:', err)
-      alert(`Erro ao importar processos: ${err.message}`)
+      toast.error(`Erro ao importar processos: ${err.message}`)
     } finally {
       setLoadingProcessos(false)
       // Limpa o input
@@ -829,9 +839,10 @@ export default function CandidatoDetalhes() {
     if (!window.confirm('Excluir este processo jurídico?')) return
     try {
       await api.deleteProcessoJuridico(id, processoId)
+      toast.success('Processo jurídico excluído.')
       loadProcessos()
     } catch (err) {
-      alert(`Erro ao excluir processo: ${err.message}`)
+      toast.error(`Erro ao excluir processo: ${err.message}`)
     }
   }
 
@@ -1048,7 +1059,7 @@ export default function CandidatoDetalhes() {
       })
     } else {
       navigator.clipboard.writeText(text)
-      alert('Dados do processo copiados para a área de transferência')
+      toast.success('Dados do processo copiados para a área de transferência')
     }
   }
 
