@@ -103,12 +103,13 @@ export default function EmpresaEdicao() {
   }, [id, isNovo])
 
   useEffect(() => {
-    setForm((prev) => ({
-      ...prev,
-      // preserve existing tipo when switching context; only update parent link
-      empresa_pai_id: empresaSelecionada?.id || prev.empresa_pai_id || '',
-    }))
-  }, [empresaSelecionada?.id])
+    if (isNovo && empresaSelecionada?.id) {
+      setForm((prev) => ({
+        ...prev,
+        empresa_pai_id: prev.tipo === 'FILIAL' ? String(empresaSelecionada.id) : '',
+      }))
+    }
+  }, [empresaSelecionada?.id, isNovo])
 
   const loadEmpresa = async (empresaIdParam) => {
     try {
@@ -120,8 +121,8 @@ export default function EmpresaEdicao() {
         razao_social: full.razao_social || full.nome || '',
         nome_fantasia: full.nome_fantasia || '',
         cnpj: full.cnpj || '',
-        tipo: 'MATRIZ',
-        empresa_pai_id: empresaSelecionada?.id || '',
+        tipo: full.tipo || 'MATRIZ',
+        empresa_pai_id: full.empresa_pai_id ? String(full.empresa_pai_id) : '',
         status: full.status || 'ATIVA',
         telefone: full.telefone || '',
         email: full.email || '',
@@ -245,11 +246,20 @@ export default function EmpresaEdicao() {
       }
     }
 
+    const currentTipo = form.tipo || 'MATRIZ'
+    let calculatedEmpresaPaiId = null
+    if (currentTipo === 'FILIAL') {
+      const raw = form.empresa_pai_id || (isNovo ? empresaSelecionada?.id : null)
+      if (raw && Number(raw) !== Number(empresaId)) {
+        calculatedEmpresaPaiId = Number(raw)
+      }
+    }
+
     const payload = {
       ...form,
       nome: nomeNormalizado,
-      tipo: form.tipo || 'MATRIZ',
-      empresa_pai_id: form.tipo === 'FILIAL' ? (form.empresa_pai_id || empresaSelecionada?.id || null) : (form.empresa_pai_id || null),
+      tipo: currentTipo,
+      empresa_pai_id: calculatedEmpresaPaiId,
       endereco: upper(form.endereco),
       bairro: upper(form.bairro),
       cidade: upper(form.cidade),
@@ -285,7 +295,8 @@ export default function EmpresaEdicao() {
       
       navigate('/ats/empresas')
     } catch (err) {
-      toast({ title: 'Erro ao salvar', description: err?.message || 'Erro ao salvar empresa.', variant: 'destructive' })
+      const msgErro = err?.data?.erro || err?.data?.mensagem || err?.message || 'Erro ao salvar empresa.'
+      toast({ title: 'Erro ao salvar', description: msgErro, variant: 'destructive' })
     } finally {
       setSaving(false)
     }
@@ -412,7 +423,9 @@ export default function EmpresaEdicao() {
               <Select value={form.tipo || 'MATRIZ'} onValueChange={(v) => setForm((prev) => ({
                 ...prev,
                 tipo: v,
-                empresa_pai_id: v === 'FILIAL' && !prev.empresa_pai_id ? (empresaSelecionada?.id || '') : prev.empresa_pai_id,
+                empresa_pai_id: v === 'FILIAL'
+                  ? (prev.empresa_pai_id || (empresaSelecionada?.id && Number(empresaSelecionada.id) !== Number(empresaId) ? String(empresaSelecionada.id) : ''))
+                  : '',
               }))}>
                 <SelectTrigger><SelectValue /></SelectTrigger>
                 <SelectContent>

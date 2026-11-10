@@ -103,7 +103,9 @@ export default function UnidadeEdicao() {
 
       const unidade = await api.getUnidade(Number(id))
       // empresa_pai_id é a empresa mãe da filial
-      setFormEmpresaId(empresaSelecionada?.id || unidade.empresa_pai_id || unidade.empresa_id || null)
+      const rawPai = unidade.empresa_pai_id || unidade.empresa_id
+      const fallbackPai = empresaSelecionada?.id && Number(empresaSelecionada.id) !== Number(id) ? empresaSelecionada.id : null
+      setFormEmpresaId(rawPai || fallbackPai || null)
       setForm({
         razao_social: unidade.razao_social || '',
         nome_fantasia: unidade.nome_fantasia || '',
@@ -212,9 +214,14 @@ export default function UnidadeEdicao() {
       }
     }
 
+    let paiId = formEmpresaId || (empresaSelecionada?.id && Number(empresaSelecionada.id) !== Number(id) ? empresaSelecionada.id : null)
+    if (id && Number(paiId) === Number(id)) {
+      paiId = null
+    }
+
     const payload = {
       ...form,
-      empresa_pai_id: empresaSelecionada?.id || formEmpresaId,
+      empresa_pai_id: paiId,
       nome,
       tipo: 'UNIDADE',
       endereco: upper(form.endereco),
@@ -242,7 +249,8 @@ export default function UnidadeEdicao() {
       
       navigate(`/ats/unidades?empresa_id=${formEmpresaId}`)
     } catch (err) {
-      toast({ title: 'Erro ao salvar', description: err?.message || 'Erro ao salvar unidade.', variant: 'destructive' })
+      const msg = err?.data?.erro || err?.data?.mensagem || err?.message || 'Erro ao salvar unidade.'
+      toast({ title: 'Erro ao salvar', description: msg, variant: 'destructive' })
     } finally {
       setSaving(false)
     }
